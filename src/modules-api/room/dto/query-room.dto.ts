@@ -6,6 +6,14 @@ import {
 } from 'class-validator';
 import { Type, Transform } from 'class-transformer';
 
+const toOptionalNumber = ({ value }: { value: unknown }) => {
+    if (value === undefined || value === null || value === '') {
+        return undefined;
+    }
+
+    return Number(value);
+};
+
 export class QueryRoomDto {
     @IsOptional()
     @Type(() => Number)
@@ -56,20 +64,17 @@ export class QueryRoomDto {
     giuong?: number;
 
 
-    // Public query param: `id_vi_tri`.
-    // Still accepts legacy `vi_tri_Id` for backward compatibility.
+    // Preferred query param: `id_vi_tri`.
     @IsOptional()
-    @Transform(({ value, obj }) => {
-        const raw = value ?? obj.vi_tri_Id;
-
-        if (raw === undefined || raw === null || raw === '') {
-            return undefined;
-        }
-
-        return Number(raw);
-    })
+    @Transform(toOptionalNumber)
     @IsNumber()
     id_vi_tri?: number;
+
+    // Legacy query param kept for backward compatibility.
+    @IsOptional()
+    @Transform(toOptionalNumber)
+    @IsNumber()
+    vi_tri_Id?: number;
 
 
     @IsOptional()

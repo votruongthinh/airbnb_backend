@@ -68,8 +68,9 @@ export const buildRoomWhere = (query: RoomQueryInput): RoomWhereInput => {
     where.giuong = { gte: query.giuong };
   }
 
-  if (query.id_vi_tri !== undefined) {
-    where.vi_tri_Id = query.id_vi_tri;
+  const locationId = query.id_vi_tri ?? query.vi_tri_Id;
+  if (locationId !== undefined) {
+    where.vi_tri_Id = locationId;
   }
 
   roomBooleanFields.forEach((field) => {

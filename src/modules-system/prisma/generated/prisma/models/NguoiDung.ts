@@ -52,6 +52,7 @@ export type NguoiDungMinAggregateOutputType = {
   deletedAt: Date | null
   createdAt: Date | null
   updatedAt: Date | null
+  avatar: string | null
 }
 
 export type NguoiDungMaxAggregateOutputType = {
@@ -68,6 +69,7 @@ export type NguoiDungMaxAggregateOutputType = {
   deletedAt: Date | null
   createdAt: Date | null
   updatedAt: Date | null
+  avatar: string | null
 }
 
 export type NguoiDungCountAggregateOutputType = {
@@ -84,6 +86,7 @@ export type NguoiDungCountAggregateOutputType = {
   deletedAt: number
   createdAt: number
   updatedAt: number
+  avatar: number
   _all: number
 }
 
@@ -114,6 +117,7 @@ export type NguoiDungMinAggregateInputType = {
   deletedAt?: true
   createdAt?: true
   updatedAt?: true
+  avatar?: true
 }
 
 export type NguoiDungMaxAggregateInputType = {
@@ -130,6 +134,7 @@ export type NguoiDungMaxAggregateInputType = {
   deletedAt?: true
   createdAt?: true
   updatedAt?: true
+  avatar?: true
 }
 
 export type NguoiDungCountAggregateInputType = {
@@ -146,6 +151,7 @@ export type NguoiDungCountAggregateInputType = {
   deletedAt?: true
   createdAt?: true
   updatedAt?: true
+  avatar?: true
   _all?: true
 }
 
@@ -249,6 +255,7 @@ export type NguoiDungGroupByOutputType = {
   deletedAt: Date | null
   createdAt: Date
   updatedAt: Date
+  avatar: string | null
   _count: NguoiDungCountAggregateOutputType | null
   _avg: NguoiDungAvgAggregateOutputType | null
   _sum: NguoiDungSumAggregateOutputType | null
@@ -288,6 +295,7 @@ export type NguoiDungWhereInput = {
   deletedAt?: Prisma.DateTimeNullableFilter<"NguoiDung"> | Date | string | null
   createdAt?: Prisma.DateTimeFilter<"NguoiDung"> | Date | string
   updatedAt?: Prisma.DateTimeFilter<"NguoiDung"> | Date | string
+  avatar?: Prisma.StringNullableFilter<"NguoiDung"> | string | null
   BinhLuan?: Prisma.BinhLuanListRelationFilter
   DatPhong?: Prisma.DatPhongListRelationFilter
   Roles?: Prisma.XOR<Prisma.RolesScalarRelationFilter, Prisma.RolesWhereInput>
@@ -307,6 +315,7 @@ export type NguoiDungOrderByWithRelationInput = {
   deletedAt?: Prisma.SortOrderInput | Prisma.SortOrder
   createdAt?: Prisma.SortOrder
   updatedAt?: Prisma.SortOrder
+  avatar?: Prisma.SortOrderInput | Prisma.SortOrder
   BinhLuan?: Prisma.BinhLuanOrderByRelationAggregateInput
   DatPhong?: Prisma.DatPhongOrderByRelationAggregateInput
   Roles?: Prisma.RolesOrderByWithRelationInput
@@ -330,6 +339,7 @@ export type NguoiDungWhereUniqueInput = Prisma.AtLeast<{
   deletedAt?: Prisma.DateTimeNullableFilter<"NguoiDung"> | Date | string | null
   createdAt?: Prisma.DateTimeFilter<"NguoiDung"> | Date | string
   updatedAt?: Prisma.DateTimeFilter<"NguoiDung"> | Date | string
+  avatar?: Prisma.StringNullableFilter<"NguoiDung"> | string | null
   BinhLuan?: Prisma.BinhLuanListRelationFilter
   DatPhong?: Prisma.DatPhongListRelationFilter
   Roles?: Prisma.XOR<Prisma.RolesScalarRelationFilter, Prisma.RolesWhereInput>
@@ -349,6 +359,7 @@ export type NguoiDungOrderByWithAggregationInput = {
   deletedAt?: Prisma.SortOrderInput | Prisma.SortOrder
   createdAt?: Prisma.SortOrder
   updatedAt?: Prisma.SortOrder
+  avatar?: Prisma.SortOrderInput | Prisma.SortOrder
   _count?: Prisma.NguoiDungCountOrderByAggregateInput
   _avg?: Prisma.NguoiDungAvgOrderByAggregateInput
   _max?: Prisma.NguoiDungMaxOrderByAggregateInput
@@ -373,6 +384,7 @@ export type NguoiDungScalarWhereWithAggregatesInput = {
   deletedAt?: Prisma.DateTimeNullableWithAggregatesFilter<"NguoiDung"> | Date | string | null
   createdAt?: Prisma.DateTimeWithAggregatesFilter<"NguoiDung"> | Date | string
   updatedAt?: Prisma.DateTimeWithAggregatesFilter<"NguoiDung"> | Date | string
+  avatar?: Prisma.StringNullableWithAggregatesFilter<"NguoiDung"> | string | null
 }
 
 export type NguoiDungCreateInput = {
@@ -387,6 +399,7 @@ export type NguoiDungCreateInput = {
   deletedAt?: Date | string | null
   createdAt?: Date | string
   updatedAt?: Date | string
+  avatar?: string | null
   BinhLuan?: Prisma.BinhLuanCreateNestedManyWithoutNguoiDungInput
   DatPhong?: Prisma.DatPhongCreateNestedManyWithoutNguoiDungInput
   Roles?: Prisma.RolesCreateNestedOneWithoutNguoiDungInput
@@ -406,6 +419,7 @@ export type NguoiDungUncheckedCreateInput = {
   deletedAt?: Date | string | null
   createdAt?: Date | string
   updatedAt?: Date | string
+  avatar?: string | null
   BinhLuan?: Prisma.BinhLuanUncheckedCreateNestedManyWithoutNguoiDungInput
   DatPhong?: Prisma.DatPhongUncheckedCreateNestedManyWithoutNguoiDungInput
 }
@@ -422,6 +436,7 @@ export type NguoiDungUpdateInput = {
   deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  avatar?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   BinhLuan?: Prisma.BinhLuanUpdateManyWithoutNguoiDungNestedInput
   DatPhong?: Prisma.DatPhongUpdateManyWithoutNguoiDungNestedInput
   Roles?: Prisma.RolesUpdateOneRequiredWithoutNguoiDungNestedInput
@@ -441,6 +456,7 @@ export type NguoiDungUncheckedUpdateInput = {
   deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  avatar?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   BinhLuan?: Prisma.BinhLuanUncheckedUpdateManyWithoutNguoiDungNestedInput
   DatPhong?: Prisma.DatPhongUncheckedUpdateManyWithoutNguoiDungNestedInput
 }
@@ -459,6 +475,7 @@ export type NguoiDungCreateManyInput = {
   deletedAt?: Date | string | null
   createdAt?: Date | string
   updatedAt?: Date | string
+  avatar?: string | null
 }
 
 export type NguoiDungUpdateManyMutationInput = {
@@ -473,6 +490,7 @@ export type NguoiDungUpdateManyMutationInput = {
   deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  avatar?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
 }
 
 export type NguoiDungUncheckedUpdateManyInput = {
@@ -489,6 +507,7 @@ export type NguoiDungUncheckedUpdateManyInput = {
   deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  avatar?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
 }
 
 export type NguoiDungScalarRelationFilter = {
@@ -516,6 +535,7 @@ export type NguoiDungCountOrderByAggregateInput = {
   deletedAt?: Prisma.SortOrder
   createdAt?: Prisma.SortOrder
   updatedAt?: Prisma.SortOrder
+  avatar?: Prisma.SortOrder
 }
 
 export type NguoiDungAvgOrderByAggregateInput = {
@@ -538,6 +558,7 @@ export type NguoiDungMaxOrderByAggregateInput = {
   deletedAt?: Prisma.SortOrder
   createdAt?: Prisma.SortOrder
   updatedAt?: Prisma.SortOrder
+  avatar?: Prisma.SortOrder
 }
 
 export type NguoiDungMinOrderByAggregateInput = {
@@ -554,6 +575,7 @@ export type NguoiDungMinOrderByAggregateInput = {
   deletedAt?: Prisma.SortOrder
   createdAt?: Prisma.SortOrder
   updatedAt?: Prisma.SortOrder
+  avatar?: Prisma.SortOrder
 }
 
 export type NguoiDungSumOrderByAggregateInput = {
@@ -662,6 +684,7 @@ export type NguoiDungCreateWithoutBinhLuanInput = {
   deletedAt?: Date | string | null
   createdAt?: Date | string
   updatedAt?: Date | string
+  avatar?: string | null
   DatPhong?: Prisma.DatPhongCreateNestedManyWithoutNguoiDungInput
   Roles?: Prisma.RolesCreateNestedOneWithoutNguoiDungInput
 }
@@ -680,6 +703,7 @@ export type NguoiDungUncheckedCreateWithoutBinhLuanInput = {
   deletedAt?: Date | string | null
   createdAt?: Date | string
   updatedAt?: Date | string
+  avatar?: string | null
   DatPhong?: Prisma.DatPhongUncheckedCreateNestedManyWithoutNguoiDungInput
 }
 
@@ -711,6 +735,7 @@ export type NguoiDungUpdateWithoutBinhLuanInput = {
   deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  avatar?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   DatPhong?: Prisma.DatPhongUpdateManyWithoutNguoiDungNestedInput
   Roles?: Prisma.RolesUpdateOneRequiredWithoutNguoiDungNestedInput
 }
@@ -729,6 +754,7 @@ export type NguoiDungUncheckedUpdateWithoutBinhLuanInput = {
   deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  avatar?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   DatPhong?: Prisma.DatPhongUncheckedUpdateManyWithoutNguoiDungNestedInput
 }
 
@@ -744,6 +770,7 @@ export type NguoiDungCreateWithoutDatPhongInput = {
   deletedAt?: Date | string | null
   createdAt?: Date | string
   updatedAt?: Date | string
+  avatar?: string | null
   BinhLuan?: Prisma.BinhLuanCreateNestedManyWithoutNguoiDungInput
   Roles?: Prisma.RolesCreateNestedOneWithoutNguoiDungInput
 }
@@ -762,6 +789,7 @@ export type NguoiDungUncheckedCreateWithoutDatPhongInput = {
   deletedAt?: Date | string | null
   createdAt?: Date | string
   updatedAt?: Date | string
+  avatar?: string | null
   BinhLuan?: Prisma.BinhLuanUncheckedCreateNestedManyWithoutNguoiDungInput
 }
 
@@ -793,6 +821,7 @@ export type NguoiDungUpdateWithoutDatPhongInput = {
   deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  avatar?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   BinhLuan?: Prisma.BinhLuanUpdateManyWithoutNguoiDungNestedInput
   Roles?: Prisma.RolesUpdateOneRequiredWithoutNguoiDungNestedInput
 }
@@ -811,6 +840,7 @@ export type NguoiDungUncheckedUpdateWithoutDatPhongInput = {
   deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  avatar?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   BinhLuan?: Prisma.BinhLuanUncheckedUpdateManyWithoutNguoiDungNestedInput
 }
 
@@ -826,6 +856,7 @@ export type NguoiDungCreateWithoutRolesInput = {
   deletedAt?: Date | string | null
   createdAt?: Date | string
   updatedAt?: Date | string
+  avatar?: string | null
   BinhLuan?: Prisma.BinhLuanCreateNestedManyWithoutNguoiDungInput
   DatPhong?: Prisma.DatPhongCreateNestedManyWithoutNguoiDungInput
 }
@@ -843,6 +874,7 @@ export type NguoiDungUncheckedCreateWithoutRolesInput = {
   deletedAt?: Date | string | null
   createdAt?: Date | string
   updatedAt?: Date | string
+  avatar?: string | null
   BinhLuan?: Prisma.BinhLuanUncheckedCreateNestedManyWithoutNguoiDungInput
   DatPhong?: Prisma.DatPhongUncheckedCreateNestedManyWithoutNguoiDungInput
 }
@@ -890,6 +922,7 @@ export type NguoiDungScalarWhereInput = {
   deletedAt?: Prisma.DateTimeNullableFilter<"NguoiDung"> | Date | string | null
   createdAt?: Prisma.DateTimeFilter<"NguoiDung"> | Date | string
   updatedAt?: Prisma.DateTimeFilter<"NguoiDung"> | Date | string
+  avatar?: Prisma.StringNullableFilter<"NguoiDung"> | string | null
 }
 
 export type NguoiDungCreateManyRolesInput = {
@@ -905,6 +938,7 @@ export type NguoiDungCreateManyRolesInput = {
   deletedAt?: Date | string | null
   createdAt?: Date | string
   updatedAt?: Date | string
+  avatar?: string | null
 }
 
 export type NguoiDungUpdateWithoutRolesInput = {
@@ -919,6 +953,7 @@ export type NguoiDungUpdateWithoutRolesInput = {
   deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  avatar?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   BinhLuan?: Prisma.BinhLuanUpdateManyWithoutNguoiDungNestedInput
   DatPhong?: Prisma.DatPhongUpdateManyWithoutNguoiDungNestedInput
 }
@@ -936,6 +971,7 @@ export type NguoiDungUncheckedUpdateWithoutRolesInput = {
   deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  avatar?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   BinhLuan?: Prisma.BinhLuanUncheckedUpdateManyWithoutNguoiDungNestedInput
   DatPhong?: Prisma.DatPhongUncheckedUpdateManyWithoutNguoiDungNestedInput
 }
@@ -953,6 +989,7 @@ export type NguoiDungUncheckedUpdateManyWithoutRolesInput = {
   deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  avatar?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
 }
 
 
@@ -1009,6 +1046,7 @@ export type NguoiDungSelect<ExtArgs extends runtime.Types.Extensions.InternalArg
   deletedAt?: boolean
   createdAt?: boolean
   updatedAt?: boolean
+  avatar?: boolean
   BinhLuan?: boolean | Prisma.NguoiDung$BinhLuanArgs<ExtArgs>
   DatPhong?: boolean | Prisma.NguoiDung$DatPhongArgs<ExtArgs>
   Roles?: boolean | Prisma.RolesDefaultArgs<ExtArgs>
@@ -1031,9 +1069,10 @@ export type NguoiDungSelectScalar = {
   deletedAt?: boolean
   createdAt?: boolean
   updatedAt?: boolean
+  avatar?: boolean
 }
 
-export type NguoiDungOmit<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = runtime.Types.Extensions.GetOmit<"id" | "name" | "email" | "pass_word" | "phone" | "birth_day" | "gender" | "roleId" | "deletedBy" | "isDeleted" | "deletedAt" | "createdAt" | "updatedAt", ExtArgs["result"]["nguoiDung"]>
+export type NguoiDungOmit<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = runtime.Types.Extensions.GetOmit<"id" | "name" | "email" | "pass_word" | "phone" | "birth_day" | "gender" | "roleId" | "deletedBy" | "isDeleted" | "deletedAt" | "createdAt" | "updatedAt" | "avatar", ExtArgs["result"]["nguoiDung"]>
 export type NguoiDungInclude<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
   BinhLuan?: boolean | Prisma.NguoiDung$BinhLuanArgs<ExtArgs>
   DatPhong?: boolean | Prisma.NguoiDung$DatPhongArgs<ExtArgs>
@@ -1062,6 +1101,7 @@ export type $NguoiDungPayload<ExtArgs extends runtime.Types.Extensions.InternalA
     deletedAt: Date | null
     createdAt: Date
     updatedAt: Date
+    avatar: string | null
   }, ExtArgs["result"]["nguoiDung"]>
   composites: {}
 }
@@ -1447,6 +1487,7 @@ export interface NguoiDungFieldRefs {
   readonly deletedAt: Prisma.FieldRef<"NguoiDung", 'DateTime'>
   readonly createdAt: Prisma.FieldRef<"NguoiDung", 'DateTime'>
   readonly updatedAt: Prisma.FieldRef<"NguoiDung", 'DateTime'>
+  readonly avatar: Prisma.FieldRef<"NguoiDung", 'String'>
 }
     
 

@@ -892,7 +892,8 @@ export const NguoiDungScalarFieldEnum = {
   isDeleted: 'isDeleted',
   deletedAt: 'deletedAt',
   createdAt: 'createdAt',
-  updatedAt: 'updatedAt'
+  updatedAt: 'updatedAt',
+  avatar: 'avatar'
 } as const
 
 export type NguoiDungScalarFieldEnum = (typeof NguoiDungScalarFieldEnum)[keyof typeof NguoiDungScalarFieldEnum]
@@ -986,7 +987,8 @@ export const NguoiDungOrderByRelevanceFieldEnum = {
   name: 'name',
   email: 'email',
   pass_word: 'pass_word',
-  phone: 'phone'
+  phone: 'phone',
+  avatar: 'avatar'
 } as const
 
 export type NguoiDungOrderByRelevanceFieldEnum = (typeof NguoiDungOrderByRelevanceFieldEnum)[keyof typeof NguoiDungOrderByRelevanceFieldEnum]

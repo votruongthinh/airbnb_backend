@@ -25,6 +25,7 @@ export type RoomQueryInput = {
   phong_tam?: number;
   giuong?: number;
   id_vi_tri?: number;
+  vi_tri_Id?: number;
   may_giat?: boolean;
   ban_la?: boolean;
   ti_vi?: boolean;

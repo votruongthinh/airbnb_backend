@@ -44,7 +44,7 @@ export class AuthService {
         gender: gender,
       },
     });
-    console.log({ email, pass_word, userExist, userNew });
+    //console.log({ email, pass_word, userExist, userNew });
     return true;
 
   }
