@@ -1,0 +1,1415 @@
+{
+  "info": {
+    "_postman_id": "bd2ce44a-2c9b-4420-ae37-6ad668ffcb4e",
+    "name": "AIRBNB_CAPSTONE",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "41249184",
+    "_collection_link": "https://go.postman.co/collection/41249184-bd2ce44a-2c9b-4420-ae37-6ad668ffcb4e?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "AUTH",
+      "item": [
+        {
+          "name": "đăng ký người dùng mới",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "// {\r\n//     \"name\":\"truong\",\r\n//     \"email\":\"thinhtruong@gmail.com\",\r\n//     \"pass_word\":\"Thinhtruong2003@\",\r\n//     \"phone\":\"0363072914\",\r\n//     \"birth_day\":\"2003-02-10\",\r\n//     \"gender\":true\r\n// }\r\n {\r\n  \"name\": \"Nguyễn Văn A\",\r\n  \"email\": \"test@example.com\",\r\n  \"pass_word\": \"password123\",\r\n  \"phone\": \"0123456789\",\r\n  \"birth_day\": \"1990-01-15\",\r\n  \"gender\": true\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{domain}}/auth/register",
+              "host": [
+                "{{domain}}"
+              ],
+              "path": [
+                "auth",
+                "register"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "đăng nhập admin",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \r\n   \"email\": \"admin@gmail.com\",\r\n  \"pass_word\": \"Admin2003@\"\r\n  \r\n \r\n// \"email\": \"truongthinh123@gmail.com\",\r\n// \"pass_word\": \"Truongthinh2003@\"\r\n\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{domain}}/auth/login",
+              "host": [
+                "{{domain}}"
+              ],
+              "path": [
+                "auth",
+                "login"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "refresh-token",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "url": {
+              "raw": "{{domain}}/auth/refresh-token",
+              "host": [
+                "{{domain}}"
+              ],
+              "path": [
+                "auth",
+                "refresh-token"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "đăng nhập người dùng",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"email\": \"truongthinh123@gmail.com\",\r\n\"pass_word\": \"Truongthinh2003@\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{domain}}/auth/login",
+              "host": [
+                "{{domain}}"
+              ],
+              "path": [
+                "auth",
+                "login"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "VI_TRI",
+      "item": [
+        {
+          "name": "tạo vị trí mới(ADMIN)",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "ten_vi_tri",
+                  "value": "Đà Nẵng",
+                  "type": "text",
+                  "uuid": "a43006e5-abc5-43bd-bb65-093e05ad567f"
+                },
+                {
+                  "key": "tinh_thanh",
+                  "value": "Quảng Nam",
+                  "type": "text",
+                  "uuid": "32242cb0-7346-4d7f-97ad-04986cd9cb73"
+                },
+                {
+                  "key": "quoc_gia",
+                  "value": "Việt Nam",
+                  "type": "text",
+                  "uuid": "c9050592-26e5-44a5-80ed-07f85fb284dc"
+                },
+                {
+                  "key": "hinh_anh",
+                  "type": "file",
+                  "uuid": "4de2aead-2567-4cde-b5e0-04c1002b6089",
+                  "src": "/C:/Users/Dell3551/Downloads/Hinh-anh-cau-Rong-dep-tuyet-voi.jpg"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{domain}}/locations",
+              "host": [
+                "{{domain}}"
+              ],
+              "path": [
+                "locations"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "lấy danh sách , phân trang, tìm kiếm , lọc vị trí",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "ten_vi_tri",
+                  "value": "Đà Nẵng",
+                  "type": "text",
+                  "uuid": "a43006e5-abc5-43bd-bb65-093e05ad567f"
+                },
+                {
+                  "key": "tinh_thanh",
+                  "value": "Quảng Nam",
+                  "type": "text",
+                  "uuid": "32242cb0-7346-4d7f-97ad-04986cd9cb73"
+                },
+                {
+                  "key": "quoc_gia",
+                  "value": "Việt Nam",
+                  "type": "text",
+                  "uuid": "c9050592-26e5-44a5-80ed-07f85fb284dc"
+                },
+                {
+                  "key": "hinh_anh",
+                  "type": "file",
+                  "uuid": "4de2aead-2567-4cde-b5e0-04c1002b6089",
+                  "src": "/C:/Users/Dell3551/Downloads/Hinh-anh-cau-Rong-dep-tuyet-voi.jpg"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{domain}}/locations?ten_vi_tri=Nha Trang&page=1&pageSize=3",
+              "host": [
+                "{{domain}}"
+              ],
+              "path": [
+                "locations"
+              ],
+              "query": [
+                {
+                  "key": "ten_vi_tri",
+                  "value": "Nha Trang"
+                },
+                {
+                  "key": "page",
+                  "value": "1"
+                },
+                {
+                  "key": "pageSize",
+                  "value": "3"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "lấy tất cả vị trí",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "ten_vi_tri",
+                  "value": "Đà Nẵng",
+                  "type": "text",
+                  "uuid": "a43006e5-abc5-43bd-bb65-093e05ad567f"
+                },
+                {
+                  "key": "tinh_thanh",
+                  "value": "Quảng Nam",
+                  "type": "text",
+                  "uuid": "32242cb0-7346-4d7f-97ad-04986cd9cb73"
+                },
+                {
+                  "key": "quoc_gia",
+                  "value": "Việt Nam",
+                  "type": "text",
+                  "uuid": "c9050592-26e5-44a5-80ed-07f85fb284dc"
+                },
+                {
+                  "key": "hinh_anh",
+                  "type": "file",
+                  "uuid": "4de2aead-2567-4cde-b5e0-04c1002b6089",
+                  "src": "/C:/Users/Dell3551/Downloads/Hinh-anh-cau-Rong-dep-tuyet-voi.jpg"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{domain}}/locations",
+              "host": [
+                "{{domain}}"
+              ],
+              "path": [
+                "locations"
+              ],
+              "query": [
+                {
+                  "key": "ten_vi_tri",
+                  "value": "Nha Trang",
+                  "disabled": true
+                },
+                {
+                  "key": "page",
+                  "value": "1",
+                  "disabled": true
+                },
+                {
+                  "key": "pageSize",
+                  "value": "3",
+                  "disabled": true
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "lấy theo id vị trí",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "ten_vi_tri",
+                  "value": "Đà Nẵng",
+                  "type": "text",
+                  "uuid": "a43006e5-abc5-43bd-bb65-093e05ad567f"
+                },
+                {
+                  "key": "tinh_thanh",
+                  "value": "Quảng Nam",
+                  "type": "text",
+                  "uuid": "32242cb0-7346-4d7f-97ad-04986cd9cb73"
+                },
+                {
+                  "key": "quoc_gia",
+                  "value": "Việt Nam",
+                  "type": "text",
+                  "uuid": "c9050592-26e5-44a5-80ed-07f85fb284dc"
+                },
+                {
+                  "key": "hinh_anh",
+                  "type": "file",
+                  "uuid": "4de2aead-2567-4cde-b5e0-04c1002b6089",
+                  "src": "/C:/Users/Dell3551/Downloads/Hinh-anh-cau-Rong-dep-tuyet-voi.jpg"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{domain}}/locations/3",
+              "host": [
+                "{{domain}}"
+              ],
+              "path": [
+                "locations",
+                "3"
+              ],
+              "query": [
+                {
+                  "key": "ten_vi_tri",
+                  "value": "Nha Trang",
+                  "disabled": true
+                },
+                {
+                  "key": "page",
+                  "value": "1",
+                  "disabled": true
+                },
+                {
+                  "key": "pageSize",
+                  "value": "3",
+                  "disabled": true
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "cập nhật lại vị trí(ADMIN)",
+          "request": {
+            "method": "PATCH",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "ten_vi_tri",
+                  "value": "Bến Ninh Kiều",
+                  "type": "text",
+                  "uuid": "a43006e5-abc5-43bd-bb65-093e05ad567f"
+                },
+                {
+                  "key": "tinh_thanh",
+                  "value": "Cần Thơ",
+                  "type": "text",
+                  "uuid": "32242cb0-7346-4d7f-97ad-04986cd9cb73"
+                },
+                {
+                  "key": "quoc_gia",
+                  "value": "Việt Nam",
+                  "type": "text",
+                  "uuid": "c9050592-26e5-44a5-80ed-07f85fb284dc",
+                  "disabled": true
+                },
+                {
+                  "key": "hinh_anh",
+                  "type": "file",
+                  "uuid": "4de2aead-2567-4cde-b5e0-04c1002b6089",
+                  "src": "/C:/Users/Dell3551/Downloads/du-lich-can-tho-1.webp"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{domain}}/locations/1",
+              "host": [
+                "{{domain}}"
+              ],
+              "path": [
+                "locations",
+                "1"
+              ],
+              "query": [
+                {
+                  "key": "ten_vi_tri",
+                  "value": "Nha Trang",
+                  "disabled": true
+                },
+                {
+                  "key": "page",
+                  "value": "1",
+                  "disabled": true
+                },
+                {
+                  "key": "pageSize",
+                  "value": "3",
+                  "disabled": true
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "xóa vị trí(admin)",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "ten_vi_tri",
+                  "value": "Bến Ninh Kiều",
+                  "type": "text",
+                  "uuid": "a43006e5-abc5-43bd-bb65-093e05ad567f"
+                },
+                {
+                  "key": "tinh_thanh",
+                  "value": "Cần Thơ",
+                  "type": "text",
+                  "uuid": "32242cb0-7346-4d7f-97ad-04986cd9cb73"
+                },
+                {
+                  "key": "quoc_gia",
+                  "value": "Việt Nam",
+                  "type": "text",
+                  "uuid": "c9050592-26e5-44a5-80ed-07f85fb284dc",
+                  "disabled": true
+                },
+                {
+                  "key": "hinh_anh",
+                  "type": "file",
+                  "uuid": "4de2aead-2567-4cde-b5e0-04c1002b6089",
+                  "src": "/C:/Users/Dell3551/Downloads/du-lich-can-tho-1.webp"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{domain}}/locations/1",
+              "host": [
+                "{{domain}}"
+              ],
+              "path": [
+                "locations",
+                "1"
+              ],
+              "query": [
+                {
+                  "key": "ten_vi_tri",
+                  "value": "Nha Trang",
+                  "disabled": true
+                },
+                {
+                  "key": "page",
+                  "value": "1",
+                  "disabled": true
+                },
+                {
+                  "key": "pageSize",
+                  "value": "3",
+                  "disabled": true
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "upload ảnh mới (admin)",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "file",
+                  "type": "file",
+                  "uuid": "9c2411e6-008c-46f5-8886-e22ff0a8d22c",
+                  "value": null
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{domain}}/locations/upload-img/11",
+              "host": [
+                "{{domain}}"
+              ],
+              "path": [
+                "locations",
+                "upload-img",
+                "11"
+              ],
+              "query": [
+                {
+                  "key": "file",
+                  "value": null,
+                  "type": "text",
+                  "disabled": true
+                }
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "PHONG",
+      "item": [
+        {
+          "name": "tạo phòng(admin)",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "ten_phong",
+                  "value": "Come My Way",
+                  "type": "text",
+                  "uuid": "762d46e3-e704-4cae-aa71-0c01811e3bc0"
+                },
+                {
+                  "key": "khach",
+                  "value": "4",
+                  "type": "text",
+                  "uuid": "d634b744-9db5-4cea-b2b5-b0ce226943fc"
+                },
+                {
+                  "key": "giuong",
+                  "value": "2",
+                  "type": "text",
+                  "uuid": "74207449-94a5-40e5-992f-1fd2f8a5b3a4"
+                },
+                {
+                  "key": "phong_ngu",
+                  "value": "2",
+                  "type": "text",
+                  "uuid": "253d4e3a-8ee6-4da7-b1b2-c444842ec1d9"
+                },
+                {
+                  "key": "mo_ta",
+                  "value": "Phòng  sang trọng , nhìn thấy biển",
+                  "type": "text",
+                  "uuid": "b33bc16d-9b20-4f99-82de-e96886502829"
+                },
+                {
+                  "key": "gia_tien",
+                  "value": "1500000",
+                  "type": "text",
+                  "uuid": "a936cc59-55ed-4f24-9bb6-cb18ba95f000"
+                },
+                {
+                  "key": "may_giat",
+                  "value": "true",
+                  "type": "text",
+                  "uuid": "9b82bf50-6087-4883-b09a-28c499973008"
+                },
+                {
+                  "key": "ban_la",
+                  "value": "false",
+                  "type": "text",
+                  "uuid": "3df743c0-f25c-43f0-8a98-0b6756964599"
+                },
+                {
+                  "key": "ti_vi",
+                  "value": "true",
+                  "type": "text",
+                  "uuid": "d1c3549d-0973-4d0d-88cc-08ff680affc5"
+                },
+                {
+                  "key": "dieu_hoa",
+                  "value": "true",
+                  "type": "text",
+                  "uuid": "6c911cfc-a514-4e96-ba03-3fd5b970a3aa"
+                },
+                {
+                  "key": "wifi",
+                  "value": "true",
+                  "type": "text",
+                  "uuid": "a9034ee7-4d02-4dbc-9ae8-03923f7a5e60"
+                },
+                {
+                  "key": "bep",
+                  "value": "false",
+                  "type": "text",
+                  "uuid": "7f40c0ad-5a34-4665-bb74-98524822e488"
+                },
+                {
+                  "key": "do_xe",
+                  "value": "true",
+                  "type": "text",
+                  "uuid": "a0401b91-0dd5-4304-9898-9b66dc2dd55b"
+                },
+                {
+                  "key": "ho_boi",
+                  "value": "false",
+                  "type": "text",
+                  "uuid": "47d78167-ab1a-4ab3-a7f1-447dcf00e36f"
+                },
+                {
+                  "key": "id_vi_tri",
+                  "value": "11",
+                  "type": "text",
+                  "uuid": "11d8330c-e492-424b-84a7-b15d985cefed"
+                },
+                {
+                  "key": "hinh_anh",
+                  "type": "file",
+                  "uuid": "80d871b9-25fc-49a2-a6cb-70984ef588fb",
+                  "src": "/C:/Users/Dell3551/Downloads/KSVT.webp"
+                },
+                {
+                  "key": "phong_tam",
+                  "value": "1",
+                  "type": "text",
+                  "uuid": "2da53a82-c738-4146-b2e2-b478299c18dc"
+                },
+                {
+                  "key": "ban_ui",
+                  "value": "true",
+                  "type": "text",
+                  "uuid": "15964c5c-988d-43ae-a107-c7de89ff14d4"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{domain}}/room",
+              "host": [
+                "{{domain}}"
+              ],
+              "path": [
+                "room"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "phân trang, lọc,tìm kiếm",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "ten_phong",
+                  "value": "Phòng view biển Đà Nẵng",
+                  "type": "text",
+                  "uuid": "762d46e3-e704-4cae-aa71-0c01811e3bc0"
+                },
+                {
+                  "key": "khach",
+                  "value": "4",
+                  "type": "text",
+                  "uuid": "d634b744-9db5-4cea-b2b5-b0ce226943fc"
+                },
+                {
+                  "key": "giuong",
+                  "value": "2",
+                  "type": "text",
+                  "uuid": "74207449-94a5-40e5-992f-1fd2f8a5b3a4"
+                },
+                {
+                  "key": "phong_ngu",
+                  "value": "2",
+                  "type": "text",
+                  "uuid": "253d4e3a-8ee6-4da7-b1b2-c444842ec1d9"
+                },
+                {
+                  "key": "mo_ta",
+                  "value": "Phòng view biển Đà Nẵng",
+                  "type": "text",
+                  "uuid": "b33bc16d-9b20-4f99-82de-e96886502829"
+                },
+                {
+                  "key": "gia_tien",
+                  "value": "800000",
+                  "type": "text",
+                  "uuid": "a936cc59-55ed-4f24-9bb6-cb18ba95f000"
+                },
+                {
+                  "key": "may_giat",
+                  "value": "true",
+                  "type": "text",
+                  "uuid": "9b82bf50-6087-4883-b09a-28c499973008"
+                },
+                {
+                  "key": "ban_la",
+                  "value": "false",
+                  "type": "text",
+                  "uuid": "3df743c0-f25c-43f0-8a98-0b6756964599"
+                },
+                {
+                  "key": "ti_vi",
+                  "value": "true",
+                  "type": "text",
+                  "uuid": "d1c3549d-0973-4d0d-88cc-08ff680affc5"
+                },
+                {
+                  "key": "dieu_hoa",
+                  "value": "true",
+                  "type": "text",
+                  "uuid": "6c911cfc-a514-4e96-ba03-3fd5b970a3aa"
+                },
+                {
+                  "key": "wifi",
+                  "value": "true",
+                  "type": "text",
+                  "uuid": "a9034ee7-4d02-4dbc-9ae8-03923f7a5e60"
+                },
+                {
+                  "key": "bep",
+                  "value": "false",
+                  "type": "text",
+                  "uuid": "7f40c0ad-5a34-4665-bb74-98524822e488"
+                },
+                {
+                  "key": "do_xe",
+                  "value": "true",
+                  "type": "text",
+                  "uuid": "a0401b91-0dd5-4304-9898-9b66dc2dd55b"
+                },
+                {
+                  "key": "ho_boi",
+                  "value": "false",
+                  "type": "text",
+                  "uuid": "47d78167-ab1a-4ab3-a7f1-447dcf00e36f"
+                },
+                {
+                  "key": "id_vi_tri",
+                  "value": "3",
+                  "type": "text",
+                  "uuid": "11d8330c-e492-424b-84a7-b15d985cefed"
+                },
+                {
+                  "key": "hinh_anh",
+                  "type": "file",
+                  "uuid": "80d871b9-25fc-49a2-a6cb-70984ef588fb",
+                  "src": "/C:/Users/Dell3551/Downloads/phong-premier-khach-san-xavia-1024x683.jpg"
+                },
+                {
+                  "key": "phong_tam",
+                  "value": "1",
+                  "type": "text",
+                  "uuid": "2da53a82-c738-4146-b2e2-b478299c18dc"
+                },
+                {
+                  "key": "ban_ui",
+                  "value": "true",
+                  "type": "text",
+                  "uuid": "15964c5c-988d-43ae-a107-c7de89ff14d4"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{domain}}/room",
+              "host": [
+                "{{domain}}"
+              ],
+              "path": [
+                "room"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "lấy phòng theo mã vị trí",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{domain}}/room/location/3",
+              "host": [
+                "{{domain}}"
+              ],
+              "path": [
+                "room",
+                "location",
+                "3"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "lấy thông tin theo tên phòng",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{domain}}/room/search",
+              "host": [
+                "{{domain}}"
+              ],
+              "path": [
+                "room",
+                "search"
+              ],
+              "query": [
+                {
+                  "key": "ten_phong",
+                  "value": "Việt Nam",
+                  "disabled": true
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "lấy phòng theo id",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{domain}}/room/1",
+              "host": [
+                "{{domain}}"
+              ],
+              "path": [
+                "room",
+                "1"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "cập nhật thông tin phòng(admin)",
+          "request": {
+            "method": "PATCH",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "hinh_anh ",
+                  "type": "file",
+                  "uuid": "9e4b34cd-4ee0-4729-8d0f-e3b6c48d26dd",
+                  "src": "/C:/Users/Dell3551/Downloads/panorama-nha-trang-housing-lustay-bath-4.jpg",
+                  "disabled": true
+                },
+                {
+                  "key": "ten_phong",
+                  "value": "Historic",
+                  "type": "text",
+                  "uuid": "0c2a73e4-6530-42cc-a631-124e5090783c"
+                },
+                {
+                  "key": "ho_boi",
+                  "value": "false",
+                  "type": "text",
+                  "uuid": "abf98501-6f33-4431-a86e-49bfec867e8c"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{domain}}/room/3",
+              "host": [
+                "{{domain}}"
+              ],
+              "path": [
+                "room",
+                "3"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "xóa phòng theo id(admin)",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{domain}}/room/10",
+              "host": [
+                "{{domain}}"
+              ],
+              "path": [
+                "room",
+                "10"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "tạo ảnh phòng mới(admin)",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "file",
+                  "type": "file",
+                  "uuid": "e254a807-d4fe-4a07-bb2d-c4c338073914",
+                  "src": "/C:/Users/Dell3551/Downloads/ksHue2.webp"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{domain}}/room/upload-img-room/6",
+              "host": [
+                "{{domain}}"
+              ],
+              "path": [
+                "room",
+                "upload-img-room",
+                "6"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "DatPhong",
+      "item": [
+        {
+          "name": "tạo đặt phòng mới(user)",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"ma_phong\":5,\r\n  \"ngay_den\": \"2026-05-29\",\r\n  \"ngay_di\": \"2026-06-07\",\r\n  \"so_luong_khach\": 4\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{domain}}/bookings",
+              "host": [
+                "{{domain}}"
+              ],
+              "path": [
+                "bookings"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "lấy tất cả thông tin đặt phòng(admin)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{domain}}/bookings",
+              "host": [
+                "{{domain}}"
+              ],
+              "path": [
+                "bookings"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "lấy thông tin đặt phòng theo id",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{domain}}/bookings/1",
+              "host": [
+                "{{domain}}"
+              ],
+              "path": [
+                "bookings",
+                "1"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "cập nhật lại đặt phòng",
+          "request": {
+            "method": "PATCH",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "so_luong_khach",
+                  "value": "4",
+                  "type": "text",
+                  "uuid": "86fc2323-be8a-4cc4-a5b3-58ef73cceaf3"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{domain}}/bookings/1",
+              "host": [
+                "{{domain}}"
+              ],
+              "path": [
+                "bookings",
+                "1"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "xóa đặt phòng",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{domain}}/bookings/2",
+              "host": [
+                "{{domain}}"
+              ],
+              "path": [
+                "bookings",
+                "2"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "lấy thông tin đặt phòng theo mã người dùng",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{domain}}/bookings/my-bookings",
+              "host": [
+                "{{domain}}"
+              ],
+              "path": [
+                "bookings",
+                "my-bookings"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "BINH LUAN",
+      "item": [
+        {
+          "name": "tạo bình luận mới",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"ma_phong\": 5,\r\n  \"ngay_binh_luan\": \"2026-06-07\",\r\n  \"noi_dung\": \"Phòng sang trọng\",\r\n  \"sao_binh_luan\": 5\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{domain}}/comments",
+              "host": [
+                "{{domain}}"
+              ],
+              "path": [
+                "comments"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "lấy tất cả bình luận",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{domain}}/comments",
+              "host": [
+                "{{domain}}"
+              ],
+              "path": [
+                "comments"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "cập nhật lại bình luận",
+          "request": {
+            "method": "PATCH",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"ngay_binh_luan\":\"2026-06-06\",\r\n    \"sao_binh_luan\":4\r\n    \r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{domain}}/comments/3",
+              "host": [
+                "{{domain}}"
+              ],
+              "path": [
+                "comments",
+                "3"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "xóa bình luận",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{domain}}/comments/1",
+              "host": [
+                "{{domain}}"
+              ],
+              "path": [
+                "comments",
+                "1"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "lấy bình luận theo mã phòng",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{domain}}/comments/room/1",
+              "host": [
+                "{{domain}}"
+              ],
+              "path": [
+                "comments",
+                "room",
+                "1"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "NGUOI DUNG",
+      "item": [
+        {
+          "name": "tạo mới người dùng (admin)",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"name\": \"Võ Thanh Tùng\",\r\n  \"email\": \"tung912@gmail.com\",\r\n  \"pass_word\": \"Tung2003@\",\r\n  \"phone\": \"0901234132\",\r\n  \"birth_day\": \"1999-01-01\",\r\n  \"gender\": true,\r\n  \"roleId\": 2\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{domain}}/users",
+              "host": [
+                "{{domain}}"
+              ],
+              "path": [
+                "users"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "lấy tất cả người dùng(admin)",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"name\": \"Staff A\",\r\n  \"email\": \"staff@gmail.com\",\r\n  \"pass_word\": \"123456\",\r\n  \"phone\": \"0901234567\",\r\n  \"birth_day\": \"2000-01-01\",\r\n  \"gender\": true,\r\n  \"roleId\": 2\r\n}"
+            },
+            "url": {
+              "raw": "{{domain}}/users",
+              "host": [
+                "{{domain}}"
+              ],
+              "path": [
+                "users"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "lấy thông tin bản thân",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"name\": \"Staff A\",\r\n  \"email\": \"staff@gmail.com\",\r\n  \"pass_word\": \"123456\",\r\n  \"phone\": \"0901234567\",\r\n  \"birth_day\": \"2000-01-01\",\r\n  \"gender\": true,\r\n  \"roleId\": 2\r\n}"
+            },
+            "url": {
+              "raw": "{{domain}}/users",
+              "host": [
+                "{{domain}}"
+              ],
+              "path": [
+                "users"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "xóa user(admin)",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{domain}}/users/7",
+              "host": [
+                "{{domain}}"
+              ],
+              "path": [
+                "users",
+                "7"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "phân trang, tìm kiến user",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{domain}}/users/search/?page=1&pageSize=3&name=áhndfkjnsfdgfdfg",
+              "host": [
+                "{{domain}}"
+              ],
+              "path": [
+                "users",
+                "search",
+                ""
+              ],
+              "query": [
+                {
+                  "key": "page",
+                  "value": "1"
+                },
+                {
+                  "key": "search",
+                  "value": "Võ Trường Thịnh",
+                  "disabled": true
+                },
+                {
+                  "key": "pageSize",
+                  "value": "3"
+                },
+                {
+                  "key": "name",
+                  "value": "áhndfkjnsfdgfdfg"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "tìm user theo tên",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{domain}}/users/name/?name=Võ Trường Thịnh",
+              "host": [
+                "{{domain}}"
+              ],
+              "path": [
+                "users",
+                "name",
+                ""
+              ],
+              "query": [
+                {
+                  "key": "pageSize",
+                  "value": "3",
+                  "disabled": true
+                },
+                {
+                  "key": "email",
+                  "value": "test",
+                  "disabled": true
+                },
+                {
+                  "key": "name",
+                  "value": "Võ Trường Thịnh"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "cập nhật ảnh đại diện user",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "url": {
+              "raw": "{{domain}}/uers/upload-avatar",
+              "host": [
+                "{{domain}}"
+              ],
+              "path": [
+                "uers",
+                "upload-avatar"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "cập nhật user(admin)",
+          "request": {
+            "method": "PATCH",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"phone\":\"0363072912\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{domain}}/users/4",
+              "host": [
+                "{{domain}}"
+              ],
+              "path": [
+                "users",
+                "4"
+              ],
+              "query": [
+                {
+                  "key": "phone",
+                  "value": "123456789",
+                  "disabled": true
+                }
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    }
+  ]
+}

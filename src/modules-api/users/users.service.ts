@@ -34,7 +34,7 @@ export class UsersService {
     });
 
     if (userExist) {
-      throw new BadRequestException('Email Ä‘Ã£ tá»“n táº¡i');
+      throw new BadRequestException('Email không tồn tại');
     }
 
     const roleExist = await this.prisma.roles.findUnique({
@@ -44,7 +44,7 @@ export class UsersService {
     });
 
     if (!roleExist) {
-      throw new BadRequestException('Role khÃ´ng tá»“n táº¡i');
+      throw new BadRequestException('Role không tồn tại');
     }
 
     const phoneExists = await this.prisma.nguoiDung.findFirst({
@@ -54,19 +54,19 @@ export class UsersService {
     });
 
     if (phoneExists) {
-      throw new BadRequestException('Sá»‘ Ä‘iá»‡n thoáº¡i Ä‘Ã£ tá»“n táº¡i');
+      throw new BadRequestException('Số điện thoại đã tồn tại');
     }
 
     const today = new Date();
 
     if (birth_day > today) {
-      throw new BadRequestException('NgÃ y sinh khÃ´ng há»£p lá»‡');
+      throw new BadRequestException('Ngày sinh không hợp lệ');
     }
 
     const age = today.getFullYear() - birth_day.getFullYear();
 
     if (age < 18) {
-      throw new BadRequestException('NgÆ°á»i dÃ¹ng chÆ°a Ä‘á»§ 18 tuá»•i');
+      throw new BadRequestException('Người dùng chưa đủ 18 tuổi');
     }
 
     const hashPassword = bcrypt.hashSync(pass_word, 10);
@@ -94,7 +94,7 @@ export class UsersService {
     });
 
     return {
-      message: 'Táº¡o ngÆ°á»i dÃ¹ng thÃ nh cÃ´ng',
+      message: 'Tạo người dùng thành công',
       newUser,
     };
   }
@@ -126,7 +126,7 @@ export class UsersService {
     });
 
     return {
-      message: 'Láº¥y danh sÃ¡ch user thÃ nh cÃ´ng',
+      message: 'Lấy danh sách user thành công',
       totalItem: items.length,
       items,
     };
@@ -172,7 +172,7 @@ export class UsersService {
     const totalPage = hasPagination ? Math.ceil(totalItem / pageSize) : 1;
 
     return {
-      message: 'TÃ¬m kiáº¿m user thÃ nh cÃ´ng',
+      message: 'Tìm kiếm user thành công',
       totalItem,
       totalPage,
       page: hasPagination ? page : 1,
@@ -211,18 +211,18 @@ export class UsersService {
     });
 
     return {
-      message: 'TÃ¬m kiáº¿m tÃªn user thÃ nh cÃ´ng',
+      message: 'Tìm kiếm tên user thành công',
       items,
     };
   }
 
   async uploadAvatarUser(file: Express.Multer.File, userId: number) {
     if (!file) {
-      throw new BadRequestException('Vui lÃ²ng chá»n file');
+      throw new BadRequestException('Vui lòng chọn file');
     }
 
     if (!file.mimetype.startsWith('image/')) {
-      throw new BadRequestException('File pháº£i lÃ  hÃ¬nh áº£nh');
+      throw new BadRequestException('File phải là hình ảnh');
     }
 
     const currentUser = await this.prisma.nguoiDung.findFirst({
@@ -239,7 +239,7 @@ export class UsersService {
     });
 
     if (!currentUser) {
-      throw new UnauthorizedException('NgÆ°á»i dÃ¹ng khÃ´ng há»£p lá»‡');
+      throw new UnauthorizedException('Người dùng không hợp lệ');
     }
 
     const oldAvatarUrl = currentUser.avatar;
@@ -264,17 +264,17 @@ export class UsersService {
       try {
         await deleteImageFromCloudinary(oldAvatarUrl);
       } catch (error) {
-        console.error('Xoa avatar cu that bai:', error);
+        console.error('Xoá avatar cũ thất bại:', error);
       }
     }
 
     return {
-      message: 'Upload avatar user thÃ nh cÃ´ng',
+      message: 'Upload avatar user thành công',
       user: updatedUser,
     };
   }
 
-  // ==================== Lấy thông tin profile của chính mình ====================
+
   async findMyProfile(userId: number) {
     const user = await this.prisma.nguoiDung.findFirst({
       where: {
@@ -305,168 +305,167 @@ export class UsersService {
     };
   }
 
- 
+
   // ==================== Admin cập nhật thông tin user ====================
   async updateUsers(
-  id: number,
-  update: UpdateUserDto,
-  userId: number,
-) {
-
-  // kiểm tra admin
-  const currentUser = await this.prisma.nguoiDung.findFirst({
-    where: {
-      id: userId,
-      isDeleted: false,
-    },
-    select: {
-      roleId: true,
-    },
-  });
-
-  if (!currentUser) {
-    throw new UnauthorizedException(
-      'Người dùng không hợp lệ',
-    );
-  }
-
-  if (currentUser.roleId !== 1) {
-    throw new ForbiddenException(
-      'Bạn không có quyền cập nhật user',
-    );
-  }
-
-  // kiểm tra user tồn tại
-  const userExist = await this.prisma.nguoiDung.findFirst({
-    where: {
-      id,
-      isDeleted: false,
-    },
-  });
-
-  if (!userExist) {
-    throw new BadRequestException(
-      'Người dùng không tồn tại',
-    );
-  }
-
-  // check email
-  if (
-    update.email &&
-    update.email !== userExist.email
+    id: number,
+    update: UpdateUserDto,
+    userId: number,
   ) {
-    const emailExist =
-      await this.prisma.nguoiDung.findUnique({
-        where: {
-          email: update.email,
-        },
-      });
 
-    if (emailExist) {
-      throw new BadRequestException(
-        'Email đã tồn tại',
-      );
-    }
-  }
-
-  // check phone
-  if (
-    update.phone &&
-    update.phone !== userExist.phone
-  ) {
-    const phoneExist =
-      await this.prisma.nguoiDung.findFirst({
-        where: {
-          phone: update.phone,
-        },
-      });
-
-    if (phoneExist) {
-      throw new BadRequestException(
-        'Số điện thoại đã tồn tại',
-      );
-    }
-  }
-
-  // check role
-  if (update.roleId) {
-    const roleExist =
-      await this.prisma.roles.findUnique({
-        where: {
-          id: update.roleId,
-        },
-      });
-
-    if (!roleExist) {
-      throw new BadRequestException(
-        'Role không tồn tại',
-      );
-    }
-  }
-
-  // check birth_day
-  if (update.birth_day) {
-    const today = new Date();
-
-    if (update.birth_day > today) {
-      throw new BadRequestException(
-        'Ngày sinh không hợp lệ',
-      );
-    }
-
-    const age =
-      today.getFullYear() -
-      update.birth_day.getFullYear();
-
-    if (age < 18) {
-      throw new BadRequestException(
-        'Người dùng chưa đủ 18 tuổi',
-      );
-    }
-  }
-
-  // hash password
-  const dataUpdate: any = { ...update };
-
-  if (update.pass_word) {
-    dataUpdate.pass_word =
-      bcrypt.hashSync(update.pass_word, 10);
-  }
-
-  // update
-  const updatedUser =
-    await this.prisma.nguoiDung.update({
+    // kiểm tra admin
+    const currentUser = await this.prisma.nguoiDung.findFirst({
       where: {
-        id,
+        id: userId,
+        isDeleted: false,
       },
-      data: dataUpdate,
       select: {
-        id: true,
-        name: true,
-        email: true,
-        phone: true,
-        gender: true,
-        birth_day: true,
-        avatar: true,
         roleId: true,
-        createdAt: true,
-        updatedAt: true,
-        Roles: {
-          select: {
-            id: true,
-            name: true,
-          },
-        },
       },
     });
 
-  return {
-    message: 'Cập nhật user thành công',
-    user: updatedUser,
-  };
-}
+    if (!currentUser) {
+      throw new UnauthorizedException(
+        'Người dùng không hợp lệ',
+      );
+    }
 
-  // ==================== User tự cập nhật profile ====================
+    if (currentUser.roleId !== 1) {
+      throw new ForbiddenException(
+        'Bạn không có quyền cập nhật user',
+      );
+    }
+
+    // kiểm tra user tồn tại
+    const userExist = await this.prisma.nguoiDung.findFirst({
+      where: {
+        id,
+        isDeleted: false,
+      },
+    });
+
+    if (!userExist) {
+      throw new BadRequestException(
+        'Người dùng không tồn tại',
+      );
+    }
+
+    // check email
+    if (
+      update.email &&
+      update.email !== userExist.email
+    ) {
+      const emailExist =
+        await this.prisma.nguoiDung.findUnique({
+          where: {
+            email: update.email,
+          },
+        });
+
+      if (emailExist) {
+        throw new BadRequestException(
+          'Email đã tồn tại',
+        );
+      }
+    }
+
+    // check phone
+    if (
+      update.phone &&
+      update.phone !== userExist.phone
+    ) {
+      const phoneExist =
+        await this.prisma.nguoiDung.findFirst({
+          where: {
+            phone: update.phone,
+          },
+        });
+
+      if (phoneExist) {
+        throw new BadRequestException(
+          'Số điện thoại đã tồn tại',
+        );
+      }
+    }
+
+    // check role
+    if (update.roleId) {
+      const roleExist =
+        await this.prisma.roles.findUnique({
+          where: {
+            id: update.roleId,
+          },
+        });
+
+      if (!roleExist) {
+        throw new BadRequestException(
+          'Role không tồn tại',
+        );
+      }
+    }
+
+    // check birth_day
+    if (update.birth_day) {
+      const today = new Date();
+
+      if (update.birth_day > today) {
+        throw new BadRequestException(
+          'Ngày sinh không hợp lệ',
+        );
+      }
+
+      const age =
+        today.getFullYear() -
+        update.birth_day.getFullYear();
+
+      if (age < 18) {
+        throw new BadRequestException(
+          'Người dùng chưa đủ 18 tuổi',
+        );
+      }
+    }
+
+    // hash password
+    const dataUpdate: any = { ...update };
+
+    if (update.pass_word) {
+      dataUpdate.pass_word =
+        bcrypt.hashSync(update.pass_word, 10);
+    }
+
+    // update
+    const updatedUser =
+      await this.prisma.nguoiDung.update({
+        where: {
+          id,
+        },
+        data: dataUpdate,
+        select: {
+          id: true,
+          name: true,
+          email: true,
+          phone: true,
+          gender: true,
+          birth_day: true,
+          avatar: true,
+          roleId: true,
+          createdAt: true,
+          updatedAt: true,
+          Roles: {
+            select: {
+              id: true,
+              name: true,
+            },
+          },
+        },
+      });
+
+    return {
+      message: 'Cập nhật user thành công',
+      user: updatedUser,
+    };
+  }
+
   async updateMyProfile(update: UpdateProfileDto, userId: number) {
     const currentUser = await this.prisma.nguoiDung.findFirst({
       where: {
@@ -540,69 +539,68 @@ export class UsersService {
     };
   }
 
-  // ==================== Xóa user (Admin) ====================
+
   async deleteUsers(id: number, userId: number) {
 
-  // kiểm tra user hiện tại
-  const currentUser =
-    await this.prisma.nguoiDung.findFirst({
-      where: {
-        id: userId,
-        isDeleted: false,
-      },
-      select: {
-        id: true,
-        roleId: true,
-      },
-    });
+    // kiểm tra user hiện tại
+    const currentUser =
+      await this.prisma.nguoiDung.findFirst({
+        where: {
+          id: userId,
+          isDeleted: false,
+        },
+        select: {
+          id: true,
+          roleId: true,
+        },
+      });
 
-  if (!currentUser) {
-    throw new UnauthorizedException(
-      'Người dùng không hợp lệ',
-    );
-  }
+    if (!currentUser) {
+      throw new UnauthorizedException(
+        'Người dùng không hợp lệ',
+      );
+    }
 
-  // kiểm tra quyền admin
-  if (currentUser.roleId !== 1) {
-    throw new ForbiddenException(
-      'Bạn không có quyền xóa user',
-    );
-  }
+    // kiểm tra quyền admin
+    if (currentUser.roleId !== 1) {
+      throw new ForbiddenException(
+        'Bạn không có quyền xóa user',
+      );
+    }
 
-  // kiểm tra user tồn tại
-  const userExist =
-    await this.prisma.nguoiDung.findFirst({
+    // kiểm tra user tồn tại
+    const userExist =
+      await this.prisma.nguoiDung.findFirst({
+        where: {
+          id,
+          isDeleted: false,
+        },
+      });
+
+    if (!userExist) {
+      throw new BadRequestException(
+        'Người dùng không tồn tại',
+      );
+    }
+
+    // không cho tự xóa chính mình
+    if (id === userId) {
+      throw new BadRequestException(
+        'Không thể tự xóa chính mình',
+      );
+    }
+
+    // hard delete
+    await this.prisma.nguoiDung.delete({
       where: {
         id,
-        isDeleted: false,
       },
     });
 
-  if (!userExist) {
-    throw new BadRequestException(
-      'Người dùng không tồn tại',
-    );
+    return {
+      message: 'Xóa user thành công',
+    };
   }
 
-  // không cho tự xóa chính mình
-  if (id === userId) {
-    throw new BadRequestException(
-      'Không thể tự xóa chính mình',
-    );
-  }
 
-  // hard delete
-  await this.prisma.nguoiDung.delete({
-    where: {
-      id,
-    },
-  });
-
-  return {
-    message: 'Xóa user thành công',
-  };
-}
-
-  // ==================== Helper: Lấy thông tin user hiện tại ====================
-  
 }

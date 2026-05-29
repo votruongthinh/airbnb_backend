@@ -1,8 +1,6 @@
 import {
   Injectable,
-  Body,
   BadRequestException,
-  InternalServerErrorException,
   UnauthorizedException,
 } from '@nestjs/common';
 import { registerDTO } from './dto/register-auth.dto';
@@ -21,6 +19,12 @@ export class AuthService {
 
   async register(body: registerDTO) {
     const { name, email, pass_word, phone, birth_day, gender } = body;
+    const birthDayValue =
+      birth_day instanceof Date ? birth_day : new Date(birth_day);
+
+    if (Number.isNaN(birthDayValue.getTime())) {
+      throw new BadRequestException('Ngày sinh không hợp lệ');
+    }
 
     const userExist = await this.prisma.nguoiDung.findUnique({
       where: {
@@ -40,11 +44,11 @@ export class AuthService {
         email: email,
         pass_word: passwordHash,
         phone: phone,
-        birth_day: birth_day ? new Date(birth_day + 'T00:00:00.000Z') : null,
+        birth_day: birthDayValue,
         gender: gender,
       },
     });
-    //console.log({ email, pass_word, userExist, userNew });
+    console.log({ email, pass_word, userExist, userNew });
     return true;
 
   }
