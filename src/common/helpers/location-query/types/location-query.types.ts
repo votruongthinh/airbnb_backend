@@ -20,6 +20,7 @@ export type LocationQueryInput = {
   page?: number;
   pageSize?: number;
   filters?: Record<string, unknown> | string;
+  q?: string;
   ten_vi_tri?: string;
   tinh_thanh?: string;
   quoc_gia?: string;

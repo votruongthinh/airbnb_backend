@@ -17,6 +17,7 @@ import { multerImageOptions } from 'src/common/multer/cloud.config';
 import { UsersService } from './users.service';
 import { BodyUserDto } from './dto/body-user.dto';
 import { UpdateUserDto } from './dto/update-user.dto';
+import { UpdateProfileDto } from './dto/update-profile.dto';
 import { User } from 'src/common/decorator/user.decorator';
 import type { AuthUser } from 'src/common/types/auth-user.type';
 import { Roles } from 'src/common/decorator/role.decorator';
@@ -29,8 +30,8 @@ export class UsersController {
 
   @Post()
   @Roles(1)
-  createNewUser(@Body() body: BodyUserDto, @User() user: AuthUser) {
-    const result = this.usersService.createNewUser(body, user.userId);
+  createNewUser(@Body() body: BodyUserDto) {
+    const result = this.usersService.createNewUser(body);
     return result;
   }
 
@@ -42,12 +43,14 @@ export class UsersController {
   }
 
   @Get('search')
+  @Roles(1)
   findAll(@Query() query: QueryUserDto) {
     const result = this.usersService.findAll(query);
     return result;
   }
 
   @Get('name')
+  @Roles(1)
   findUserByName(@Query() query: QueryUserNameDto) {
     const result = this.usersService.findUserByName(query);
     return result;
@@ -71,6 +74,14 @@ export class UsersController {
   findMyProfile(@User() user: AuthUser) {
     const result = this.usersService.findMyProfile(user.userId);
     return result;
+  }
+
+  @Patch('me')
+  updateMyProfile(
+    @Body() update: UpdateProfileDto,
+    @User() user: AuthUser,
+  ) {
+    return this.usersService.updateMyProfile(update, user.userId);
   }
 
   @Patch(':id')

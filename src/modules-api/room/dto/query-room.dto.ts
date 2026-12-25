@@ -3,6 +3,7 @@ import {
     IsString,
     IsNumber,
     IsBoolean,
+    IsIn,
 } from 'class-validator';
 import { Type, Transform } from 'class-transformer';
 
@@ -47,6 +48,11 @@ export class QueryRoomDto {
     @IsNumber()
     khach?: number;
 
+    @IsOptional()
+    @Transform(toOptionalNumber)
+    @IsNumber()
+    so_phong?: number;
+
 
     @IsOptional()
     @Type(() => Number)
@@ -75,6 +81,15 @@ export class QueryRoomDto {
     @Transform(toOptionalNumber)
     @IsNumber()
     vi_tri_Id?: number;
+
+    @IsOptional()
+    @Transform(toOptionalNumber)
+    @IsNumber()
+    loai_hinh_id?: number;
+
+    @IsOptional()
+    @IsIn(['pending', 'approved', 'rejected'])
+    trang_thai?: 'pending' | 'approved' | 'rejected';
 
 
     @IsOptional()
@@ -120,5 +135,47 @@ export class QueryRoomDto {
     @IsOptional()
     @Transform(({ value }) => value === 'true' || value === true)
     @IsBoolean()
-    ban_ui?: boolean;
+    tu_lanh?: boolean;
+
+    @IsOptional()
+    @Transform(({ value }) => value === 'true' || value === true)
+    @IsBoolean()
+    dung_cu_nau_an?: boolean;
+
+    @IsOptional()
+    @Transform(({ value }) => value === 'true' || value === true)
+    @IsBoolean()
+    bbq?: boolean;
+
+    @IsOptional()
+    @Transform(({ value }) => value === 'true' || value === true)
+    @IsBoolean()
+    khu_vui_choi_tre_em?: boolean;
+
+    @IsOptional()
+    @Transform(({ value }) => value === 'true' || value === true)
+    @IsBoolean()
+    tien_ich_tre_em?: boolean;
+
+    @IsOptional()
+    @Transform(({ value }) => value === 'true' || value === true)
+    @IsBoolean()
+    cho_phep_thu_cung?: boolean;
+
+    @IsOptional()
+    @Transform(toOptionalNumber)
+    @IsNumber()
+    so_thu_cung?: number;
+
+    @IsOptional()
+    @IsString()
+    checkIn?: string;
+
+    @IsOptional()
+    @IsString()
+    checkOut?: string;
+
+    @IsOptional()
+    @IsIn(['newest', 'price_asc', 'price_desc', 'rating_desc'])
+    sort?: 'newest' | 'price_asc' | 'price_desc' | 'rating_desc';
 }

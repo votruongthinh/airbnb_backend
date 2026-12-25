@@ -56,7 +56,25 @@ export const ModelName = {
   NguoiDung: 'NguoiDung',
   Phong: 'Phong',
   Roles: 'Roles',
-  ViTri: 'ViTri'
+  ViTri: 'ViTri',
+  LoaiHinhKinhDoanh: 'LoaiHinhKinhDoanh',
+  ThanhToan: 'ThanhToan',
+  DangKyChuPhong: 'DangKyChuPhong',
+  ThongBao: 'ThongBao',
+  HinhAnh: 'HinhAnh',
+  HinhAnhPhong: 'HinhAnhPhong',
+  YeuThich: 'YeuThich',
+  TreEmDatPhong: 'TreEmDatPhong',
+  HoanTien: 'HoanTien',
+  HangVip: 'HangVip',
+  LichSuHangVip: 'LichSuHangVip',
+  ThanhVienVip: 'ThanhVienVip',
+  Voucher: 'Voucher',
+  VoucherKhachHang: 'VoucherKhachHang',
+  HinhAnhLoaiPhong: 'HinhAnhLoaiPhong',
+  LoaiPhong: 'LoaiPhong',
+  GiuongKhuVuc: 'GiuongKhuVuc',
+  KhuVucNgu: 'KhuVucNgu'
 } as const
 
 export type ModelName = (typeof ModelName)[keyof typeof ModelName]
@@ -86,7 +104,8 @@ export const BinhLuanScalarFieldEnum = {
   isDeleted: 'isDeleted',
   deletedAt: 'deletedAt',
   createdAt: 'createdAt',
-  updatedAt: 'updatedAt'
+  updatedAt: 'updatedAt',
+  dat_phong_id: 'dat_phong_id'
 } as const
 
 export type BinhLuanScalarFieldEnum = (typeof BinhLuanScalarFieldEnum)[keyof typeof BinhLuanScalarFieldEnum]
@@ -95,11 +114,41 @@ export type BinhLuanScalarFieldEnum = (typeof BinhLuanScalarFieldEnum)[keyof typ
 export const DatPhongScalarFieldEnum = {
   id: 'id',
   ma_phong: 'ma_phong',
+  loai_phong_id: 'loai_phong_id',
+  ten_loai_phong_snapshot: 'ten_loai_phong_snapshot',
+  so_luong_phong_dat: 'so_luong_phong_dat',
   ma_nguoi_dat: 'ma_nguoi_dat',
   ngay_den: 'ngay_den',
   ngay_di: 'ngay_di',
   so_luong_khach: 'so_luong_khach',
+  so_nguoi_lon: 'so_nguoi_lon',
+  so_tre_em: 'so_tre_em',
+  so_thu_cung: 'so_thu_cung',
+  gia_don_vi: 'gia_don_vi',
+  tong_tien: 'tong_tien',
+  tien_phong: 'tien_phong',
+  phu_thu_tre_em: 'phu_thu_tre_em',
+  phu_thu_thu_cung: 'phu_thu_thu_cung',
+  tam_tinh: 'tam_tinh',
+  hang_vip_id: 'hang_vip_id',
+  ten_hang_vip_snapshot: 'ten_hang_vip_snapshot',
+  ty_le_giam_vip: 'ty_le_giam_vip',
+  tien_giam_vip: 'tien_giam_vip',
+  voucher_id: 'voucher_id',
+  ma_voucher_snapshot: 'ma_voucher_snapshot',
+  tien_giam_voucher: 'tien_giam_voucher',
+  tong_giam_gia: 'tong_giam_gia',
   trang_thai: 'trang_thai',
+  het_han_giu_cho: 'het_han_giu_cho',
+  ten_nguoi_dat: 'ten_nguoi_dat',
+  sdt_nguoi_dat: 'sdt_nguoi_dat',
+  email_nguoi_dat: 'email_nguoi_dat',
+  yeu_cau_dac_biet: 'yeu_cau_dac_biet',
+  check_in_thuc_te: 'check_in_thuc_te',
+  check_out_thuc_te: 'check_out_thuc_te',
+  ngay_huy: 'ngay_huy',
+  ly_do_huy: 'ly_do_huy',
+  nguoi_huy_id: 'nguoi_huy_id',
   deletedBy: 'deletedBy',
   isDeleted: 'isDeleted',
   deletedAt: 'deletedAt',
@@ -134,6 +183,8 @@ export const PhongScalarFieldEnum = {
   id: 'id',
   ten_phong: 'ten_phong',
   khach: 'khach',
+  cho_phep_thu_cung: 'cho_phep_thu_cung',
+  so_thu_cung_toi_da: 'so_thu_cung_toi_da',
   phong_ngu: 'phong_ngu',
   giuong: 'giuong',
   phong_tam: 'phong_tam',
@@ -147,14 +198,35 @@ export const PhongScalarFieldEnum = {
   bep: 'bep',
   do_xe: 'do_xe',
   ho_boi: 'ho_boi',
-  ban_ui: 'ban_ui',
   hinh_anh: 'hinh_anh',
   vi_tri_Id: 'vi_tri_Id',
+  host_id: 'host_id',
+  loai_hinh_id: 'loai_hinh_id',
   deletedBy: 'deletedBy',
   isDeleted: 'isDeleted',
   deletedAt: 'deletedAt',
   createdAt: 'createdAt',
-  updatedAt: 'updatedAt'
+  updatedAt: 'updatedAt',
+  trang_thai: 'trang_thai',
+  vi_do: 'vi_do',
+  kinh_do: 'kinh_do',
+  dia_chi_chi_tiet: 'dia_chi_chi_tiet',
+  phu_thu_tre_em: 'phu_thu_tre_em',
+  phu_thu_thu_cung: 'phu_thu_thu_cung',
+  dien_tich: 'dien_tich',
+  so_tang: 'so_tang',
+  vi_tri_tang: 'vi_tri_tang',
+  ho_boi_rieng: 'ho_boi_rieng',
+  chu_nha_o_cung: 'chu_nha_o_cung',
+  tu_lanh: 'tu_lanh',
+  dung_cu_nau_an: 'dung_cu_nau_an',
+  bbq: 'bbq',
+  khu_vui_choi_tre_em: 'khu_vui_choi_tre_em',
+  tien_ich_tre_em: 'tien_ich_tre_em',
+  phong_khach: 'phong_khach',
+  phong_an: 'phong_an',
+  ban_cong: 'ban_cong',
+  san_vuon: 'san_vuon'
 } as const
 
 export type PhongScalarFieldEnum = (typeof PhongScalarFieldEnum)[keyof typeof PhongScalarFieldEnum]
@@ -185,10 +257,336 @@ export const ViTriScalarFieldEnum = {
   isDeleted: 'isDeleted',
   deletedAt: 'deletedAt',
   createdAt: 'createdAt',
-  updatedAt: 'updatedAt'
+  updatedAt: 'updatedAt',
+  vi_do_trung_tam: 'vi_do_trung_tam',
+  kinh_do_trung_tam: 'kinh_do_trung_tam'
 } as const
 
 export type ViTriScalarFieldEnum = (typeof ViTriScalarFieldEnum)[keyof typeof ViTriScalarFieldEnum]
+
+
+export const LoaiHinhKinhDoanhScalarFieldEnum = {
+  id: 'id',
+  ten_loai: 'ten_loai',
+  ho_tro_loai_phong: 'ho_tro_loai_phong',
+  deletedBy: 'deletedBy',
+  isDeleted: 'isDeleted',
+  deletedAt: 'deletedAt',
+  createdAt: 'createdAt',
+  updatedAt: 'updatedAt'
+} as const
+
+export type LoaiHinhKinhDoanhScalarFieldEnum = (typeof LoaiHinhKinhDoanhScalarFieldEnum)[keyof typeof LoaiHinhKinhDoanhScalarFieldEnum]
+
+
+export const ThanhToanScalarFieldEnum = {
+  id: 'id',
+  dat_phong_id: 'dat_phong_id',
+  ma_nguoi_dung: 'ma_nguoi_dung',
+  so_tien: 'so_tien',
+  phuong_thuc: 'phuong_thuc',
+  order_id: 'order_id',
+  trans_id: 'trans_id',
+  trang_thai: 'trang_thai',
+  ghi_chu: 'ghi_chu',
+  ma_phan_hoi_cong: 'ma_phan_hoi_cong',
+  du_lieu_cong: 'du_lieu_cong',
+  paid_at: 'paid_at',
+  expired_at: 'expired_at',
+  deletedBy: 'deletedBy',
+  isDeleted: 'isDeleted',
+  deletedAt: 'deletedAt',
+  createdAt: 'createdAt',
+  updatedAt: 'updatedAt'
+} as const
+
+export type ThanhToanScalarFieldEnum = (typeof ThanhToanScalarFieldEnum)[keyof typeof ThanhToanScalarFieldEnum]
+
+
+export const DangKyChuPhongScalarFieldEnum = {
+  id: 'id',
+  user_id: 'user_id',
+  cccd: 'cccd',
+  so_dien_thoai: 'so_dien_thoai',
+  ly_do_dang_ky: 'ly_do_dang_ky',
+  trang_thai: 'trang_thai',
+  ghi_chu_admin: 'ghi_chu_admin',
+  createdAt: 'createdAt',
+  updatedAt: 'updatedAt',
+  deletedBy: 'deletedBy',
+  isDeleted: 'isDeleted',
+  deletedAt: 'deletedAt'
+} as const
+
+export type DangKyChuPhongScalarFieldEnum = (typeof DangKyChuPhongScalarFieldEnum)[keyof typeof DangKyChuPhongScalarFieldEnum]
+
+
+export const ThongBaoScalarFieldEnum = {
+  id: 'id',
+  nguoi_dung_id: 'nguoi_dung_id',
+  loai: 'loai',
+  tieu_de: 'tieu_de',
+  noi_dung: 'noi_dung',
+  duong_dan: 'duong_dan',
+  da_doc: 'da_doc',
+  da_doc_luc: 'da_doc_luc',
+  createdAt: 'createdAt',
+  updatedAt: 'updatedAt'
+} as const
+
+export type ThongBaoScalarFieldEnum = (typeof ThongBaoScalarFieldEnum)[keyof typeof ThongBaoScalarFieldEnum]
+
+
+export const HinhAnhScalarFieldEnum = {
+  id: 'id',
+  url_anh: 'url_anh',
+  createdAt: 'createdAt',
+  updatedAt: 'updatedAt'
+} as const
+
+export type HinhAnhScalarFieldEnum = (typeof HinhAnhScalarFieldEnum)[keyof typeof HinhAnhScalarFieldEnum]
+
+
+export const HinhAnhPhongScalarFieldEnum = {
+  ma_phong: 'ma_phong',
+  ma_hinh_anh: 'ma_hinh_anh',
+  la_anh_dai_dien: 'la_anh_dai_dien',
+  thu_tu: 'thu_tu'
+} as const
+
+export type HinhAnhPhongScalarFieldEnum = (typeof HinhAnhPhongScalarFieldEnum)[keyof typeof HinhAnhPhongScalarFieldEnum]
+
+
+export const YeuThichScalarFieldEnum = {
+  id: 'id',
+  ma_nguoi_dung: 'ma_nguoi_dung',
+  ma_phong: 'ma_phong',
+  createdAt: 'createdAt'
+} as const
+
+export type YeuThichScalarFieldEnum = (typeof YeuThichScalarFieldEnum)[keyof typeof YeuThichScalarFieldEnum]
+
+
+export const TreEmDatPhongScalarFieldEnum = {
+  id: 'id',
+  dat_phong_id: 'dat_phong_id',
+  tuoi: 'tuoi',
+  isDeleted: 'isDeleted',
+  deletedAt: 'deletedAt',
+  createdAt: 'createdAt',
+  updatedAt: 'updatedAt'
+} as const
+
+export type TreEmDatPhongScalarFieldEnum = (typeof TreEmDatPhongScalarFieldEnum)[keyof typeof TreEmDatPhongScalarFieldEnum]
+
+
+export const HoanTienScalarFieldEnum = {
+  id: 'id',
+  dat_phong_id: 'dat_phong_id',
+  thanh_toan_id: 'thanh_toan_id',
+  ma_nguoi_yeu_cau: 'ma_nguoi_yeu_cau',
+  so_tien_goc: 'so_tien_goc',
+  ty_le_hoan: 'ty_le_hoan',
+  so_tien_hoan: 'so_tien_hoan',
+  trang_thai: 'trang_thai',
+  ly_do: 'ly_do',
+  nguoi_xu_ly_id: 'nguoi_xu_ly_id',
+  processed_at: 'processed_at',
+  deletedBy: 'deletedBy',
+  isDeleted: 'isDeleted',
+  deletedAt: 'deletedAt',
+  createdAt: 'createdAt',
+  updatedAt: 'updatedAt'
+} as const
+
+export type HoanTienScalarFieldEnum = (typeof HoanTienScalarFieldEnum)[keyof typeof HoanTienScalarFieldEnum]
+
+
+export const HangVipScalarFieldEnum = {
+  id: 'id',
+  ma_hang: 'ma_hang',
+  ten_hang: 'ten_hang',
+  mo_ta: 'mo_ta',
+  quyen_loi_mo_ta: 'quyen_loi_mo_ta',
+  thu_tu_cap: 'thu_tu_cap',
+  chi_tieu_toi_thieu: 'chi_tieu_toi_thieu',
+  so_don_toi_thieu: 'so_don_toi_thieu',
+  chi_tieu_duy_tri: 'chi_tieu_duy_tri',
+  so_don_duy_tri: 'so_don_duy_tri',
+  ty_le_giam_gia: 'ty_le_giam_gia',
+  giam_toi_da_moi_don: 'giam_toi_da_moi_don',
+  thoi_han_thang: 'thoi_han_thang',
+  mau_huy_hieu: 'mau_huy_hieu',
+  trang_thai: 'trang_thai',
+  deletedBy: 'deletedBy',
+  isDeleted: 'isDeleted',
+  deletedAt: 'deletedAt',
+  createdAt: 'createdAt',
+  updatedAt: 'updatedAt'
+} as const
+
+export type HangVipScalarFieldEnum = (typeof HangVipScalarFieldEnum)[keyof typeof HangVipScalarFieldEnum]
+
+
+export const LichSuHangVipScalarFieldEnum = {
+  id: 'id',
+  ma_nguoi_dung: 'ma_nguoi_dung',
+  hang_vip_cu_id: 'hang_vip_cu_id',
+  hang_vip_moi_id: 'hang_vip_moi_id',
+  loai_thay_doi: 'loai_thay_doi',
+  trang_thai_cu: 'trang_thai_cu',
+  trang_thai_moi: 'trang_thai_moi',
+  chi_tieu_tai_thoi_diem: 'chi_tieu_tai_thoi_diem',
+  so_don_tai_thoi_diem: 'so_don_tai_thoi_diem',
+  dat_phong_id: 'dat_phong_id',
+  ly_do: 'ly_do',
+  nguoi_thuc_hien_id: 'nguoi_thuc_hien_id',
+  createdAt: 'createdAt'
+} as const
+
+export type LichSuHangVipScalarFieldEnum = (typeof LichSuHangVipScalarFieldEnum)[keyof typeof LichSuHangVipScalarFieldEnum]
+
+
+export const ThanhVienVipScalarFieldEnum = {
+  id: 'id',
+  ma_nguoi_dung: 'ma_nguoi_dung',
+  hang_vip_id: 'hang_vip_id',
+  tong_chi_tieu_xet_hang: 'tong_chi_tieu_xet_hang',
+  tong_chi_tieu_tich_luy: 'tong_chi_tieu_tich_luy',
+  tong_don_hoan_thanh: 'tong_don_hoan_thanh',
+  ngay_dat_hang: 'ngay_dat_hang',
+  ngay_het_han: 'ngay_het_han',
+  trang_thai: 'trang_thai',
+  ghi_chu: 'ghi_chu',
+  nguoi_cap_nhat_id: 'nguoi_cap_nhat_id',
+  createdAt: 'createdAt',
+  updatedAt: 'updatedAt'
+} as const
+
+export type ThanhVienVipScalarFieldEnum = (typeof ThanhVienVipScalarFieldEnum)[keyof typeof ThanhVienVipScalarFieldEnum]
+
+
+export const VoucherScalarFieldEnum = {
+  id: 'id',
+  ma_voucher: 'ma_voucher',
+  ten_voucher: 'ten_voucher',
+  mo_ta: 'mo_ta',
+  loai_giam_gia: 'loai_giam_gia',
+  gia_tri_giam: 'gia_tri_giam',
+  giam_toi_da: 'giam_toi_da',
+  don_toi_thieu: 'don_toi_thieu',
+  so_luong_phat_hanh: 'so_luong_phat_hanh',
+  so_luong_da_dung: 'so_luong_da_dung',
+  gioi_han_moi_khach: 'gioi_han_moi_khach',
+  kieu_phan_phoi: 'kieu_phan_phoi',
+  doi_tuong_ap_dung: 'doi_tuong_ap_dung',
+  hang_vip_toi_thieu_id: 'hang_vip_toi_thieu_id',
+  pham_vi_ap_dung: 'pham_vi_ap_dung',
+  ma_phong: 'ma_phong',
+  loai_hinh_id: 'loai_hinh_id',
+  vi_tri_id: 'vi_tri_id',
+  cho_phep_dung_chung_vip: 'cho_phep_dung_chung_vip',
+  ngay_bat_dau: 'ngay_bat_dau',
+  ngay_ket_thuc: 'ngay_ket_thuc',
+  so_ngay_hieu_luc_sau_nhan: 'so_ngay_hieu_luc_sau_nhan',
+  trang_thai: 'trang_thai',
+  nguoi_tao_id: 'nguoi_tao_id',
+  deletedBy: 'deletedBy',
+  isDeleted: 'isDeleted',
+  deletedAt: 'deletedAt',
+  createdAt: 'createdAt',
+  updatedAt: 'updatedAt'
+} as const
+
+export type VoucherScalarFieldEnum = (typeof VoucherScalarFieldEnum)[keyof typeof VoucherScalarFieldEnum]
+
+
+export const VoucherKhachHangScalarFieldEnum = {
+  id: 'id',
+  voucher_id: 'voucher_id',
+  ma_nguoi_dung: 'ma_nguoi_dung',
+  nguon_nhan: 'nguon_nhan',
+  ma_dot_cap: 'ma_dot_cap',
+  trang_thai: 'trang_thai',
+  ngay_nhan: 'ngay_nhan',
+  ngay_het_han: 'ngay_het_han',
+  ngay_su_dung: 'ngay_su_dung',
+  dat_phong_id: 'dat_phong_id',
+  so_tien_giam_thuc_te: 'so_tien_giam_thuc_te',
+  nguoi_cap_id: 'nguoi_cap_id',
+  ly_do_hoan_huy: 'ly_do_hoan_huy',
+  createdAt: 'createdAt',
+  updatedAt: 'updatedAt'
+} as const
+
+export type VoucherKhachHangScalarFieldEnum = (typeof VoucherKhachHangScalarFieldEnum)[keyof typeof VoucherKhachHangScalarFieldEnum]
+
+
+export const HinhAnhLoaiPhongScalarFieldEnum = {
+  ma_loai_phong: 'ma_loai_phong',
+  ma_hinh_anh: 'ma_hinh_anh',
+  la_anh_dai_dien: 'la_anh_dai_dien',
+  thu_tu: 'thu_tu'
+} as const
+
+export type HinhAnhLoaiPhongScalarFieldEnum = (typeof HinhAnhLoaiPhongScalarFieldEnum)[keyof typeof HinhAnhLoaiPhongScalarFieldEnum]
+
+
+export const LoaiPhongScalarFieldEnum = {
+  id: 'id',
+  ma_phong: 'ma_phong',
+  ten_loai_phong: 'ten_loai_phong',
+  mo_ta: 'mo_ta',
+  dien_tich: 'dien_tich',
+  loai_giuong: 'loai_giuong',
+  so_giuong: 'so_giuong',
+  so_khach_toi_da: 'so_khach_toi_da',
+  so_luong_phong: 'so_luong_phong',
+  gia_tien: 'gia_tien',
+  phu_thu_tre_em: 'phu_thu_tre_em',
+  phu_thu_thu_cung: 'phu_thu_thu_cung',
+  cho_phep_thu_cung: 'cho_phep_thu_cung',
+  so_thu_cung_toi_da: 'so_thu_cung_toi_da',
+  huong_nhin: 'huong_nhin',
+  co_bua_sang: 'co_bua_sang',
+  co_ban_cong: 'co_ban_cong',
+  co_bon_tam: 'co_bon_tam',
+  hinh_anh: 'hinh_anh',
+  trang_thai: 'trang_thai',
+  thu_tu: 'thu_tu',
+  deletedBy: 'deletedBy',
+  isDeleted: 'isDeleted',
+  deletedAt: 'deletedAt',
+  createdAt: 'createdAt',
+  updatedAt: 'updatedAt',
+  phong_tam_rieng: 'phong_tam_rieng'
+} as const
+
+export type LoaiPhongScalarFieldEnum = (typeof LoaiPhongScalarFieldEnum)[keyof typeof LoaiPhongScalarFieldEnum]
+
+
+export const GiuongKhuVucScalarFieldEnum = {
+  id: 'id',
+  ma_khu_vuc: 'ma_khu_vuc',
+  loai_giuong: 'loai_giuong',
+  so_luong: 'so_luong'
+} as const
+
+export type GiuongKhuVucScalarFieldEnum = (typeof GiuongKhuVucScalarFieldEnum)[keyof typeof GiuongKhuVucScalarFieldEnum]
+
+
+export const KhuVucNguScalarFieldEnum = {
+  id: 'id',
+  ma_phong: 'ma_phong',
+  ten_khu_vuc: 'ten_khu_vuc',
+  loai_khu_vuc: 'loai_khu_vuc',
+  co_phong_tam_rieng: 'co_phong_tam_rieng',
+  thu_tu: 'thu_tu',
+  createdAt: 'createdAt',
+  updatedAt: 'updatedAt'
+} as const
+
+export type KhuVucNguScalarFieldEnum = (typeof KhuVucNguScalarFieldEnum)[keyof typeof KhuVucNguScalarFieldEnum]
 
 
 export const SortOrder = {
@@ -197,6 +595,14 @@ export const SortOrder = {
 } as const
 
 export type SortOrder = (typeof SortOrder)[keyof typeof SortOrder]
+
+
+export const NullableJsonNullValueInput = {
+  DbNull: DbNull,
+  JsonNull: JsonNull
+} as const
+
+export type NullableJsonNullValueInput = (typeof NullableJsonNullValueInput)[keyof typeof NullableJsonNullValueInput]
 
 
 export const NullsOrder = {
@@ -214,6 +620,20 @@ export const BinhLuanOrderByRelevanceFieldEnum = {
 export type BinhLuanOrderByRelevanceFieldEnum = (typeof BinhLuanOrderByRelevanceFieldEnum)[keyof typeof BinhLuanOrderByRelevanceFieldEnum]
 
 
+export const DatPhongOrderByRelevanceFieldEnum = {
+  ten_loai_phong_snapshot: 'ten_loai_phong_snapshot',
+  ten_hang_vip_snapshot: 'ten_hang_vip_snapshot',
+  ma_voucher_snapshot: 'ma_voucher_snapshot',
+  ten_nguoi_dat: 'ten_nguoi_dat',
+  sdt_nguoi_dat: 'sdt_nguoi_dat',
+  email_nguoi_dat: 'email_nguoi_dat',
+  yeu_cau_dac_biet: 'yeu_cau_dac_biet',
+  ly_do_huy: 'ly_do_huy'
+} as const
+
+export type DatPhongOrderByRelevanceFieldEnum = (typeof DatPhongOrderByRelevanceFieldEnum)[keyof typeof DatPhongOrderByRelevanceFieldEnum]
+
+
 export const NguoiDungOrderByRelevanceFieldEnum = {
   name: 'name',
   email: 'email',
@@ -228,7 +648,8 @@ export type NguoiDungOrderByRelevanceFieldEnum = (typeof NguoiDungOrderByRelevan
 export const PhongOrderByRelevanceFieldEnum = {
   ten_phong: 'ten_phong',
   mo_ta: 'mo_ta',
-  hinh_anh: 'hinh_anh'
+  hinh_anh: 'hinh_anh',
+  dia_chi_chi_tiet: 'dia_chi_chi_tiet'
 } as const
 
 export type PhongOrderByRelevanceFieldEnum = (typeof PhongOrderByRelevanceFieldEnum)[keyof typeof PhongOrderByRelevanceFieldEnum]
@@ -250,4 +671,132 @@ export const ViTriOrderByRelevanceFieldEnum = {
 } as const
 
 export type ViTriOrderByRelevanceFieldEnum = (typeof ViTriOrderByRelevanceFieldEnum)[keyof typeof ViTriOrderByRelevanceFieldEnum]
+
+
+export const LoaiHinhKinhDoanhOrderByRelevanceFieldEnum = {
+  ten_loai: 'ten_loai'
+} as const
+
+export type LoaiHinhKinhDoanhOrderByRelevanceFieldEnum = (typeof LoaiHinhKinhDoanhOrderByRelevanceFieldEnum)[keyof typeof LoaiHinhKinhDoanhOrderByRelevanceFieldEnum]
+
+
+export const JsonNullValueFilter = {
+  DbNull: DbNull,
+  JsonNull: JsonNull,
+  AnyNull: AnyNull
+} as const
+
+export type JsonNullValueFilter = (typeof JsonNullValueFilter)[keyof typeof JsonNullValueFilter]
+
+
+export const QueryMode = {
+  default: 'default',
+  insensitive: 'insensitive'
+} as const
+
+export type QueryMode = (typeof QueryMode)[keyof typeof QueryMode]
+
+
+export const ThanhToanOrderByRelevanceFieldEnum = {
+  order_id: 'order_id',
+  trans_id: 'trans_id',
+  ghi_chu: 'ghi_chu',
+  ma_phan_hoi_cong: 'ma_phan_hoi_cong'
+} as const
+
+export type ThanhToanOrderByRelevanceFieldEnum = (typeof ThanhToanOrderByRelevanceFieldEnum)[keyof typeof ThanhToanOrderByRelevanceFieldEnum]
+
+
+export const DangKyChuPhongOrderByRelevanceFieldEnum = {
+  cccd: 'cccd',
+  so_dien_thoai: 'so_dien_thoai',
+  ly_do_dang_ky: 'ly_do_dang_ky',
+  ghi_chu_admin: 'ghi_chu_admin'
+} as const
+
+export type DangKyChuPhongOrderByRelevanceFieldEnum = (typeof DangKyChuPhongOrderByRelevanceFieldEnum)[keyof typeof DangKyChuPhongOrderByRelevanceFieldEnum]
+
+
+export const ThongBaoOrderByRelevanceFieldEnum = {
+  loai: 'loai',
+  tieu_de: 'tieu_de',
+  noi_dung: 'noi_dung',
+  duong_dan: 'duong_dan'
+} as const
+
+export type ThongBaoOrderByRelevanceFieldEnum = (typeof ThongBaoOrderByRelevanceFieldEnum)[keyof typeof ThongBaoOrderByRelevanceFieldEnum]
+
+
+export const HinhAnhOrderByRelevanceFieldEnum = {
+  url_anh: 'url_anh'
+} as const
+
+export type HinhAnhOrderByRelevanceFieldEnum = (typeof HinhAnhOrderByRelevanceFieldEnum)[keyof typeof HinhAnhOrderByRelevanceFieldEnum]
+
+
+export const HoanTienOrderByRelevanceFieldEnum = {
+  ly_do: 'ly_do'
+} as const
+
+export type HoanTienOrderByRelevanceFieldEnum = (typeof HoanTienOrderByRelevanceFieldEnum)[keyof typeof HoanTienOrderByRelevanceFieldEnum]
+
+
+export const HangVipOrderByRelevanceFieldEnum = {
+  ma_hang: 'ma_hang',
+  ten_hang: 'ten_hang',
+  mo_ta: 'mo_ta',
+  quyen_loi_mo_ta: 'quyen_loi_mo_ta',
+  mau_huy_hieu: 'mau_huy_hieu'
+} as const
+
+export type HangVipOrderByRelevanceFieldEnum = (typeof HangVipOrderByRelevanceFieldEnum)[keyof typeof HangVipOrderByRelevanceFieldEnum]
+
+
+export const LichSuHangVipOrderByRelevanceFieldEnum = {
+  ly_do: 'ly_do'
+} as const
+
+export type LichSuHangVipOrderByRelevanceFieldEnum = (typeof LichSuHangVipOrderByRelevanceFieldEnum)[keyof typeof LichSuHangVipOrderByRelevanceFieldEnum]
+
+
+export const ThanhVienVipOrderByRelevanceFieldEnum = {
+  ghi_chu: 'ghi_chu'
+} as const
+
+export type ThanhVienVipOrderByRelevanceFieldEnum = (typeof ThanhVienVipOrderByRelevanceFieldEnum)[keyof typeof ThanhVienVipOrderByRelevanceFieldEnum]
+
+
+export const VoucherOrderByRelevanceFieldEnum = {
+  ma_voucher: 'ma_voucher',
+  ten_voucher: 'ten_voucher',
+  mo_ta: 'mo_ta'
+} as const
+
+export type VoucherOrderByRelevanceFieldEnum = (typeof VoucherOrderByRelevanceFieldEnum)[keyof typeof VoucherOrderByRelevanceFieldEnum]
+
+
+export const VoucherKhachHangOrderByRelevanceFieldEnum = {
+  ma_dot_cap: 'ma_dot_cap',
+  ly_do_hoan_huy: 'ly_do_hoan_huy'
+} as const
+
+export type VoucherKhachHangOrderByRelevanceFieldEnum = (typeof VoucherKhachHangOrderByRelevanceFieldEnum)[keyof typeof VoucherKhachHangOrderByRelevanceFieldEnum]
+
+
+export const LoaiPhongOrderByRelevanceFieldEnum = {
+  ten_loai_phong: 'ten_loai_phong',
+  mo_ta: 'mo_ta',
+  loai_giuong: 'loai_giuong',
+  huong_nhin: 'huong_nhin',
+  hinh_anh: 'hinh_anh'
+} as const
+
+export type LoaiPhongOrderByRelevanceFieldEnum = (typeof LoaiPhongOrderByRelevanceFieldEnum)[keyof typeof LoaiPhongOrderByRelevanceFieldEnum]
+
+
+export const KhuVucNguOrderByRelevanceFieldEnum = {
+  ten_khu_vuc: 'ten_khu_vuc'
+} as const
+
+export type KhuVucNguOrderByRelevanceFieldEnum = (typeof KhuVucNguOrderByRelevanceFieldEnum)[keyof typeof KhuVucNguOrderByRelevanceFieldEnum]
 

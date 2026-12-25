@@ -1,21 +1,25 @@
 import {
-  Injectable,
   BadRequestException,
+  Injectable,
   UnauthorizedException,
 } from '@nestjs/common';
-import { registerDTO } from './dto/register-auth.dto';
-import { PrismaService } from 'src/modules-system/prisma/prisma.service';
 import bcrypt from 'bcrypt';
-import { LoginDto } from './dto/login-auth.dto';
+import { PrismaService } from 'src/modules-system/prisma/prisma.service';
 import { TokenService } from 'src/modules-system/token/token.service';
-import { Request } from 'express';
-
+import {
+  AccessTokenPayload,
+  RefreshTokenPayload,
+} from 'src/modules-system/token/dto/token-dto';
+import { LoginDto } from './dto/login-auth.dto';
+import { TokenDto } from './dto/refresh-token.dto';
+import { registerDTO } from './dto/register-auth.dto';
+import type { Request } from 'express';
 @Injectable()
 export class AuthService {
   constructor(
     private prisma: PrismaService,
     private tokenService: TokenService,
-  ) { }
+  ) {}
 
   async register(body: registerDTO) {
     const { name, email, pass_word, phone, birth_day, gender } = body;
@@ -27,102 +31,123 @@ export class AuthService {
     }
 
     const userExist = await this.prisma.nguoiDung.findUnique({
-      where: {
-        email: email,
-      },
+      where: { email },
+      select: { id: true, isDeleted: true },
     });
     if (userExist) {
+      if (userExist.isDeleted) {
+        throw new BadRequestException(
+          'Email này thuộc tài khoản đã bị vô hiệu hóa, vui lòng liên hệ hỗ trợ',
+        );
+      }
       throw new BadRequestException(
-        'người dùng đã tồn tại, vui lòng đăng nhập',
+        'Người dùng đã tồn tại, vui lòng đăng nhập',
       );
     }
-    const passwordHash = bcrypt.hashSync(pass_word, 10);
 
-    const userNew = await this.prisma.nguoiDung.create({
+    await this.prisma.nguoiDung.create({
       data: {
-        name: name,
-        email: email,
-        pass_word: passwordHash,
-        phone: phone,
+        name,
+        email,
+        pass_word: bcrypt.hashSync(pass_word, 10),
+        phone,
         birth_day: birthDayValue,
-        gender: gender,
+        gender,
       },
     });
-    console.log({ email, pass_word, userExist, userNew });
     return true;
-
   }
 
   async login(body: LoginDto) {
     const { email, pass_word } = body;
 
-    const userExist = await this.prisma.nguoiDung.findUnique({
+    const userExist = await this.prisma.nguoiDung.findFirst({
       where: {
         email: email,
+        isDeleted: false,
       },
-      omit: {
-        pass_word: false,
-      },
+      omit: { pass_word: false },
     });
     if (!userExist) {
-      throw new BadRequestException(
-        'tài khoản chưa tồn tại , vui lòng đăng kí',
-      );
+      throw new BadRequestException('Tài khoản chưa tồn tại, vui lòng đăng ký');
     }
-
     const isPassword = bcrypt.compareSync(pass_word, userExist.pass_word);
 
     if (!isPassword) {
-      throw new BadRequestException(
-        'mật khẩu không chính xác ,vui lòng thử lại',
-      );
+      throw new BadRequestException('Email và mật khẩu không chính xác');
     }
-
     const accessToken = this.tokenService.createAccessToken(userExist.id);
     const refreshToken = this.tokenService.createRefreshToken(userExist.id);
 
     return {
-      accessToken: accessToken,
-      refreshToken: refreshToken,
+      accessToken,
+      refreshToken,
+      user: this.toAuthUser(userExist),
     };
   }
 
-  async refreshToken(req: Request) {
-    const { accessToken, refreshToken } = req.cookies;
+  async refreshToken(body: TokenDto, req: Request) {
+    const accessToken = body.accessToken ?? req.cookies?.accessToken;
+    const refreshToken = body.refreshToken ?? req.cookies?.refreshToken;
 
+    //kiểm tra AT & RT có tồn tại trong cookie không
     if (!accessToken) {
       throw new UnauthorizedException('không có accesstoken để kiểm tra');
     }
     if (!refreshToken) {
-      throw new UnauthorizedException('Không có refreshtoken để kiểm tra');
+      throw new UnauthorizedException('không có refreshToken để kiểm tra');
     }
 
-    const decodeAccessToken: any = this.tokenService.verifyAccessToken(
-      accessToken,
-      { ignoreExpiration: true },
-    );
+    // Lỗi jwt (hết hạn/sai chữ ký) không phải HttpException nên Nest trả 500; quy về 401.
+    let decodedAccessToken: AccessTokenPayload;
+    let decodedRefreshToken: RefreshTokenPayload;
+    try {
+      decodedAccessToken = this.tokenService.verifyAccessToken(accessToken, {
+        ignoreExpiration: true,
+      });
+      decodedRefreshToken = this.tokenService.verifyRefreshToken(refreshToken);
+    } catch {
+      throw new UnauthorizedException(
+        'Phiên đăng nhập đã hết hạn, vui lòng đăng nhập lại.',
+      );
+    }
 
-    const decodeRefreshToken: any =
-      this.tokenService.verifyRefreshToken(refreshToken);
-
-    if (decodeAccessToken.userId !== decodeRefreshToken.userId) {
+    if (decodedAccessToken.userId !== decodedRefreshToken.userId) {
       throw new UnauthorizedException('Token không hợp lệ');
     }
 
-    const userExist = await this.prisma.nguoiDung.findUnique({
+    const user = await this.prisma.nguoiDung.findFirst({
       where: {
-        id: decodeAccessToken.userId,
+        id: decodedAccessToken.userId,
+        isDeleted: false,
       },
     });
-    if (!userExist) {
-      throw new UnauthorizedException('không tìm thấy user trong db');
+    if (!user) {
+      throw new UnauthorizedException('Người dùng không tồn tại');
     }
-    const accessTokenNew = this.tokenService.createAccessToken(userExist.id);
-    const refreshTokenNew = this.tokenService.createRefreshToken(userExist.id);
+    const accessTokenNew = this.tokenService.createAccessToken(user.id);
+    const refreshTokenNew = this.tokenService.createRefreshToken(user.id);
 
     return {
       accessToken: accessTokenNew,
       refreshToken: refreshTokenNew,
+      user: this.toAuthUser(user),
+    };
+  }
+
+  private toAuthUser(user: {
+    id: number;
+    name: string;
+    email: string;
+    roleId: number;
+    avatar: string | null;
+  }) {
+    return {
+      id: user.id,
+      name: user.name,
+      email: user.email,
+      roleId: user.roleId,
+      avatar: user.avatar,
     };
   }
 }

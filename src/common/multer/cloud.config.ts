@@ -1,13 +1,16 @@
 import {
   BadRequestException,
   InternalServerErrorException,
+  Logger,
 } from '@nestjs/common';
 import { v2 as cloudinary, type UploadApiResponse } from 'cloudinary';
 import { memoryStorage } from 'multer';
 import { CLOUDINARY_URL } from '../constant/app.constant';
 
 export const CLOUDINARY_FOLDER = 'airbnb';
+export const MAX_ROOM_IMAGES = 10;
 const MAX_FILE_SIZE = 5 * 1024 * 1024;
+const logger = new Logger('Cloudinary');
 
 if (!CLOUDINARY_URL) {
   throw new Error('Missing CLOUDINARY_URL in .env');
@@ -33,7 +36,7 @@ export const multerImageOptions = {
     callback: (error: Error | null, acceptFile: boolean) => void,
   ) => {
     if (!file.mimetype.startsWith('image/')) {
-      callback(new BadRequestException('Chi nhan file hinh anh'), false);
+      callback(new BadRequestException('Chỉ nhận file hình ảnh'), false);
       return;
     }
 
@@ -46,7 +49,7 @@ export const uploadImageToCloudinary = async (
   folder = CLOUDINARY_FOLDER,
 ) => {
   if (!file || !file.buffer) {
-    throw new BadRequestException('Vui long gui file hinh_anh');
+    throw new BadRequestException('Vui lòng gửi file hình ảnh');
   }
 
   try {
@@ -71,8 +74,8 @@ export const uploadImageToCloudinary = async (
 
     return result.secure_url;
   } catch (error) {
-    console.error('Cloudinary upload error:', error);
-    throw new InternalServerErrorException('Upload hinh anh len Cloudinary that bai');
+    logger.error('Cloudinary upload error:', error);
+    throw new InternalServerErrorException('Tải hình ảnh lên Cloudinary thất bại');
   }
 };
 
@@ -128,7 +131,76 @@ export const deleteImageFromCloudinary = async (imageUrl?: string | null) => {
       throw new Error(`Cloudinary destroy failed: ${result.result}`);
     }
   } catch (error) {
-    console.error('Cloudinary delete error:', error);
-    throw new InternalServerErrorException('Xoa hinh anh tren Cloudinary that bai');
+    logger.error('Cloudinary delete error:', error);
+    throw new InternalServerErrorException('Xóa hình ảnh trên Cloudinary thất bại');
   }
+};
+
+export const deleteMultipleImagesFromCloudinary = async (
+  imageUrls: Array<string | null | undefined>,
+) => {
+  const uniqueUrls = Array.from(
+    new Set(
+      imageUrls.filter(
+        (url): url is string => typeof url === 'string' && url.trim().length > 0,
+      ),
+    ),
+  );
+
+  await Promise.all(
+    uniqueUrls.map(async (url) => {
+      try {
+        await deleteImageFromCloudinary(url);
+      } catch (error) {
+        logger.error(`Failed to delete image from Cloudinary (${url}):`, error);
+      }
+    }),
+  );
+};
+
+export const uploadMultipleImagesToCloudinary = async (
+  files: Express.Multer.File[],
+  folder = CLOUDINARY_FOLDER,
+): Promise<string[]> => {
+  if (!files || !files.length) {
+    throw new BadRequestException('Vui lòng gửi ít nhất 1 file hình ảnh');
+  }
+
+  if (files.length > MAX_ROOM_IMAGES) {
+    throw new BadRequestException(
+      `Số lượng ảnh tối đa trong một lần tải lên là ${MAX_ROOM_IMAGES}`,
+    );
+  }
+
+  for (const file of files) {
+    if (!file || !file.buffer || !file.mimetype?.startsWith('image/')) {
+      throw new BadRequestException('Tất cả các file gửi lên phải là hình ảnh hợp lệ');
+    }
+  }
+
+  const results = await Promise.allSettled(
+    files.map((file) => uploadImageToCloudinary(file, folder)),
+  );
+
+  const uploadedUrls: string[] = [];
+  let hasFailed = false;
+
+  for (const item of results) {
+    if (item.status === 'fulfilled') {
+      uploadedUrls.push(item.value);
+    } else {
+      hasFailed = true;
+    }
+  }
+
+  if (hasFailed) {
+    if (uploadedUrls.length > 0) {
+      await deleteMultipleImagesFromCloudinary(uploadedUrls);
+    }
+    throw new InternalServerErrorException(
+      'Upload danh sách hình ảnh lên Cloudinary thất bại',
+    );
+  }
+
+  return uploadedUrls;
 };

@@ -29,27 +29,93 @@ export type AggregateDatPhong = {
 export type DatPhongAvgAggregateOutputType = {
   id: number | null
   ma_phong: number | null
+  loai_phong_id: number | null
+  so_luong_phong_dat: number | null
   ma_nguoi_dat: number | null
   so_luong_khach: number | null
+  so_nguoi_lon: number | null
+  so_tre_em: number | null
+  so_thu_cung: number | null
+  gia_don_vi: runtime.Decimal | null
+  tong_tien: runtime.Decimal | null
+  tien_phong: runtime.Decimal | null
+  phu_thu_tre_em: runtime.Decimal | null
+  phu_thu_thu_cung: runtime.Decimal | null
+  tam_tinh: runtime.Decimal | null
+  hang_vip_id: number | null
+  ty_le_giam_vip: runtime.Decimal | null
+  tien_giam_vip: runtime.Decimal | null
+  voucher_id: number | null
+  tien_giam_voucher: runtime.Decimal | null
+  tong_giam_gia: runtime.Decimal | null
+  nguoi_huy_id: number | null
   deletedBy: number | null
 }
 
 export type DatPhongSumAggregateOutputType = {
   id: number | null
   ma_phong: number | null
+  loai_phong_id: number | null
+  so_luong_phong_dat: number | null
   ma_nguoi_dat: number | null
   so_luong_khach: number | null
+  so_nguoi_lon: number | null
+  so_tre_em: number | null
+  so_thu_cung: number | null
+  gia_don_vi: runtime.Decimal | null
+  tong_tien: runtime.Decimal | null
+  tien_phong: runtime.Decimal | null
+  phu_thu_tre_em: runtime.Decimal | null
+  phu_thu_thu_cung: runtime.Decimal | null
+  tam_tinh: runtime.Decimal | null
+  hang_vip_id: number | null
+  ty_le_giam_vip: runtime.Decimal | null
+  tien_giam_vip: runtime.Decimal | null
+  voucher_id: number | null
+  tien_giam_voucher: runtime.Decimal | null
+  tong_giam_gia: runtime.Decimal | null
+  nguoi_huy_id: number | null
   deletedBy: number | null
 }
 
 export type DatPhongMinAggregateOutputType = {
   id: number | null
   ma_phong: number | null
+  loai_phong_id: number | null
+  ten_loai_phong_snapshot: string | null
+  so_luong_phong_dat: number | null
   ma_nguoi_dat: number | null
   ngay_den: Date | null
   ngay_di: Date | null
   so_luong_khach: number | null
+  so_nguoi_lon: number | null
+  so_tre_em: number | null
+  so_thu_cung: number | null
+  gia_don_vi: runtime.Decimal | null
+  tong_tien: runtime.Decimal | null
+  tien_phong: runtime.Decimal | null
+  phu_thu_tre_em: runtime.Decimal | null
+  phu_thu_thu_cung: runtime.Decimal | null
+  tam_tinh: runtime.Decimal | null
+  hang_vip_id: number | null
+  ten_hang_vip_snapshot: string | null
+  ty_le_giam_vip: runtime.Decimal | null
+  tien_giam_vip: runtime.Decimal | null
+  voucher_id: number | null
+  ma_voucher_snapshot: string | null
+  tien_giam_voucher: runtime.Decimal | null
+  tong_giam_gia: runtime.Decimal | null
   trang_thai: $Enums.DatPhong_trang_thai | null
+  het_han_giu_cho: Date | null
+  ten_nguoi_dat: string | null
+  sdt_nguoi_dat: string | null
+  email_nguoi_dat: string | null
+  yeu_cau_dac_biet: string | null
+  check_in_thuc_te: Date | null
+  check_out_thuc_te: Date | null
+  ngay_huy: Date | null
+  ly_do_huy: string | null
+  nguoi_huy_id: number | null
   deletedBy: number | null
   isDeleted: boolean | null
   deletedAt: Date | null
@@ -60,11 +126,41 @@ export type DatPhongMinAggregateOutputType = {
 export type DatPhongMaxAggregateOutputType = {
   id: number | null
   ma_phong: number | null
+  loai_phong_id: number | null
+  ten_loai_phong_snapshot: string | null
+  so_luong_phong_dat: number | null
   ma_nguoi_dat: number | null
   ngay_den: Date | null
   ngay_di: Date | null
   so_luong_khach: number | null
+  so_nguoi_lon: number | null
+  so_tre_em: number | null
+  so_thu_cung: number | null
+  gia_don_vi: runtime.Decimal | null
+  tong_tien: runtime.Decimal | null
+  tien_phong: runtime.Decimal | null
+  phu_thu_tre_em: runtime.Decimal | null
+  phu_thu_thu_cung: runtime.Decimal | null
+  tam_tinh: runtime.Decimal | null
+  hang_vip_id: number | null
+  ten_hang_vip_snapshot: string | null
+  ty_le_giam_vip: runtime.Decimal | null
+  tien_giam_vip: runtime.Decimal | null
+  voucher_id: number | null
+  ma_voucher_snapshot: string | null
+  tien_giam_voucher: runtime.Decimal | null
+  tong_giam_gia: runtime.Decimal | null
   trang_thai: $Enums.DatPhong_trang_thai | null
+  het_han_giu_cho: Date | null
+  ten_nguoi_dat: string | null
+  sdt_nguoi_dat: string | null
+  email_nguoi_dat: string | null
+  yeu_cau_dac_biet: string | null
+  check_in_thuc_te: Date | null
+  check_out_thuc_te: Date | null
+  ngay_huy: Date | null
+  ly_do_huy: string | null
+  nguoi_huy_id: number | null
   deletedBy: number | null
   isDeleted: boolean | null
   deletedAt: Date | null
@@ -75,11 +171,41 @@ export type DatPhongMaxAggregateOutputType = {
 export type DatPhongCountAggregateOutputType = {
   id: number
   ma_phong: number
+  loai_phong_id: number
+  ten_loai_phong_snapshot: number
+  so_luong_phong_dat: number
   ma_nguoi_dat: number
   ngay_den: number
   ngay_di: number
   so_luong_khach: number
+  so_nguoi_lon: number
+  so_tre_em: number
+  so_thu_cung: number
+  gia_don_vi: number
+  tong_tien: number
+  tien_phong: number
+  phu_thu_tre_em: number
+  phu_thu_thu_cung: number
+  tam_tinh: number
+  hang_vip_id: number
+  ten_hang_vip_snapshot: number
+  ty_le_giam_vip: number
+  tien_giam_vip: number
+  voucher_id: number
+  ma_voucher_snapshot: number
+  tien_giam_voucher: number
+  tong_giam_gia: number
   trang_thai: number
+  het_han_giu_cho: number
+  ten_nguoi_dat: number
+  sdt_nguoi_dat: number
+  email_nguoi_dat: number
+  yeu_cau_dac_biet: number
+  check_in_thuc_te: number
+  check_out_thuc_te: number
+  ngay_huy: number
+  ly_do_huy: number
+  nguoi_huy_id: number
   deletedBy: number
   isDeleted: number
   deletedAt: number
@@ -92,27 +218,93 @@ export type DatPhongCountAggregateOutputType = {
 export type DatPhongAvgAggregateInputType = {
   id?: true
   ma_phong?: true
+  loai_phong_id?: true
+  so_luong_phong_dat?: true
   ma_nguoi_dat?: true
   so_luong_khach?: true
+  so_nguoi_lon?: true
+  so_tre_em?: true
+  so_thu_cung?: true
+  gia_don_vi?: true
+  tong_tien?: true
+  tien_phong?: true
+  phu_thu_tre_em?: true
+  phu_thu_thu_cung?: true
+  tam_tinh?: true
+  hang_vip_id?: true
+  ty_le_giam_vip?: true
+  tien_giam_vip?: true
+  voucher_id?: true
+  tien_giam_voucher?: true
+  tong_giam_gia?: true
+  nguoi_huy_id?: true
   deletedBy?: true
 }
 
 export type DatPhongSumAggregateInputType = {
   id?: true
   ma_phong?: true
+  loai_phong_id?: true
+  so_luong_phong_dat?: true
   ma_nguoi_dat?: true
   so_luong_khach?: true
+  so_nguoi_lon?: true
+  so_tre_em?: true
+  so_thu_cung?: true
+  gia_don_vi?: true
+  tong_tien?: true
+  tien_phong?: true
+  phu_thu_tre_em?: true
+  phu_thu_thu_cung?: true
+  tam_tinh?: true
+  hang_vip_id?: true
+  ty_le_giam_vip?: true
+  tien_giam_vip?: true
+  voucher_id?: true
+  tien_giam_voucher?: true
+  tong_giam_gia?: true
+  nguoi_huy_id?: true
   deletedBy?: true
 }
 
 export type DatPhongMinAggregateInputType = {
   id?: true
   ma_phong?: true
+  loai_phong_id?: true
+  ten_loai_phong_snapshot?: true
+  so_luong_phong_dat?: true
   ma_nguoi_dat?: true
   ngay_den?: true
   ngay_di?: true
   so_luong_khach?: true
+  so_nguoi_lon?: true
+  so_tre_em?: true
+  so_thu_cung?: true
+  gia_don_vi?: true
+  tong_tien?: true
+  tien_phong?: true
+  phu_thu_tre_em?: true
+  phu_thu_thu_cung?: true
+  tam_tinh?: true
+  hang_vip_id?: true
+  ten_hang_vip_snapshot?: true
+  ty_le_giam_vip?: true
+  tien_giam_vip?: true
+  voucher_id?: true
+  ma_voucher_snapshot?: true
+  tien_giam_voucher?: true
+  tong_giam_gia?: true
   trang_thai?: true
+  het_han_giu_cho?: true
+  ten_nguoi_dat?: true
+  sdt_nguoi_dat?: true
+  email_nguoi_dat?: true
+  yeu_cau_dac_biet?: true
+  check_in_thuc_te?: true
+  check_out_thuc_te?: true
+  ngay_huy?: true
+  ly_do_huy?: true
+  nguoi_huy_id?: true
   deletedBy?: true
   isDeleted?: true
   deletedAt?: true
@@ -123,11 +315,41 @@ export type DatPhongMinAggregateInputType = {
 export type DatPhongMaxAggregateInputType = {
   id?: true
   ma_phong?: true
+  loai_phong_id?: true
+  ten_loai_phong_snapshot?: true
+  so_luong_phong_dat?: true
   ma_nguoi_dat?: true
   ngay_den?: true
   ngay_di?: true
   so_luong_khach?: true
+  so_nguoi_lon?: true
+  so_tre_em?: true
+  so_thu_cung?: true
+  gia_don_vi?: true
+  tong_tien?: true
+  tien_phong?: true
+  phu_thu_tre_em?: true
+  phu_thu_thu_cung?: true
+  tam_tinh?: true
+  hang_vip_id?: true
+  ten_hang_vip_snapshot?: true
+  ty_le_giam_vip?: true
+  tien_giam_vip?: true
+  voucher_id?: true
+  ma_voucher_snapshot?: true
+  tien_giam_voucher?: true
+  tong_giam_gia?: true
   trang_thai?: true
+  het_han_giu_cho?: true
+  ten_nguoi_dat?: true
+  sdt_nguoi_dat?: true
+  email_nguoi_dat?: true
+  yeu_cau_dac_biet?: true
+  check_in_thuc_te?: true
+  check_out_thuc_te?: true
+  ngay_huy?: true
+  ly_do_huy?: true
+  nguoi_huy_id?: true
   deletedBy?: true
   isDeleted?: true
   deletedAt?: true
@@ -138,11 +360,41 @@ export type DatPhongMaxAggregateInputType = {
 export type DatPhongCountAggregateInputType = {
   id?: true
   ma_phong?: true
+  loai_phong_id?: true
+  ten_loai_phong_snapshot?: true
+  so_luong_phong_dat?: true
   ma_nguoi_dat?: true
   ngay_den?: true
   ngay_di?: true
   so_luong_khach?: true
+  so_nguoi_lon?: true
+  so_tre_em?: true
+  so_thu_cung?: true
+  gia_don_vi?: true
+  tong_tien?: true
+  tien_phong?: true
+  phu_thu_tre_em?: true
+  phu_thu_thu_cung?: true
+  tam_tinh?: true
+  hang_vip_id?: true
+  ten_hang_vip_snapshot?: true
+  ty_le_giam_vip?: true
+  tien_giam_vip?: true
+  voucher_id?: true
+  ma_voucher_snapshot?: true
+  tien_giam_voucher?: true
+  tong_giam_gia?: true
   trang_thai?: true
+  het_han_giu_cho?: true
+  ten_nguoi_dat?: true
+  sdt_nguoi_dat?: true
+  email_nguoi_dat?: true
+  yeu_cau_dac_biet?: true
+  check_in_thuc_te?: true
+  check_out_thuc_te?: true
+  ngay_huy?: true
+  ly_do_huy?: true
+  nguoi_huy_id?: true
   deletedBy?: true
   isDeleted?: true
   deletedAt?: true
@@ -240,11 +492,41 @@ export type DatPhongGroupByArgs<ExtArgs extends runtime.Types.Extensions.Interna
 export type DatPhongGroupByOutputType = {
   id: number
   ma_phong: number
+  loai_phong_id: number | null
+  ten_loai_phong_snapshot: string | null
+  so_luong_phong_dat: number
   ma_nguoi_dat: number
   ngay_den: Date
   ngay_di: Date
   so_luong_khach: number
-  trang_thai: $Enums.DatPhong_trang_thai | null
+  so_nguoi_lon: number
+  so_tre_em: number
+  so_thu_cung: number
+  gia_don_vi: runtime.Decimal | null
+  tong_tien: runtime.Decimal | null
+  tien_phong: runtime.Decimal
+  phu_thu_tre_em: runtime.Decimal
+  phu_thu_thu_cung: runtime.Decimal
+  tam_tinh: runtime.Decimal
+  hang_vip_id: number | null
+  ten_hang_vip_snapshot: string | null
+  ty_le_giam_vip: runtime.Decimal
+  tien_giam_vip: runtime.Decimal
+  voucher_id: number | null
+  ma_voucher_snapshot: string | null
+  tien_giam_voucher: runtime.Decimal
+  tong_giam_gia: runtime.Decimal
+  trang_thai: $Enums.DatPhong_trang_thai
+  het_han_giu_cho: Date | null
+  ten_nguoi_dat: string | null
+  sdt_nguoi_dat: string | null
+  email_nguoi_dat: string | null
+  yeu_cau_dac_biet: string | null
+  check_in_thuc_te: Date | null
+  check_out_thuc_te: Date | null
+  ngay_huy: Date | null
+  ly_do_huy: string | null
+  nguoi_huy_id: number | null
   deletedBy: number
   isDeleted: boolean
   deletedAt: Date | null
@@ -278,35 +560,116 @@ export type DatPhongWhereInput = {
   NOT?: Prisma.DatPhongWhereInput | Prisma.DatPhongWhereInput[]
   id?: Prisma.IntFilter<"DatPhong"> | number
   ma_phong?: Prisma.IntFilter<"DatPhong"> | number
+  loai_phong_id?: Prisma.IntNullableFilter<"DatPhong"> | number | null
+  ten_loai_phong_snapshot?: Prisma.StringNullableFilter<"DatPhong"> | string | null
+  so_luong_phong_dat?: Prisma.IntFilter<"DatPhong"> | number
   ma_nguoi_dat?: Prisma.IntFilter<"DatPhong"> | number
   ngay_den?: Prisma.DateTimeFilter<"DatPhong"> | Date | string
   ngay_di?: Prisma.DateTimeFilter<"DatPhong"> | Date | string
   so_luong_khach?: Prisma.IntFilter<"DatPhong"> | number
-  trang_thai?: Prisma.EnumDatPhong_trang_thaiNullableFilter<"DatPhong"> | $Enums.DatPhong_trang_thai | null
+  so_nguoi_lon?: Prisma.IntFilter<"DatPhong"> | number
+  so_tre_em?: Prisma.IntFilter<"DatPhong"> | number
+  so_thu_cung?: Prisma.IntFilter<"DatPhong"> | number
+  gia_don_vi?: Prisma.DecimalNullableFilter<"DatPhong"> | runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tong_tien?: Prisma.DecimalNullableFilter<"DatPhong"> | runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tien_phong?: Prisma.DecimalFilter<"DatPhong"> | runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_tre_em?: Prisma.DecimalFilter<"DatPhong"> | runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_thu_cung?: Prisma.DecimalFilter<"DatPhong"> | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tam_tinh?: Prisma.DecimalFilter<"DatPhong"> | runtime.Decimal | runtime.DecimalJsLike | number | string
+  hang_vip_id?: Prisma.IntNullableFilter<"DatPhong"> | number | null
+  ten_hang_vip_snapshot?: Prisma.StringNullableFilter<"DatPhong"> | string | null
+  ty_le_giam_vip?: Prisma.DecimalFilter<"DatPhong"> | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tien_giam_vip?: Prisma.DecimalFilter<"DatPhong"> | runtime.Decimal | runtime.DecimalJsLike | number | string
+  voucher_id?: Prisma.IntNullableFilter<"DatPhong"> | number | null
+  ma_voucher_snapshot?: Prisma.StringNullableFilter<"DatPhong"> | string | null
+  tien_giam_voucher?: Prisma.DecimalFilter<"DatPhong"> | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tong_giam_gia?: Prisma.DecimalFilter<"DatPhong"> | runtime.Decimal | runtime.DecimalJsLike | number | string
+  trang_thai?: Prisma.EnumDatPhong_trang_thaiFilter<"DatPhong"> | $Enums.DatPhong_trang_thai
+  het_han_giu_cho?: Prisma.DateTimeNullableFilter<"DatPhong"> | Date | string | null
+  ten_nguoi_dat?: Prisma.StringNullableFilter<"DatPhong"> | string | null
+  sdt_nguoi_dat?: Prisma.StringNullableFilter<"DatPhong"> | string | null
+  email_nguoi_dat?: Prisma.StringNullableFilter<"DatPhong"> | string | null
+  yeu_cau_dac_biet?: Prisma.StringNullableFilter<"DatPhong"> | string | null
+  check_in_thuc_te?: Prisma.DateTimeNullableFilter<"DatPhong"> | Date | string | null
+  check_out_thuc_te?: Prisma.DateTimeNullableFilter<"DatPhong"> | Date | string | null
+  ngay_huy?: Prisma.DateTimeNullableFilter<"DatPhong"> | Date | string | null
+  ly_do_huy?: Prisma.StringNullableFilter<"DatPhong"> | string | null
+  nguoi_huy_id?: Prisma.IntNullableFilter<"DatPhong"> | number | null
   deletedBy?: Prisma.IntFilter<"DatPhong"> | number
   isDeleted?: Prisma.BoolFilter<"DatPhong"> | boolean
   deletedAt?: Prisma.DateTimeNullableFilter<"DatPhong"> | Date | string | null
   createdAt?: Prisma.DateTimeFilter<"DatPhong"> | Date | string
   updatedAt?: Prisma.DateTimeFilter<"DatPhong"> | Date | string
+  BinhLuan?: Prisma.XOR<Prisma.BinhLuanNullableScalarRelationFilter, Prisma.BinhLuanWhereInput> | null
   Phong?: Prisma.XOR<Prisma.PhongScalarRelationFilter, Prisma.PhongWhereInput>
   NguoiDung?: Prisma.XOR<Prisma.NguoiDungScalarRelationFilter, Prisma.NguoiDungWhereInput>
+  HangVip?: Prisma.XOR<Prisma.HangVipNullableScalarRelationFilter, Prisma.HangVipWhereInput> | null
+  LoaiPhong?: Prisma.XOR<Prisma.LoaiPhongNullableScalarRelationFilter, Prisma.LoaiPhongWhereInput> | null
+  NguoiDung_DatPhong_nguoi_huy_idToNguoiDung?: Prisma.XOR<Prisma.NguoiDungNullableScalarRelationFilter, Prisma.NguoiDungWhereInput> | null
+  Voucher?: Prisma.XOR<Prisma.VoucherNullableScalarRelationFilter, Prisma.VoucherWhereInput> | null
+  HoanTien?: Prisma.XOR<Prisma.HoanTienNullableScalarRelationFilter, Prisma.HoanTienWhereInput> | null
+  LichSuHangVip?: Prisma.LichSuHangVipListRelationFilter
+  ThanhToan?: Prisma.ThanhToanListRelationFilter
+  TreEmDatPhong?: Prisma.TreEmDatPhongListRelationFilter
+  VoucherKhachHang?: Prisma.XOR<Prisma.VoucherKhachHangNullableScalarRelationFilter, Prisma.VoucherKhachHangWhereInput> | null
 }
 
 export type DatPhongOrderByWithRelationInput = {
   id?: Prisma.SortOrder
   ma_phong?: Prisma.SortOrder
+  loai_phong_id?: Prisma.SortOrderInput | Prisma.SortOrder
+  ten_loai_phong_snapshot?: Prisma.SortOrderInput | Prisma.SortOrder
+  so_luong_phong_dat?: Prisma.SortOrder
   ma_nguoi_dat?: Prisma.SortOrder
   ngay_den?: Prisma.SortOrder
   ngay_di?: Prisma.SortOrder
   so_luong_khach?: Prisma.SortOrder
-  trang_thai?: Prisma.SortOrderInput | Prisma.SortOrder
+  so_nguoi_lon?: Prisma.SortOrder
+  so_tre_em?: Prisma.SortOrder
+  so_thu_cung?: Prisma.SortOrder
+  gia_don_vi?: Prisma.SortOrderInput | Prisma.SortOrder
+  tong_tien?: Prisma.SortOrderInput | Prisma.SortOrder
+  tien_phong?: Prisma.SortOrder
+  phu_thu_tre_em?: Prisma.SortOrder
+  phu_thu_thu_cung?: Prisma.SortOrder
+  tam_tinh?: Prisma.SortOrder
+  hang_vip_id?: Prisma.SortOrderInput | Prisma.SortOrder
+  ten_hang_vip_snapshot?: Prisma.SortOrderInput | Prisma.SortOrder
+  ty_le_giam_vip?: Prisma.SortOrder
+  tien_giam_vip?: Prisma.SortOrder
+  voucher_id?: Prisma.SortOrderInput | Prisma.SortOrder
+  ma_voucher_snapshot?: Prisma.SortOrderInput | Prisma.SortOrder
+  tien_giam_voucher?: Prisma.SortOrder
+  tong_giam_gia?: Prisma.SortOrder
+  trang_thai?: Prisma.SortOrder
+  het_han_giu_cho?: Prisma.SortOrderInput | Prisma.SortOrder
+  ten_nguoi_dat?: Prisma.SortOrderInput | Prisma.SortOrder
+  sdt_nguoi_dat?: Prisma.SortOrderInput | Prisma.SortOrder
+  email_nguoi_dat?: Prisma.SortOrderInput | Prisma.SortOrder
+  yeu_cau_dac_biet?: Prisma.SortOrderInput | Prisma.SortOrder
+  check_in_thuc_te?: Prisma.SortOrderInput | Prisma.SortOrder
+  check_out_thuc_te?: Prisma.SortOrderInput | Prisma.SortOrder
+  ngay_huy?: Prisma.SortOrderInput | Prisma.SortOrder
+  ly_do_huy?: Prisma.SortOrderInput | Prisma.SortOrder
+  nguoi_huy_id?: Prisma.SortOrderInput | Prisma.SortOrder
   deletedBy?: Prisma.SortOrder
   isDeleted?: Prisma.SortOrder
   deletedAt?: Prisma.SortOrderInput | Prisma.SortOrder
   createdAt?: Prisma.SortOrder
   updatedAt?: Prisma.SortOrder
+  BinhLuan?: Prisma.BinhLuanOrderByWithRelationInput
   Phong?: Prisma.PhongOrderByWithRelationInput
   NguoiDung?: Prisma.NguoiDungOrderByWithRelationInput
+  HangVip?: Prisma.HangVipOrderByWithRelationInput
+  LoaiPhong?: Prisma.LoaiPhongOrderByWithRelationInput
+  NguoiDung_DatPhong_nguoi_huy_idToNguoiDung?: Prisma.NguoiDungOrderByWithRelationInput
+  Voucher?: Prisma.VoucherOrderByWithRelationInput
+  HoanTien?: Prisma.HoanTienOrderByWithRelationInput
+  LichSuHangVip?: Prisma.LichSuHangVipOrderByRelationAggregateInput
+  ThanhToan?: Prisma.ThanhToanOrderByRelationAggregateInput
+  TreEmDatPhong?: Prisma.TreEmDatPhongOrderByRelationAggregateInput
+  VoucherKhachHang?: Prisma.VoucherKhachHangOrderByWithRelationInput
+  _relevance?: Prisma.DatPhongOrderByRelevanceInput
 }
 
 export type DatPhongWhereUniqueInput = Prisma.AtLeast<{
@@ -315,28 +678,98 @@ export type DatPhongWhereUniqueInput = Prisma.AtLeast<{
   OR?: Prisma.DatPhongWhereInput[]
   NOT?: Prisma.DatPhongWhereInput | Prisma.DatPhongWhereInput[]
   ma_phong?: Prisma.IntFilter<"DatPhong"> | number
+  loai_phong_id?: Prisma.IntNullableFilter<"DatPhong"> | number | null
+  ten_loai_phong_snapshot?: Prisma.StringNullableFilter<"DatPhong"> | string | null
+  so_luong_phong_dat?: Prisma.IntFilter<"DatPhong"> | number
   ma_nguoi_dat?: Prisma.IntFilter<"DatPhong"> | number
   ngay_den?: Prisma.DateTimeFilter<"DatPhong"> | Date | string
   ngay_di?: Prisma.DateTimeFilter<"DatPhong"> | Date | string
   so_luong_khach?: Prisma.IntFilter<"DatPhong"> | number
-  trang_thai?: Prisma.EnumDatPhong_trang_thaiNullableFilter<"DatPhong"> | $Enums.DatPhong_trang_thai | null
+  so_nguoi_lon?: Prisma.IntFilter<"DatPhong"> | number
+  so_tre_em?: Prisma.IntFilter<"DatPhong"> | number
+  so_thu_cung?: Prisma.IntFilter<"DatPhong"> | number
+  gia_don_vi?: Prisma.DecimalNullableFilter<"DatPhong"> | runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tong_tien?: Prisma.DecimalNullableFilter<"DatPhong"> | runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tien_phong?: Prisma.DecimalFilter<"DatPhong"> | runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_tre_em?: Prisma.DecimalFilter<"DatPhong"> | runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_thu_cung?: Prisma.DecimalFilter<"DatPhong"> | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tam_tinh?: Prisma.DecimalFilter<"DatPhong"> | runtime.Decimal | runtime.DecimalJsLike | number | string
+  hang_vip_id?: Prisma.IntNullableFilter<"DatPhong"> | number | null
+  ten_hang_vip_snapshot?: Prisma.StringNullableFilter<"DatPhong"> | string | null
+  ty_le_giam_vip?: Prisma.DecimalFilter<"DatPhong"> | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tien_giam_vip?: Prisma.DecimalFilter<"DatPhong"> | runtime.Decimal | runtime.DecimalJsLike | number | string
+  voucher_id?: Prisma.IntNullableFilter<"DatPhong"> | number | null
+  ma_voucher_snapshot?: Prisma.StringNullableFilter<"DatPhong"> | string | null
+  tien_giam_voucher?: Prisma.DecimalFilter<"DatPhong"> | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tong_giam_gia?: Prisma.DecimalFilter<"DatPhong"> | runtime.Decimal | runtime.DecimalJsLike | number | string
+  trang_thai?: Prisma.EnumDatPhong_trang_thaiFilter<"DatPhong"> | $Enums.DatPhong_trang_thai
+  het_han_giu_cho?: Prisma.DateTimeNullableFilter<"DatPhong"> | Date | string | null
+  ten_nguoi_dat?: Prisma.StringNullableFilter<"DatPhong"> | string | null
+  sdt_nguoi_dat?: Prisma.StringNullableFilter<"DatPhong"> | string | null
+  email_nguoi_dat?: Prisma.StringNullableFilter<"DatPhong"> | string | null
+  yeu_cau_dac_biet?: Prisma.StringNullableFilter<"DatPhong"> | string | null
+  check_in_thuc_te?: Prisma.DateTimeNullableFilter<"DatPhong"> | Date | string | null
+  check_out_thuc_te?: Prisma.DateTimeNullableFilter<"DatPhong"> | Date | string | null
+  ngay_huy?: Prisma.DateTimeNullableFilter<"DatPhong"> | Date | string | null
+  ly_do_huy?: Prisma.StringNullableFilter<"DatPhong"> | string | null
+  nguoi_huy_id?: Prisma.IntNullableFilter<"DatPhong"> | number | null
   deletedBy?: Prisma.IntFilter<"DatPhong"> | number
   isDeleted?: Prisma.BoolFilter<"DatPhong"> | boolean
   deletedAt?: Prisma.DateTimeNullableFilter<"DatPhong"> | Date | string | null
   createdAt?: Prisma.DateTimeFilter<"DatPhong"> | Date | string
   updatedAt?: Prisma.DateTimeFilter<"DatPhong"> | Date | string
+  BinhLuan?: Prisma.XOR<Prisma.BinhLuanNullableScalarRelationFilter, Prisma.BinhLuanWhereInput> | null
   Phong?: Prisma.XOR<Prisma.PhongScalarRelationFilter, Prisma.PhongWhereInput>
   NguoiDung?: Prisma.XOR<Prisma.NguoiDungScalarRelationFilter, Prisma.NguoiDungWhereInput>
+  HangVip?: Prisma.XOR<Prisma.HangVipNullableScalarRelationFilter, Prisma.HangVipWhereInput> | null
+  LoaiPhong?: Prisma.XOR<Prisma.LoaiPhongNullableScalarRelationFilter, Prisma.LoaiPhongWhereInput> | null
+  NguoiDung_DatPhong_nguoi_huy_idToNguoiDung?: Prisma.XOR<Prisma.NguoiDungNullableScalarRelationFilter, Prisma.NguoiDungWhereInput> | null
+  Voucher?: Prisma.XOR<Prisma.VoucherNullableScalarRelationFilter, Prisma.VoucherWhereInput> | null
+  HoanTien?: Prisma.XOR<Prisma.HoanTienNullableScalarRelationFilter, Prisma.HoanTienWhereInput> | null
+  LichSuHangVip?: Prisma.LichSuHangVipListRelationFilter
+  ThanhToan?: Prisma.ThanhToanListRelationFilter
+  TreEmDatPhong?: Prisma.TreEmDatPhongListRelationFilter
+  VoucherKhachHang?: Prisma.XOR<Prisma.VoucherKhachHangNullableScalarRelationFilter, Prisma.VoucherKhachHangWhereInput> | null
 }, "id">
 
 export type DatPhongOrderByWithAggregationInput = {
   id?: Prisma.SortOrder
   ma_phong?: Prisma.SortOrder
+  loai_phong_id?: Prisma.SortOrderInput | Prisma.SortOrder
+  ten_loai_phong_snapshot?: Prisma.SortOrderInput | Prisma.SortOrder
+  so_luong_phong_dat?: Prisma.SortOrder
   ma_nguoi_dat?: Prisma.SortOrder
   ngay_den?: Prisma.SortOrder
   ngay_di?: Prisma.SortOrder
   so_luong_khach?: Prisma.SortOrder
-  trang_thai?: Prisma.SortOrderInput | Prisma.SortOrder
+  so_nguoi_lon?: Prisma.SortOrder
+  so_tre_em?: Prisma.SortOrder
+  so_thu_cung?: Prisma.SortOrder
+  gia_don_vi?: Prisma.SortOrderInput | Prisma.SortOrder
+  tong_tien?: Prisma.SortOrderInput | Prisma.SortOrder
+  tien_phong?: Prisma.SortOrder
+  phu_thu_tre_em?: Prisma.SortOrder
+  phu_thu_thu_cung?: Prisma.SortOrder
+  tam_tinh?: Prisma.SortOrder
+  hang_vip_id?: Prisma.SortOrderInput | Prisma.SortOrder
+  ten_hang_vip_snapshot?: Prisma.SortOrderInput | Prisma.SortOrder
+  ty_le_giam_vip?: Prisma.SortOrder
+  tien_giam_vip?: Prisma.SortOrder
+  voucher_id?: Prisma.SortOrderInput | Prisma.SortOrder
+  ma_voucher_snapshot?: Prisma.SortOrderInput | Prisma.SortOrder
+  tien_giam_voucher?: Prisma.SortOrder
+  tong_giam_gia?: Prisma.SortOrder
+  trang_thai?: Prisma.SortOrder
+  het_han_giu_cho?: Prisma.SortOrderInput | Prisma.SortOrder
+  ten_nguoi_dat?: Prisma.SortOrderInput | Prisma.SortOrder
+  sdt_nguoi_dat?: Prisma.SortOrderInput | Prisma.SortOrder
+  email_nguoi_dat?: Prisma.SortOrderInput | Prisma.SortOrder
+  yeu_cau_dac_biet?: Prisma.SortOrderInput | Prisma.SortOrder
+  check_in_thuc_te?: Prisma.SortOrderInput | Prisma.SortOrder
+  check_out_thuc_te?: Prisma.SortOrderInput | Prisma.SortOrder
+  ngay_huy?: Prisma.SortOrderInput | Prisma.SortOrder
+  ly_do_huy?: Prisma.SortOrderInput | Prisma.SortOrder
+  nguoi_huy_id?: Prisma.SortOrderInput | Prisma.SortOrder
   deletedBy?: Prisma.SortOrder
   isDeleted?: Prisma.SortOrder
   deletedAt?: Prisma.SortOrderInput | Prisma.SortOrder
@@ -355,11 +788,41 @@ export type DatPhongScalarWhereWithAggregatesInput = {
   NOT?: Prisma.DatPhongScalarWhereWithAggregatesInput | Prisma.DatPhongScalarWhereWithAggregatesInput[]
   id?: Prisma.IntWithAggregatesFilter<"DatPhong"> | number
   ma_phong?: Prisma.IntWithAggregatesFilter<"DatPhong"> | number
+  loai_phong_id?: Prisma.IntNullableWithAggregatesFilter<"DatPhong"> | number | null
+  ten_loai_phong_snapshot?: Prisma.StringNullableWithAggregatesFilter<"DatPhong"> | string | null
+  so_luong_phong_dat?: Prisma.IntWithAggregatesFilter<"DatPhong"> | number
   ma_nguoi_dat?: Prisma.IntWithAggregatesFilter<"DatPhong"> | number
   ngay_den?: Prisma.DateTimeWithAggregatesFilter<"DatPhong"> | Date | string
   ngay_di?: Prisma.DateTimeWithAggregatesFilter<"DatPhong"> | Date | string
   so_luong_khach?: Prisma.IntWithAggregatesFilter<"DatPhong"> | number
-  trang_thai?: Prisma.EnumDatPhong_trang_thaiNullableWithAggregatesFilter<"DatPhong"> | $Enums.DatPhong_trang_thai | null
+  so_nguoi_lon?: Prisma.IntWithAggregatesFilter<"DatPhong"> | number
+  so_tre_em?: Prisma.IntWithAggregatesFilter<"DatPhong"> | number
+  so_thu_cung?: Prisma.IntWithAggregatesFilter<"DatPhong"> | number
+  gia_don_vi?: Prisma.DecimalNullableWithAggregatesFilter<"DatPhong"> | runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tong_tien?: Prisma.DecimalNullableWithAggregatesFilter<"DatPhong"> | runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tien_phong?: Prisma.DecimalWithAggregatesFilter<"DatPhong"> | runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_tre_em?: Prisma.DecimalWithAggregatesFilter<"DatPhong"> | runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_thu_cung?: Prisma.DecimalWithAggregatesFilter<"DatPhong"> | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tam_tinh?: Prisma.DecimalWithAggregatesFilter<"DatPhong"> | runtime.Decimal | runtime.DecimalJsLike | number | string
+  hang_vip_id?: Prisma.IntNullableWithAggregatesFilter<"DatPhong"> | number | null
+  ten_hang_vip_snapshot?: Prisma.StringNullableWithAggregatesFilter<"DatPhong"> | string | null
+  ty_le_giam_vip?: Prisma.DecimalWithAggregatesFilter<"DatPhong"> | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tien_giam_vip?: Prisma.DecimalWithAggregatesFilter<"DatPhong"> | runtime.Decimal | runtime.DecimalJsLike | number | string
+  voucher_id?: Prisma.IntNullableWithAggregatesFilter<"DatPhong"> | number | null
+  ma_voucher_snapshot?: Prisma.StringNullableWithAggregatesFilter<"DatPhong"> | string | null
+  tien_giam_voucher?: Prisma.DecimalWithAggregatesFilter<"DatPhong"> | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tong_giam_gia?: Prisma.DecimalWithAggregatesFilter<"DatPhong"> | runtime.Decimal | runtime.DecimalJsLike | number | string
+  trang_thai?: Prisma.EnumDatPhong_trang_thaiWithAggregatesFilter<"DatPhong"> | $Enums.DatPhong_trang_thai
+  het_han_giu_cho?: Prisma.DateTimeNullableWithAggregatesFilter<"DatPhong"> | Date | string | null
+  ten_nguoi_dat?: Prisma.StringNullableWithAggregatesFilter<"DatPhong"> | string | null
+  sdt_nguoi_dat?: Prisma.StringNullableWithAggregatesFilter<"DatPhong"> | string | null
+  email_nguoi_dat?: Prisma.StringNullableWithAggregatesFilter<"DatPhong"> | string | null
+  yeu_cau_dac_biet?: Prisma.StringNullableWithAggregatesFilter<"DatPhong"> | string | null
+  check_in_thuc_te?: Prisma.DateTimeNullableWithAggregatesFilter<"DatPhong"> | Date | string | null
+  check_out_thuc_te?: Prisma.DateTimeNullableWithAggregatesFilter<"DatPhong"> | Date | string | null
+  ngay_huy?: Prisma.DateTimeNullableWithAggregatesFilter<"DatPhong"> | Date | string | null
+  ly_do_huy?: Prisma.StringNullableWithAggregatesFilter<"DatPhong"> | string | null
+  nguoi_huy_id?: Prisma.IntNullableWithAggregatesFilter<"DatPhong"> | number | null
   deletedBy?: Prisma.IntWithAggregatesFilter<"DatPhong"> | number
   isDeleted?: Prisma.BoolWithAggregatesFilter<"DatPhong"> | boolean
   deletedAt?: Prisma.DateTimeNullableWithAggregatesFilter<"DatPhong"> | Date | string | null
@@ -368,71 +831,245 @@ export type DatPhongScalarWhereWithAggregatesInput = {
 }
 
 export type DatPhongCreateInput = {
+  ten_loai_phong_snapshot?: string | null
+  so_luong_phong_dat?: number
   ngay_den: Date | string
   ngay_di: Date | string
   so_luong_khach: number
-  trang_thai?: $Enums.DatPhong_trang_thai | null
+  so_nguoi_lon?: number
+  so_tre_em?: number
+  so_thu_cung?: number
+  gia_don_vi?: runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tong_tien?: runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tien_phong?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_tre_em?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_thu_cung?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  tam_tinh?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  ten_hang_vip_snapshot?: string | null
+  ty_le_giam_vip?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  tien_giam_vip?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  ma_voucher_snapshot?: string | null
+  tien_giam_voucher?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  tong_giam_gia?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  trang_thai?: $Enums.DatPhong_trang_thai
+  het_han_giu_cho?: Date | string | null
+  ten_nguoi_dat?: string | null
+  sdt_nguoi_dat?: string | null
+  email_nguoi_dat?: string | null
+  yeu_cau_dac_biet?: string | null
+  check_in_thuc_te?: Date | string | null
+  check_out_thuc_te?: Date | string | null
+  ngay_huy?: Date | string | null
+  ly_do_huy?: string | null
   deletedBy?: number
   isDeleted?: boolean
   deletedAt?: Date | string | null
   createdAt?: Date | string
   updatedAt?: Date | string
+  BinhLuan?: Prisma.BinhLuanCreateNestedOneWithoutDatPhongInput
   Phong: Prisma.PhongCreateNestedOneWithoutDatPhongInput
   NguoiDung: Prisma.NguoiDungCreateNestedOneWithoutDatPhongInput
+  HangVip?: Prisma.HangVipCreateNestedOneWithoutDatPhongInput
+  LoaiPhong?: Prisma.LoaiPhongCreateNestedOneWithoutDatPhongInput
+  NguoiDung_DatPhong_nguoi_huy_idToNguoiDung?: Prisma.NguoiDungCreateNestedOneWithoutDatPhong_DatPhong_nguoi_huy_idToNguoiDungInput
+  Voucher?: Prisma.VoucherCreateNestedOneWithoutDatPhongInput
+  HoanTien?: Prisma.HoanTienCreateNestedOneWithoutDatPhongInput
+  LichSuHangVip?: Prisma.LichSuHangVipCreateNestedManyWithoutDatPhongInput
+  ThanhToan?: Prisma.ThanhToanCreateNestedManyWithoutDatPhongInput
+  TreEmDatPhong?: Prisma.TreEmDatPhongCreateNestedManyWithoutDatPhongInput
+  VoucherKhachHang?: Prisma.VoucherKhachHangCreateNestedOneWithoutDatPhongInput
 }
 
 export type DatPhongUncheckedCreateInput = {
   id?: number
   ma_phong: number
+  loai_phong_id?: number | null
+  ten_loai_phong_snapshot?: string | null
+  so_luong_phong_dat?: number
   ma_nguoi_dat: number
   ngay_den: Date | string
   ngay_di: Date | string
   so_luong_khach: number
-  trang_thai?: $Enums.DatPhong_trang_thai | null
+  so_nguoi_lon?: number
+  so_tre_em?: number
+  so_thu_cung?: number
+  gia_don_vi?: runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tong_tien?: runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tien_phong?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_tre_em?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_thu_cung?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  tam_tinh?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  hang_vip_id?: number | null
+  ten_hang_vip_snapshot?: string | null
+  ty_le_giam_vip?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  tien_giam_vip?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  voucher_id?: number | null
+  ma_voucher_snapshot?: string | null
+  tien_giam_voucher?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  tong_giam_gia?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  trang_thai?: $Enums.DatPhong_trang_thai
+  het_han_giu_cho?: Date | string | null
+  ten_nguoi_dat?: string | null
+  sdt_nguoi_dat?: string | null
+  email_nguoi_dat?: string | null
+  yeu_cau_dac_biet?: string | null
+  check_in_thuc_te?: Date | string | null
+  check_out_thuc_te?: Date | string | null
+  ngay_huy?: Date | string | null
+  ly_do_huy?: string | null
+  nguoi_huy_id?: number | null
   deletedBy?: number
   isDeleted?: boolean
   deletedAt?: Date | string | null
   createdAt?: Date | string
   updatedAt?: Date | string
+  BinhLuan?: Prisma.BinhLuanUncheckedCreateNestedOneWithoutDatPhongInput
+  HoanTien?: Prisma.HoanTienUncheckedCreateNestedOneWithoutDatPhongInput
+  LichSuHangVip?: Prisma.LichSuHangVipUncheckedCreateNestedManyWithoutDatPhongInput
+  ThanhToan?: Prisma.ThanhToanUncheckedCreateNestedManyWithoutDatPhongInput
+  TreEmDatPhong?: Prisma.TreEmDatPhongUncheckedCreateNestedManyWithoutDatPhongInput
+  VoucherKhachHang?: Prisma.VoucherKhachHangUncheckedCreateNestedOneWithoutDatPhongInput
 }
 
 export type DatPhongUpdateInput = {
+  ten_loai_phong_snapshot?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  so_luong_phong_dat?: Prisma.IntFieldUpdateOperationsInput | number
   ngay_den?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   ngay_di?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   so_luong_khach?: Prisma.IntFieldUpdateOperationsInput | number
-  trang_thai?: Prisma.NullableEnumDatPhong_trang_thaiFieldUpdateOperationsInput | $Enums.DatPhong_trang_thai | null
+  so_nguoi_lon?: Prisma.IntFieldUpdateOperationsInput | number
+  so_tre_em?: Prisma.IntFieldUpdateOperationsInput | number
+  so_thu_cung?: Prisma.IntFieldUpdateOperationsInput | number
+  gia_don_vi?: Prisma.NullableDecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tong_tien?: Prisma.NullableDecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tien_phong?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_tre_em?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_thu_cung?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tam_tinh?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  ten_hang_vip_snapshot?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  ty_le_giam_vip?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tien_giam_vip?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  ma_voucher_snapshot?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  tien_giam_voucher?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tong_giam_gia?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  trang_thai?: Prisma.EnumDatPhong_trang_thaiFieldUpdateOperationsInput | $Enums.DatPhong_trang_thai
+  het_han_giu_cho?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  ten_nguoi_dat?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  sdt_nguoi_dat?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  email_nguoi_dat?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  yeu_cau_dac_biet?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  check_in_thuc_te?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  check_out_thuc_te?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  ngay_huy?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  ly_do_huy?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   deletedBy?: Prisma.IntFieldUpdateOperationsInput | number
   isDeleted?: Prisma.BoolFieldUpdateOperationsInput | boolean
   deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  BinhLuan?: Prisma.BinhLuanUpdateOneWithoutDatPhongNestedInput
   Phong?: Prisma.PhongUpdateOneRequiredWithoutDatPhongNestedInput
   NguoiDung?: Prisma.NguoiDungUpdateOneRequiredWithoutDatPhongNestedInput
+  HangVip?: Prisma.HangVipUpdateOneWithoutDatPhongNestedInput
+  LoaiPhong?: Prisma.LoaiPhongUpdateOneWithoutDatPhongNestedInput
+  NguoiDung_DatPhong_nguoi_huy_idToNguoiDung?: Prisma.NguoiDungUpdateOneWithoutDatPhong_DatPhong_nguoi_huy_idToNguoiDungNestedInput
+  Voucher?: Prisma.VoucherUpdateOneWithoutDatPhongNestedInput
+  HoanTien?: Prisma.HoanTienUpdateOneWithoutDatPhongNestedInput
+  LichSuHangVip?: Prisma.LichSuHangVipUpdateManyWithoutDatPhongNestedInput
+  ThanhToan?: Prisma.ThanhToanUpdateManyWithoutDatPhongNestedInput
+  TreEmDatPhong?: Prisma.TreEmDatPhongUpdateManyWithoutDatPhongNestedInput
+  VoucherKhachHang?: Prisma.VoucherKhachHangUpdateOneWithoutDatPhongNestedInput
 }
 
 export type DatPhongUncheckedUpdateInput = {
   id?: Prisma.IntFieldUpdateOperationsInput | number
   ma_phong?: Prisma.IntFieldUpdateOperationsInput | number
+  loai_phong_id?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  ten_loai_phong_snapshot?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  so_luong_phong_dat?: Prisma.IntFieldUpdateOperationsInput | number
   ma_nguoi_dat?: Prisma.IntFieldUpdateOperationsInput | number
   ngay_den?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   ngay_di?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   so_luong_khach?: Prisma.IntFieldUpdateOperationsInput | number
-  trang_thai?: Prisma.NullableEnumDatPhong_trang_thaiFieldUpdateOperationsInput | $Enums.DatPhong_trang_thai | null
+  so_nguoi_lon?: Prisma.IntFieldUpdateOperationsInput | number
+  so_tre_em?: Prisma.IntFieldUpdateOperationsInput | number
+  so_thu_cung?: Prisma.IntFieldUpdateOperationsInput | number
+  gia_don_vi?: Prisma.NullableDecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tong_tien?: Prisma.NullableDecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tien_phong?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_tre_em?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_thu_cung?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tam_tinh?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  hang_vip_id?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  ten_hang_vip_snapshot?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  ty_le_giam_vip?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tien_giam_vip?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  voucher_id?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  ma_voucher_snapshot?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  tien_giam_voucher?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tong_giam_gia?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  trang_thai?: Prisma.EnumDatPhong_trang_thaiFieldUpdateOperationsInput | $Enums.DatPhong_trang_thai
+  het_han_giu_cho?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  ten_nguoi_dat?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  sdt_nguoi_dat?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  email_nguoi_dat?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  yeu_cau_dac_biet?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  check_in_thuc_te?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  check_out_thuc_te?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  ngay_huy?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  ly_do_huy?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  nguoi_huy_id?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
   deletedBy?: Prisma.IntFieldUpdateOperationsInput | number
   isDeleted?: Prisma.BoolFieldUpdateOperationsInput | boolean
   deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  BinhLuan?: Prisma.BinhLuanUncheckedUpdateOneWithoutDatPhongNestedInput
+  HoanTien?: Prisma.HoanTienUncheckedUpdateOneWithoutDatPhongNestedInput
+  LichSuHangVip?: Prisma.LichSuHangVipUncheckedUpdateManyWithoutDatPhongNestedInput
+  ThanhToan?: Prisma.ThanhToanUncheckedUpdateManyWithoutDatPhongNestedInput
+  TreEmDatPhong?: Prisma.TreEmDatPhongUncheckedUpdateManyWithoutDatPhongNestedInput
+  VoucherKhachHang?: Prisma.VoucherKhachHangUncheckedUpdateOneWithoutDatPhongNestedInput
 }
 
 export type DatPhongCreateManyInput = {
   id?: number
   ma_phong: number
+  loai_phong_id?: number | null
+  ten_loai_phong_snapshot?: string | null
+  so_luong_phong_dat?: number
   ma_nguoi_dat: number
   ngay_den: Date | string
   ngay_di: Date | string
   so_luong_khach: number
-  trang_thai?: $Enums.DatPhong_trang_thai | null
+  so_nguoi_lon?: number
+  so_tre_em?: number
+  so_thu_cung?: number
+  gia_don_vi?: runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tong_tien?: runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tien_phong?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_tre_em?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_thu_cung?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  tam_tinh?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  hang_vip_id?: number | null
+  ten_hang_vip_snapshot?: string | null
+  ty_le_giam_vip?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  tien_giam_vip?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  voucher_id?: number | null
+  ma_voucher_snapshot?: string | null
+  tien_giam_voucher?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  tong_giam_gia?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  trang_thai?: $Enums.DatPhong_trang_thai
+  het_han_giu_cho?: Date | string | null
+  ten_nguoi_dat?: string | null
+  sdt_nguoi_dat?: string | null
+  email_nguoi_dat?: string | null
+  yeu_cau_dac_biet?: string | null
+  check_in_thuc_te?: Date | string | null
+  check_out_thuc_te?: Date | string | null
+  ngay_huy?: Date | string | null
+  ly_do_huy?: string | null
+  nguoi_huy_id?: number | null
   deletedBy?: number
   isDeleted?: boolean
   deletedAt?: Date | string | null
@@ -441,10 +1078,36 @@ export type DatPhongCreateManyInput = {
 }
 
 export type DatPhongUpdateManyMutationInput = {
+  ten_loai_phong_snapshot?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  so_luong_phong_dat?: Prisma.IntFieldUpdateOperationsInput | number
   ngay_den?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   ngay_di?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   so_luong_khach?: Prisma.IntFieldUpdateOperationsInput | number
-  trang_thai?: Prisma.NullableEnumDatPhong_trang_thaiFieldUpdateOperationsInput | $Enums.DatPhong_trang_thai | null
+  so_nguoi_lon?: Prisma.IntFieldUpdateOperationsInput | number
+  so_tre_em?: Prisma.IntFieldUpdateOperationsInput | number
+  so_thu_cung?: Prisma.IntFieldUpdateOperationsInput | number
+  gia_don_vi?: Prisma.NullableDecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tong_tien?: Prisma.NullableDecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tien_phong?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_tre_em?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_thu_cung?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tam_tinh?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  ten_hang_vip_snapshot?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  ty_le_giam_vip?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tien_giam_vip?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  ma_voucher_snapshot?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  tien_giam_voucher?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tong_giam_gia?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  trang_thai?: Prisma.EnumDatPhong_trang_thaiFieldUpdateOperationsInput | $Enums.DatPhong_trang_thai
+  het_han_giu_cho?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  ten_nguoi_dat?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  sdt_nguoi_dat?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  email_nguoi_dat?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  yeu_cau_dac_biet?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  check_in_thuc_te?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  check_out_thuc_te?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  ngay_huy?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  ly_do_huy?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   deletedBy?: Prisma.IntFieldUpdateOperationsInput | number
   isDeleted?: Prisma.BoolFieldUpdateOperationsInput | boolean
   deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
@@ -455,11 +1118,41 @@ export type DatPhongUpdateManyMutationInput = {
 export type DatPhongUncheckedUpdateManyInput = {
   id?: Prisma.IntFieldUpdateOperationsInput | number
   ma_phong?: Prisma.IntFieldUpdateOperationsInput | number
+  loai_phong_id?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  ten_loai_phong_snapshot?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  so_luong_phong_dat?: Prisma.IntFieldUpdateOperationsInput | number
   ma_nguoi_dat?: Prisma.IntFieldUpdateOperationsInput | number
   ngay_den?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   ngay_di?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   so_luong_khach?: Prisma.IntFieldUpdateOperationsInput | number
-  trang_thai?: Prisma.NullableEnumDatPhong_trang_thaiFieldUpdateOperationsInput | $Enums.DatPhong_trang_thai | null
+  so_nguoi_lon?: Prisma.IntFieldUpdateOperationsInput | number
+  so_tre_em?: Prisma.IntFieldUpdateOperationsInput | number
+  so_thu_cung?: Prisma.IntFieldUpdateOperationsInput | number
+  gia_don_vi?: Prisma.NullableDecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tong_tien?: Prisma.NullableDecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tien_phong?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_tre_em?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_thu_cung?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tam_tinh?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  hang_vip_id?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  ten_hang_vip_snapshot?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  ty_le_giam_vip?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tien_giam_vip?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  voucher_id?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  ma_voucher_snapshot?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  tien_giam_voucher?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tong_giam_gia?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  trang_thai?: Prisma.EnumDatPhong_trang_thaiFieldUpdateOperationsInput | $Enums.DatPhong_trang_thai
+  het_han_giu_cho?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  ten_nguoi_dat?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  sdt_nguoi_dat?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  email_nguoi_dat?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  yeu_cau_dac_biet?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  check_in_thuc_te?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  check_out_thuc_te?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  ngay_huy?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  ly_do_huy?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  nguoi_huy_id?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
   deletedBy?: Prisma.IntFieldUpdateOperationsInput | number
   isDeleted?: Prisma.BoolFieldUpdateOperationsInput | boolean
   deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
@@ -467,14 +1160,55 @@ export type DatPhongUncheckedUpdateManyInput = {
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
 }
 
+export type DatPhongNullableScalarRelationFilter = {
+  is?: Prisma.DatPhongWhereInput | null
+  isNot?: Prisma.DatPhongWhereInput | null
+}
+
+export type DatPhongOrderByRelevanceInput = {
+  fields: Prisma.DatPhongOrderByRelevanceFieldEnum | Prisma.DatPhongOrderByRelevanceFieldEnum[]
+  sort: Prisma.SortOrder
+  search: string
+}
+
 export type DatPhongCountOrderByAggregateInput = {
   id?: Prisma.SortOrder
   ma_phong?: Prisma.SortOrder
+  loai_phong_id?: Prisma.SortOrder
+  ten_loai_phong_snapshot?: Prisma.SortOrder
+  so_luong_phong_dat?: Prisma.SortOrder
   ma_nguoi_dat?: Prisma.SortOrder
   ngay_den?: Prisma.SortOrder
   ngay_di?: Prisma.SortOrder
   so_luong_khach?: Prisma.SortOrder
+  so_nguoi_lon?: Prisma.SortOrder
+  so_tre_em?: Prisma.SortOrder
+  so_thu_cung?: Prisma.SortOrder
+  gia_don_vi?: Prisma.SortOrder
+  tong_tien?: Prisma.SortOrder
+  tien_phong?: Prisma.SortOrder
+  phu_thu_tre_em?: Prisma.SortOrder
+  phu_thu_thu_cung?: Prisma.SortOrder
+  tam_tinh?: Prisma.SortOrder
+  hang_vip_id?: Prisma.SortOrder
+  ten_hang_vip_snapshot?: Prisma.SortOrder
+  ty_le_giam_vip?: Prisma.SortOrder
+  tien_giam_vip?: Prisma.SortOrder
+  voucher_id?: Prisma.SortOrder
+  ma_voucher_snapshot?: Prisma.SortOrder
+  tien_giam_voucher?: Prisma.SortOrder
+  tong_giam_gia?: Prisma.SortOrder
   trang_thai?: Prisma.SortOrder
+  het_han_giu_cho?: Prisma.SortOrder
+  ten_nguoi_dat?: Prisma.SortOrder
+  sdt_nguoi_dat?: Prisma.SortOrder
+  email_nguoi_dat?: Prisma.SortOrder
+  yeu_cau_dac_biet?: Prisma.SortOrder
+  check_in_thuc_te?: Prisma.SortOrder
+  check_out_thuc_te?: Prisma.SortOrder
+  ngay_huy?: Prisma.SortOrder
+  ly_do_huy?: Prisma.SortOrder
+  nguoi_huy_id?: Prisma.SortOrder
   deletedBy?: Prisma.SortOrder
   isDeleted?: Prisma.SortOrder
   deletedAt?: Prisma.SortOrder
@@ -485,19 +1219,67 @@ export type DatPhongCountOrderByAggregateInput = {
 export type DatPhongAvgOrderByAggregateInput = {
   id?: Prisma.SortOrder
   ma_phong?: Prisma.SortOrder
+  loai_phong_id?: Prisma.SortOrder
+  so_luong_phong_dat?: Prisma.SortOrder
   ma_nguoi_dat?: Prisma.SortOrder
   so_luong_khach?: Prisma.SortOrder
+  so_nguoi_lon?: Prisma.SortOrder
+  so_tre_em?: Prisma.SortOrder
+  so_thu_cung?: Prisma.SortOrder
+  gia_don_vi?: Prisma.SortOrder
+  tong_tien?: Prisma.SortOrder
+  tien_phong?: Prisma.SortOrder
+  phu_thu_tre_em?: Prisma.SortOrder
+  phu_thu_thu_cung?: Prisma.SortOrder
+  tam_tinh?: Prisma.SortOrder
+  hang_vip_id?: Prisma.SortOrder
+  ty_le_giam_vip?: Prisma.SortOrder
+  tien_giam_vip?: Prisma.SortOrder
+  voucher_id?: Prisma.SortOrder
+  tien_giam_voucher?: Prisma.SortOrder
+  tong_giam_gia?: Prisma.SortOrder
+  nguoi_huy_id?: Prisma.SortOrder
   deletedBy?: Prisma.SortOrder
 }
 
 export type DatPhongMaxOrderByAggregateInput = {
   id?: Prisma.SortOrder
   ma_phong?: Prisma.SortOrder
+  loai_phong_id?: Prisma.SortOrder
+  ten_loai_phong_snapshot?: Prisma.SortOrder
+  so_luong_phong_dat?: Prisma.SortOrder
   ma_nguoi_dat?: Prisma.SortOrder
   ngay_den?: Prisma.SortOrder
   ngay_di?: Prisma.SortOrder
   so_luong_khach?: Prisma.SortOrder
+  so_nguoi_lon?: Prisma.SortOrder
+  so_tre_em?: Prisma.SortOrder
+  so_thu_cung?: Prisma.SortOrder
+  gia_don_vi?: Prisma.SortOrder
+  tong_tien?: Prisma.SortOrder
+  tien_phong?: Prisma.SortOrder
+  phu_thu_tre_em?: Prisma.SortOrder
+  phu_thu_thu_cung?: Prisma.SortOrder
+  tam_tinh?: Prisma.SortOrder
+  hang_vip_id?: Prisma.SortOrder
+  ten_hang_vip_snapshot?: Prisma.SortOrder
+  ty_le_giam_vip?: Prisma.SortOrder
+  tien_giam_vip?: Prisma.SortOrder
+  voucher_id?: Prisma.SortOrder
+  ma_voucher_snapshot?: Prisma.SortOrder
+  tien_giam_voucher?: Prisma.SortOrder
+  tong_giam_gia?: Prisma.SortOrder
   trang_thai?: Prisma.SortOrder
+  het_han_giu_cho?: Prisma.SortOrder
+  ten_nguoi_dat?: Prisma.SortOrder
+  sdt_nguoi_dat?: Prisma.SortOrder
+  email_nguoi_dat?: Prisma.SortOrder
+  yeu_cau_dac_biet?: Prisma.SortOrder
+  check_in_thuc_te?: Prisma.SortOrder
+  check_out_thuc_te?: Prisma.SortOrder
+  ngay_huy?: Prisma.SortOrder
+  ly_do_huy?: Prisma.SortOrder
+  nguoi_huy_id?: Prisma.SortOrder
   deletedBy?: Prisma.SortOrder
   isDeleted?: Prisma.SortOrder
   deletedAt?: Prisma.SortOrder
@@ -508,11 +1290,41 @@ export type DatPhongMaxOrderByAggregateInput = {
 export type DatPhongMinOrderByAggregateInput = {
   id?: Prisma.SortOrder
   ma_phong?: Prisma.SortOrder
+  loai_phong_id?: Prisma.SortOrder
+  ten_loai_phong_snapshot?: Prisma.SortOrder
+  so_luong_phong_dat?: Prisma.SortOrder
   ma_nguoi_dat?: Prisma.SortOrder
   ngay_den?: Prisma.SortOrder
   ngay_di?: Prisma.SortOrder
   so_luong_khach?: Prisma.SortOrder
+  so_nguoi_lon?: Prisma.SortOrder
+  so_tre_em?: Prisma.SortOrder
+  so_thu_cung?: Prisma.SortOrder
+  gia_don_vi?: Prisma.SortOrder
+  tong_tien?: Prisma.SortOrder
+  tien_phong?: Prisma.SortOrder
+  phu_thu_tre_em?: Prisma.SortOrder
+  phu_thu_thu_cung?: Prisma.SortOrder
+  tam_tinh?: Prisma.SortOrder
+  hang_vip_id?: Prisma.SortOrder
+  ten_hang_vip_snapshot?: Prisma.SortOrder
+  ty_le_giam_vip?: Prisma.SortOrder
+  tien_giam_vip?: Prisma.SortOrder
+  voucher_id?: Prisma.SortOrder
+  ma_voucher_snapshot?: Prisma.SortOrder
+  tien_giam_voucher?: Prisma.SortOrder
+  tong_giam_gia?: Prisma.SortOrder
   trang_thai?: Prisma.SortOrder
+  het_han_giu_cho?: Prisma.SortOrder
+  ten_nguoi_dat?: Prisma.SortOrder
+  sdt_nguoi_dat?: Prisma.SortOrder
+  email_nguoi_dat?: Prisma.SortOrder
+  yeu_cau_dac_biet?: Prisma.SortOrder
+  check_in_thuc_te?: Prisma.SortOrder
+  check_out_thuc_te?: Prisma.SortOrder
+  ngay_huy?: Prisma.SortOrder
+  ly_do_huy?: Prisma.SortOrder
+  nguoi_huy_id?: Prisma.SortOrder
   deletedBy?: Prisma.SortOrder
   isDeleted?: Prisma.SortOrder
   deletedAt?: Prisma.SortOrder
@@ -523,8 +1335,26 @@ export type DatPhongMinOrderByAggregateInput = {
 export type DatPhongSumOrderByAggregateInput = {
   id?: Prisma.SortOrder
   ma_phong?: Prisma.SortOrder
+  loai_phong_id?: Prisma.SortOrder
+  so_luong_phong_dat?: Prisma.SortOrder
   ma_nguoi_dat?: Prisma.SortOrder
   so_luong_khach?: Prisma.SortOrder
+  so_nguoi_lon?: Prisma.SortOrder
+  so_tre_em?: Prisma.SortOrder
+  so_thu_cung?: Prisma.SortOrder
+  gia_don_vi?: Prisma.SortOrder
+  tong_tien?: Prisma.SortOrder
+  tien_phong?: Prisma.SortOrder
+  phu_thu_tre_em?: Prisma.SortOrder
+  phu_thu_thu_cung?: Prisma.SortOrder
+  tam_tinh?: Prisma.SortOrder
+  hang_vip_id?: Prisma.SortOrder
+  ty_le_giam_vip?: Prisma.SortOrder
+  tien_giam_vip?: Prisma.SortOrder
+  voucher_id?: Prisma.SortOrder
+  tien_giam_voucher?: Prisma.SortOrder
+  tong_giam_gia?: Prisma.SortOrder
+  nguoi_huy_id?: Prisma.SortOrder
   deletedBy?: Prisma.SortOrder
 }
 
@@ -538,8 +1368,45 @@ export type DatPhongOrderByRelationAggregateInput = {
   _count?: Prisma.SortOrder
 }
 
-export type NullableEnumDatPhong_trang_thaiFieldUpdateOperationsInput = {
-  set?: $Enums.DatPhong_trang_thai | null
+export type DatPhongScalarRelationFilter = {
+  is?: Prisma.DatPhongWhereInput
+  isNot?: Prisma.DatPhongWhereInput
+}
+
+export type DatPhongCreateNestedOneWithoutBinhLuanInput = {
+  create?: Prisma.XOR<Prisma.DatPhongCreateWithoutBinhLuanInput, Prisma.DatPhongUncheckedCreateWithoutBinhLuanInput>
+  connectOrCreate?: Prisma.DatPhongCreateOrConnectWithoutBinhLuanInput
+  connect?: Prisma.DatPhongWhereUniqueInput
+}
+
+export type DatPhongUpdateOneWithoutBinhLuanNestedInput = {
+  create?: Prisma.XOR<Prisma.DatPhongCreateWithoutBinhLuanInput, Prisma.DatPhongUncheckedCreateWithoutBinhLuanInput>
+  connectOrCreate?: Prisma.DatPhongCreateOrConnectWithoutBinhLuanInput
+  upsert?: Prisma.DatPhongUpsertWithoutBinhLuanInput
+  disconnect?: Prisma.DatPhongWhereInput | boolean
+  delete?: Prisma.DatPhongWhereInput | boolean
+  connect?: Prisma.DatPhongWhereUniqueInput
+  update?: Prisma.XOR<Prisma.XOR<Prisma.DatPhongUpdateToOneWithWhereWithoutBinhLuanInput, Prisma.DatPhongUpdateWithoutBinhLuanInput>, Prisma.DatPhongUncheckedUpdateWithoutBinhLuanInput>
+}
+
+export type NullableDecimalFieldUpdateOperationsInput = {
+  set?: runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  increment?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  decrement?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  multiply?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  divide?: runtime.Decimal | runtime.DecimalJsLike | number | string
+}
+
+export type DecimalFieldUpdateOperationsInput = {
+  set?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  increment?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  decrement?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  multiply?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  divide?: runtime.Decimal | runtime.DecimalJsLike | number | string
+}
+
+export type EnumDatPhong_trang_thaiFieldUpdateOperationsInput = {
+  set?: $Enums.DatPhong_trang_thai
 }
 
 export type DatPhongCreateNestedManyWithoutNguoiDungInput = {
@@ -549,10 +1416,24 @@ export type DatPhongCreateNestedManyWithoutNguoiDungInput = {
   connect?: Prisma.DatPhongWhereUniqueInput | Prisma.DatPhongWhereUniqueInput[]
 }
 
+export type DatPhongCreateNestedManyWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungInput = {
+  create?: Prisma.XOR<Prisma.DatPhongCreateWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungInput, Prisma.DatPhongUncheckedCreateWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungInput> | Prisma.DatPhongCreateWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungInput[] | Prisma.DatPhongUncheckedCreateWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungInput[]
+  connectOrCreate?: Prisma.DatPhongCreateOrConnectWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungInput | Prisma.DatPhongCreateOrConnectWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungInput[]
+  createMany?: Prisma.DatPhongCreateManyNguoiDung_DatPhong_nguoi_huy_idToNguoiDungInputEnvelope
+  connect?: Prisma.DatPhongWhereUniqueInput | Prisma.DatPhongWhereUniqueInput[]
+}
+
 export type DatPhongUncheckedCreateNestedManyWithoutNguoiDungInput = {
   create?: Prisma.XOR<Prisma.DatPhongCreateWithoutNguoiDungInput, Prisma.DatPhongUncheckedCreateWithoutNguoiDungInput> | Prisma.DatPhongCreateWithoutNguoiDungInput[] | Prisma.DatPhongUncheckedCreateWithoutNguoiDungInput[]
   connectOrCreate?: Prisma.DatPhongCreateOrConnectWithoutNguoiDungInput | Prisma.DatPhongCreateOrConnectWithoutNguoiDungInput[]
   createMany?: Prisma.DatPhongCreateManyNguoiDungInputEnvelope
+  connect?: Prisma.DatPhongWhereUniqueInput | Prisma.DatPhongWhereUniqueInput[]
+}
+
+export type DatPhongUncheckedCreateNestedManyWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungInput = {
+  create?: Prisma.XOR<Prisma.DatPhongCreateWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungInput, Prisma.DatPhongUncheckedCreateWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungInput> | Prisma.DatPhongCreateWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungInput[] | Prisma.DatPhongUncheckedCreateWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungInput[]
+  connectOrCreate?: Prisma.DatPhongCreateOrConnectWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungInput | Prisma.DatPhongCreateOrConnectWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungInput[]
+  createMany?: Prisma.DatPhongCreateManyNguoiDung_DatPhong_nguoi_huy_idToNguoiDungInputEnvelope
   connect?: Prisma.DatPhongWhereUniqueInput | Prisma.DatPhongWhereUniqueInput[]
 }
 
@@ -570,6 +1451,20 @@ export type DatPhongUpdateManyWithoutNguoiDungNestedInput = {
   deleteMany?: Prisma.DatPhongScalarWhereInput | Prisma.DatPhongScalarWhereInput[]
 }
 
+export type DatPhongUpdateManyWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungNestedInput = {
+  create?: Prisma.XOR<Prisma.DatPhongCreateWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungInput, Prisma.DatPhongUncheckedCreateWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungInput> | Prisma.DatPhongCreateWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungInput[] | Prisma.DatPhongUncheckedCreateWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungInput[]
+  connectOrCreate?: Prisma.DatPhongCreateOrConnectWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungInput | Prisma.DatPhongCreateOrConnectWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungInput[]
+  upsert?: Prisma.DatPhongUpsertWithWhereUniqueWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungInput | Prisma.DatPhongUpsertWithWhereUniqueWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungInput[]
+  createMany?: Prisma.DatPhongCreateManyNguoiDung_DatPhong_nguoi_huy_idToNguoiDungInputEnvelope
+  set?: Prisma.DatPhongWhereUniqueInput | Prisma.DatPhongWhereUniqueInput[]
+  disconnect?: Prisma.DatPhongWhereUniqueInput | Prisma.DatPhongWhereUniqueInput[]
+  delete?: Prisma.DatPhongWhereUniqueInput | Prisma.DatPhongWhereUniqueInput[]
+  connect?: Prisma.DatPhongWhereUniqueInput | Prisma.DatPhongWhereUniqueInput[]
+  update?: Prisma.DatPhongUpdateWithWhereUniqueWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungInput | Prisma.DatPhongUpdateWithWhereUniqueWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungInput[]
+  updateMany?: Prisma.DatPhongUpdateManyWithWhereWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungInput | Prisma.DatPhongUpdateManyWithWhereWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungInput[]
+  deleteMany?: Prisma.DatPhongScalarWhereInput | Prisma.DatPhongScalarWhereInput[]
+}
+
 export type DatPhongUncheckedUpdateManyWithoutNguoiDungNestedInput = {
   create?: Prisma.XOR<Prisma.DatPhongCreateWithoutNguoiDungInput, Prisma.DatPhongUncheckedCreateWithoutNguoiDungInput> | Prisma.DatPhongCreateWithoutNguoiDungInput[] | Prisma.DatPhongUncheckedCreateWithoutNguoiDungInput[]
   connectOrCreate?: Prisma.DatPhongCreateOrConnectWithoutNguoiDungInput | Prisma.DatPhongCreateOrConnectWithoutNguoiDungInput[]
@@ -581,6 +1476,20 @@ export type DatPhongUncheckedUpdateManyWithoutNguoiDungNestedInput = {
   connect?: Prisma.DatPhongWhereUniqueInput | Prisma.DatPhongWhereUniqueInput[]
   update?: Prisma.DatPhongUpdateWithWhereUniqueWithoutNguoiDungInput | Prisma.DatPhongUpdateWithWhereUniqueWithoutNguoiDungInput[]
   updateMany?: Prisma.DatPhongUpdateManyWithWhereWithoutNguoiDungInput | Prisma.DatPhongUpdateManyWithWhereWithoutNguoiDungInput[]
+  deleteMany?: Prisma.DatPhongScalarWhereInput | Prisma.DatPhongScalarWhereInput[]
+}
+
+export type DatPhongUncheckedUpdateManyWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungNestedInput = {
+  create?: Prisma.XOR<Prisma.DatPhongCreateWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungInput, Prisma.DatPhongUncheckedCreateWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungInput> | Prisma.DatPhongCreateWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungInput[] | Prisma.DatPhongUncheckedCreateWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungInput[]
+  connectOrCreate?: Prisma.DatPhongCreateOrConnectWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungInput | Prisma.DatPhongCreateOrConnectWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungInput[]
+  upsert?: Prisma.DatPhongUpsertWithWhereUniqueWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungInput | Prisma.DatPhongUpsertWithWhereUniqueWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungInput[]
+  createMany?: Prisma.DatPhongCreateManyNguoiDung_DatPhong_nguoi_huy_idToNguoiDungInputEnvelope
+  set?: Prisma.DatPhongWhereUniqueInput | Prisma.DatPhongWhereUniqueInput[]
+  disconnect?: Prisma.DatPhongWhereUniqueInput | Prisma.DatPhongWhereUniqueInput[]
+  delete?: Prisma.DatPhongWhereUniqueInput | Prisma.DatPhongWhereUniqueInput[]
+  connect?: Prisma.DatPhongWhereUniqueInput | Prisma.DatPhongWhereUniqueInput[]
+  update?: Prisma.DatPhongUpdateWithWhereUniqueWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungInput | Prisma.DatPhongUpdateWithWhereUniqueWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungInput[]
+  updateMany?: Prisma.DatPhongUpdateManyWithWhereWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungInput | Prisma.DatPhongUpdateManyWithWhereWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungInput[]
   deleteMany?: Prisma.DatPhongScalarWhereInput | Prisma.DatPhongScalarWhereInput[]
 }
 
@@ -626,31 +1535,517 @@ export type DatPhongUncheckedUpdateManyWithoutPhongNestedInput = {
   deleteMany?: Prisma.DatPhongScalarWhereInput | Prisma.DatPhongScalarWhereInput[]
 }
 
-export type DatPhongCreateWithoutNguoiDungInput = {
+export type DatPhongCreateNestedOneWithoutThanhToanInput = {
+  create?: Prisma.XOR<Prisma.DatPhongCreateWithoutThanhToanInput, Prisma.DatPhongUncheckedCreateWithoutThanhToanInput>
+  connectOrCreate?: Prisma.DatPhongCreateOrConnectWithoutThanhToanInput
+  connect?: Prisma.DatPhongWhereUniqueInput
+}
+
+export type DatPhongUpdateOneRequiredWithoutThanhToanNestedInput = {
+  create?: Prisma.XOR<Prisma.DatPhongCreateWithoutThanhToanInput, Prisma.DatPhongUncheckedCreateWithoutThanhToanInput>
+  connectOrCreate?: Prisma.DatPhongCreateOrConnectWithoutThanhToanInput
+  upsert?: Prisma.DatPhongUpsertWithoutThanhToanInput
+  connect?: Prisma.DatPhongWhereUniqueInput
+  update?: Prisma.XOR<Prisma.XOR<Prisma.DatPhongUpdateToOneWithWhereWithoutThanhToanInput, Prisma.DatPhongUpdateWithoutThanhToanInput>, Prisma.DatPhongUncheckedUpdateWithoutThanhToanInput>
+}
+
+export type DatPhongCreateNestedOneWithoutTreEmDatPhongInput = {
+  create?: Prisma.XOR<Prisma.DatPhongCreateWithoutTreEmDatPhongInput, Prisma.DatPhongUncheckedCreateWithoutTreEmDatPhongInput>
+  connectOrCreate?: Prisma.DatPhongCreateOrConnectWithoutTreEmDatPhongInput
+  connect?: Prisma.DatPhongWhereUniqueInput
+}
+
+export type DatPhongUpdateOneRequiredWithoutTreEmDatPhongNestedInput = {
+  create?: Prisma.XOR<Prisma.DatPhongCreateWithoutTreEmDatPhongInput, Prisma.DatPhongUncheckedCreateWithoutTreEmDatPhongInput>
+  connectOrCreate?: Prisma.DatPhongCreateOrConnectWithoutTreEmDatPhongInput
+  upsert?: Prisma.DatPhongUpsertWithoutTreEmDatPhongInput
+  connect?: Prisma.DatPhongWhereUniqueInput
+  update?: Prisma.XOR<Prisma.XOR<Prisma.DatPhongUpdateToOneWithWhereWithoutTreEmDatPhongInput, Prisma.DatPhongUpdateWithoutTreEmDatPhongInput>, Prisma.DatPhongUncheckedUpdateWithoutTreEmDatPhongInput>
+}
+
+export type DatPhongCreateNestedOneWithoutHoanTienInput = {
+  create?: Prisma.XOR<Prisma.DatPhongCreateWithoutHoanTienInput, Prisma.DatPhongUncheckedCreateWithoutHoanTienInput>
+  connectOrCreate?: Prisma.DatPhongCreateOrConnectWithoutHoanTienInput
+  connect?: Prisma.DatPhongWhereUniqueInput
+}
+
+export type DatPhongUpdateOneRequiredWithoutHoanTienNestedInput = {
+  create?: Prisma.XOR<Prisma.DatPhongCreateWithoutHoanTienInput, Prisma.DatPhongUncheckedCreateWithoutHoanTienInput>
+  connectOrCreate?: Prisma.DatPhongCreateOrConnectWithoutHoanTienInput
+  upsert?: Prisma.DatPhongUpsertWithoutHoanTienInput
+  connect?: Prisma.DatPhongWhereUniqueInput
+  update?: Prisma.XOR<Prisma.XOR<Prisma.DatPhongUpdateToOneWithWhereWithoutHoanTienInput, Prisma.DatPhongUpdateWithoutHoanTienInput>, Prisma.DatPhongUncheckedUpdateWithoutHoanTienInput>
+}
+
+export type DatPhongCreateNestedManyWithoutHangVipInput = {
+  create?: Prisma.XOR<Prisma.DatPhongCreateWithoutHangVipInput, Prisma.DatPhongUncheckedCreateWithoutHangVipInput> | Prisma.DatPhongCreateWithoutHangVipInput[] | Prisma.DatPhongUncheckedCreateWithoutHangVipInput[]
+  connectOrCreate?: Prisma.DatPhongCreateOrConnectWithoutHangVipInput | Prisma.DatPhongCreateOrConnectWithoutHangVipInput[]
+  createMany?: Prisma.DatPhongCreateManyHangVipInputEnvelope
+  connect?: Prisma.DatPhongWhereUniqueInput | Prisma.DatPhongWhereUniqueInput[]
+}
+
+export type DatPhongUncheckedCreateNestedManyWithoutHangVipInput = {
+  create?: Prisma.XOR<Prisma.DatPhongCreateWithoutHangVipInput, Prisma.DatPhongUncheckedCreateWithoutHangVipInput> | Prisma.DatPhongCreateWithoutHangVipInput[] | Prisma.DatPhongUncheckedCreateWithoutHangVipInput[]
+  connectOrCreate?: Prisma.DatPhongCreateOrConnectWithoutHangVipInput | Prisma.DatPhongCreateOrConnectWithoutHangVipInput[]
+  createMany?: Prisma.DatPhongCreateManyHangVipInputEnvelope
+  connect?: Prisma.DatPhongWhereUniqueInput | Prisma.DatPhongWhereUniqueInput[]
+}
+
+export type DatPhongUpdateManyWithoutHangVipNestedInput = {
+  create?: Prisma.XOR<Prisma.DatPhongCreateWithoutHangVipInput, Prisma.DatPhongUncheckedCreateWithoutHangVipInput> | Prisma.DatPhongCreateWithoutHangVipInput[] | Prisma.DatPhongUncheckedCreateWithoutHangVipInput[]
+  connectOrCreate?: Prisma.DatPhongCreateOrConnectWithoutHangVipInput | Prisma.DatPhongCreateOrConnectWithoutHangVipInput[]
+  upsert?: Prisma.DatPhongUpsertWithWhereUniqueWithoutHangVipInput | Prisma.DatPhongUpsertWithWhereUniqueWithoutHangVipInput[]
+  createMany?: Prisma.DatPhongCreateManyHangVipInputEnvelope
+  set?: Prisma.DatPhongWhereUniqueInput | Prisma.DatPhongWhereUniqueInput[]
+  disconnect?: Prisma.DatPhongWhereUniqueInput | Prisma.DatPhongWhereUniqueInput[]
+  delete?: Prisma.DatPhongWhereUniqueInput | Prisma.DatPhongWhereUniqueInput[]
+  connect?: Prisma.DatPhongWhereUniqueInput | Prisma.DatPhongWhereUniqueInput[]
+  update?: Prisma.DatPhongUpdateWithWhereUniqueWithoutHangVipInput | Prisma.DatPhongUpdateWithWhereUniqueWithoutHangVipInput[]
+  updateMany?: Prisma.DatPhongUpdateManyWithWhereWithoutHangVipInput | Prisma.DatPhongUpdateManyWithWhereWithoutHangVipInput[]
+  deleteMany?: Prisma.DatPhongScalarWhereInput | Prisma.DatPhongScalarWhereInput[]
+}
+
+export type DatPhongUncheckedUpdateManyWithoutHangVipNestedInput = {
+  create?: Prisma.XOR<Prisma.DatPhongCreateWithoutHangVipInput, Prisma.DatPhongUncheckedCreateWithoutHangVipInput> | Prisma.DatPhongCreateWithoutHangVipInput[] | Prisma.DatPhongUncheckedCreateWithoutHangVipInput[]
+  connectOrCreate?: Prisma.DatPhongCreateOrConnectWithoutHangVipInput | Prisma.DatPhongCreateOrConnectWithoutHangVipInput[]
+  upsert?: Prisma.DatPhongUpsertWithWhereUniqueWithoutHangVipInput | Prisma.DatPhongUpsertWithWhereUniqueWithoutHangVipInput[]
+  createMany?: Prisma.DatPhongCreateManyHangVipInputEnvelope
+  set?: Prisma.DatPhongWhereUniqueInput | Prisma.DatPhongWhereUniqueInput[]
+  disconnect?: Prisma.DatPhongWhereUniqueInput | Prisma.DatPhongWhereUniqueInput[]
+  delete?: Prisma.DatPhongWhereUniqueInput | Prisma.DatPhongWhereUniqueInput[]
+  connect?: Prisma.DatPhongWhereUniqueInput | Prisma.DatPhongWhereUniqueInput[]
+  update?: Prisma.DatPhongUpdateWithWhereUniqueWithoutHangVipInput | Prisma.DatPhongUpdateWithWhereUniqueWithoutHangVipInput[]
+  updateMany?: Prisma.DatPhongUpdateManyWithWhereWithoutHangVipInput | Prisma.DatPhongUpdateManyWithWhereWithoutHangVipInput[]
+  deleteMany?: Prisma.DatPhongScalarWhereInput | Prisma.DatPhongScalarWhereInput[]
+}
+
+export type DatPhongCreateNestedOneWithoutLichSuHangVipInput = {
+  create?: Prisma.XOR<Prisma.DatPhongCreateWithoutLichSuHangVipInput, Prisma.DatPhongUncheckedCreateWithoutLichSuHangVipInput>
+  connectOrCreate?: Prisma.DatPhongCreateOrConnectWithoutLichSuHangVipInput
+  connect?: Prisma.DatPhongWhereUniqueInput
+}
+
+export type DatPhongUpdateOneWithoutLichSuHangVipNestedInput = {
+  create?: Prisma.XOR<Prisma.DatPhongCreateWithoutLichSuHangVipInput, Prisma.DatPhongUncheckedCreateWithoutLichSuHangVipInput>
+  connectOrCreate?: Prisma.DatPhongCreateOrConnectWithoutLichSuHangVipInput
+  upsert?: Prisma.DatPhongUpsertWithoutLichSuHangVipInput
+  disconnect?: Prisma.DatPhongWhereInput | boolean
+  delete?: Prisma.DatPhongWhereInput | boolean
+  connect?: Prisma.DatPhongWhereUniqueInput
+  update?: Prisma.XOR<Prisma.XOR<Prisma.DatPhongUpdateToOneWithWhereWithoutLichSuHangVipInput, Prisma.DatPhongUpdateWithoutLichSuHangVipInput>, Prisma.DatPhongUncheckedUpdateWithoutLichSuHangVipInput>
+}
+
+export type DatPhongCreateNestedManyWithoutVoucherInput = {
+  create?: Prisma.XOR<Prisma.DatPhongCreateWithoutVoucherInput, Prisma.DatPhongUncheckedCreateWithoutVoucherInput> | Prisma.DatPhongCreateWithoutVoucherInput[] | Prisma.DatPhongUncheckedCreateWithoutVoucherInput[]
+  connectOrCreate?: Prisma.DatPhongCreateOrConnectWithoutVoucherInput | Prisma.DatPhongCreateOrConnectWithoutVoucherInput[]
+  createMany?: Prisma.DatPhongCreateManyVoucherInputEnvelope
+  connect?: Prisma.DatPhongWhereUniqueInput | Prisma.DatPhongWhereUniqueInput[]
+}
+
+export type DatPhongUncheckedCreateNestedManyWithoutVoucherInput = {
+  create?: Prisma.XOR<Prisma.DatPhongCreateWithoutVoucherInput, Prisma.DatPhongUncheckedCreateWithoutVoucherInput> | Prisma.DatPhongCreateWithoutVoucherInput[] | Prisma.DatPhongUncheckedCreateWithoutVoucherInput[]
+  connectOrCreate?: Prisma.DatPhongCreateOrConnectWithoutVoucherInput | Prisma.DatPhongCreateOrConnectWithoutVoucherInput[]
+  createMany?: Prisma.DatPhongCreateManyVoucherInputEnvelope
+  connect?: Prisma.DatPhongWhereUniqueInput | Prisma.DatPhongWhereUniqueInput[]
+}
+
+export type DatPhongUpdateManyWithoutVoucherNestedInput = {
+  create?: Prisma.XOR<Prisma.DatPhongCreateWithoutVoucherInput, Prisma.DatPhongUncheckedCreateWithoutVoucherInput> | Prisma.DatPhongCreateWithoutVoucherInput[] | Prisma.DatPhongUncheckedCreateWithoutVoucherInput[]
+  connectOrCreate?: Prisma.DatPhongCreateOrConnectWithoutVoucherInput | Prisma.DatPhongCreateOrConnectWithoutVoucherInput[]
+  upsert?: Prisma.DatPhongUpsertWithWhereUniqueWithoutVoucherInput | Prisma.DatPhongUpsertWithWhereUniqueWithoutVoucherInput[]
+  createMany?: Prisma.DatPhongCreateManyVoucherInputEnvelope
+  set?: Prisma.DatPhongWhereUniqueInput | Prisma.DatPhongWhereUniqueInput[]
+  disconnect?: Prisma.DatPhongWhereUniqueInput | Prisma.DatPhongWhereUniqueInput[]
+  delete?: Prisma.DatPhongWhereUniqueInput | Prisma.DatPhongWhereUniqueInput[]
+  connect?: Prisma.DatPhongWhereUniqueInput | Prisma.DatPhongWhereUniqueInput[]
+  update?: Prisma.DatPhongUpdateWithWhereUniqueWithoutVoucherInput | Prisma.DatPhongUpdateWithWhereUniqueWithoutVoucherInput[]
+  updateMany?: Prisma.DatPhongUpdateManyWithWhereWithoutVoucherInput | Prisma.DatPhongUpdateManyWithWhereWithoutVoucherInput[]
+  deleteMany?: Prisma.DatPhongScalarWhereInput | Prisma.DatPhongScalarWhereInput[]
+}
+
+export type DatPhongUncheckedUpdateManyWithoutVoucherNestedInput = {
+  create?: Prisma.XOR<Prisma.DatPhongCreateWithoutVoucherInput, Prisma.DatPhongUncheckedCreateWithoutVoucherInput> | Prisma.DatPhongCreateWithoutVoucherInput[] | Prisma.DatPhongUncheckedCreateWithoutVoucherInput[]
+  connectOrCreate?: Prisma.DatPhongCreateOrConnectWithoutVoucherInput | Prisma.DatPhongCreateOrConnectWithoutVoucherInput[]
+  upsert?: Prisma.DatPhongUpsertWithWhereUniqueWithoutVoucherInput | Prisma.DatPhongUpsertWithWhereUniqueWithoutVoucherInput[]
+  createMany?: Prisma.DatPhongCreateManyVoucherInputEnvelope
+  set?: Prisma.DatPhongWhereUniqueInput | Prisma.DatPhongWhereUniqueInput[]
+  disconnect?: Prisma.DatPhongWhereUniqueInput | Prisma.DatPhongWhereUniqueInput[]
+  delete?: Prisma.DatPhongWhereUniqueInput | Prisma.DatPhongWhereUniqueInput[]
+  connect?: Prisma.DatPhongWhereUniqueInput | Prisma.DatPhongWhereUniqueInput[]
+  update?: Prisma.DatPhongUpdateWithWhereUniqueWithoutVoucherInput | Prisma.DatPhongUpdateWithWhereUniqueWithoutVoucherInput[]
+  updateMany?: Prisma.DatPhongUpdateManyWithWhereWithoutVoucherInput | Prisma.DatPhongUpdateManyWithWhereWithoutVoucherInput[]
+  deleteMany?: Prisma.DatPhongScalarWhereInput | Prisma.DatPhongScalarWhereInput[]
+}
+
+export type DatPhongCreateNestedOneWithoutVoucherKhachHangInput = {
+  create?: Prisma.XOR<Prisma.DatPhongCreateWithoutVoucherKhachHangInput, Prisma.DatPhongUncheckedCreateWithoutVoucherKhachHangInput>
+  connectOrCreate?: Prisma.DatPhongCreateOrConnectWithoutVoucherKhachHangInput
+  connect?: Prisma.DatPhongWhereUniqueInput
+}
+
+export type DatPhongUpdateOneWithoutVoucherKhachHangNestedInput = {
+  create?: Prisma.XOR<Prisma.DatPhongCreateWithoutVoucherKhachHangInput, Prisma.DatPhongUncheckedCreateWithoutVoucherKhachHangInput>
+  connectOrCreate?: Prisma.DatPhongCreateOrConnectWithoutVoucherKhachHangInput
+  upsert?: Prisma.DatPhongUpsertWithoutVoucherKhachHangInput
+  disconnect?: Prisma.DatPhongWhereInput | boolean
+  delete?: Prisma.DatPhongWhereInput | boolean
+  connect?: Prisma.DatPhongWhereUniqueInput
+  update?: Prisma.XOR<Prisma.XOR<Prisma.DatPhongUpdateToOneWithWhereWithoutVoucherKhachHangInput, Prisma.DatPhongUpdateWithoutVoucherKhachHangInput>, Prisma.DatPhongUncheckedUpdateWithoutVoucherKhachHangInput>
+}
+
+export type DatPhongCreateNestedManyWithoutLoaiPhongInput = {
+  create?: Prisma.XOR<Prisma.DatPhongCreateWithoutLoaiPhongInput, Prisma.DatPhongUncheckedCreateWithoutLoaiPhongInput> | Prisma.DatPhongCreateWithoutLoaiPhongInput[] | Prisma.DatPhongUncheckedCreateWithoutLoaiPhongInput[]
+  connectOrCreate?: Prisma.DatPhongCreateOrConnectWithoutLoaiPhongInput | Prisma.DatPhongCreateOrConnectWithoutLoaiPhongInput[]
+  createMany?: Prisma.DatPhongCreateManyLoaiPhongInputEnvelope
+  connect?: Prisma.DatPhongWhereUniqueInput | Prisma.DatPhongWhereUniqueInput[]
+}
+
+export type DatPhongUncheckedCreateNestedManyWithoutLoaiPhongInput = {
+  create?: Prisma.XOR<Prisma.DatPhongCreateWithoutLoaiPhongInput, Prisma.DatPhongUncheckedCreateWithoutLoaiPhongInput> | Prisma.DatPhongCreateWithoutLoaiPhongInput[] | Prisma.DatPhongUncheckedCreateWithoutLoaiPhongInput[]
+  connectOrCreate?: Prisma.DatPhongCreateOrConnectWithoutLoaiPhongInput | Prisma.DatPhongCreateOrConnectWithoutLoaiPhongInput[]
+  createMany?: Prisma.DatPhongCreateManyLoaiPhongInputEnvelope
+  connect?: Prisma.DatPhongWhereUniqueInput | Prisma.DatPhongWhereUniqueInput[]
+}
+
+export type DatPhongUpdateManyWithoutLoaiPhongNestedInput = {
+  create?: Prisma.XOR<Prisma.DatPhongCreateWithoutLoaiPhongInput, Prisma.DatPhongUncheckedCreateWithoutLoaiPhongInput> | Prisma.DatPhongCreateWithoutLoaiPhongInput[] | Prisma.DatPhongUncheckedCreateWithoutLoaiPhongInput[]
+  connectOrCreate?: Prisma.DatPhongCreateOrConnectWithoutLoaiPhongInput | Prisma.DatPhongCreateOrConnectWithoutLoaiPhongInput[]
+  upsert?: Prisma.DatPhongUpsertWithWhereUniqueWithoutLoaiPhongInput | Prisma.DatPhongUpsertWithWhereUniqueWithoutLoaiPhongInput[]
+  createMany?: Prisma.DatPhongCreateManyLoaiPhongInputEnvelope
+  set?: Prisma.DatPhongWhereUniqueInput | Prisma.DatPhongWhereUniqueInput[]
+  disconnect?: Prisma.DatPhongWhereUniqueInput | Prisma.DatPhongWhereUniqueInput[]
+  delete?: Prisma.DatPhongWhereUniqueInput | Prisma.DatPhongWhereUniqueInput[]
+  connect?: Prisma.DatPhongWhereUniqueInput | Prisma.DatPhongWhereUniqueInput[]
+  update?: Prisma.DatPhongUpdateWithWhereUniqueWithoutLoaiPhongInput | Prisma.DatPhongUpdateWithWhereUniqueWithoutLoaiPhongInput[]
+  updateMany?: Prisma.DatPhongUpdateManyWithWhereWithoutLoaiPhongInput | Prisma.DatPhongUpdateManyWithWhereWithoutLoaiPhongInput[]
+  deleteMany?: Prisma.DatPhongScalarWhereInput | Prisma.DatPhongScalarWhereInput[]
+}
+
+export type DatPhongUncheckedUpdateManyWithoutLoaiPhongNestedInput = {
+  create?: Prisma.XOR<Prisma.DatPhongCreateWithoutLoaiPhongInput, Prisma.DatPhongUncheckedCreateWithoutLoaiPhongInput> | Prisma.DatPhongCreateWithoutLoaiPhongInput[] | Prisma.DatPhongUncheckedCreateWithoutLoaiPhongInput[]
+  connectOrCreate?: Prisma.DatPhongCreateOrConnectWithoutLoaiPhongInput | Prisma.DatPhongCreateOrConnectWithoutLoaiPhongInput[]
+  upsert?: Prisma.DatPhongUpsertWithWhereUniqueWithoutLoaiPhongInput | Prisma.DatPhongUpsertWithWhereUniqueWithoutLoaiPhongInput[]
+  createMany?: Prisma.DatPhongCreateManyLoaiPhongInputEnvelope
+  set?: Prisma.DatPhongWhereUniqueInput | Prisma.DatPhongWhereUniqueInput[]
+  disconnect?: Prisma.DatPhongWhereUniqueInput | Prisma.DatPhongWhereUniqueInput[]
+  delete?: Prisma.DatPhongWhereUniqueInput | Prisma.DatPhongWhereUniqueInput[]
+  connect?: Prisma.DatPhongWhereUniqueInput | Prisma.DatPhongWhereUniqueInput[]
+  update?: Prisma.DatPhongUpdateWithWhereUniqueWithoutLoaiPhongInput | Prisma.DatPhongUpdateWithWhereUniqueWithoutLoaiPhongInput[]
+  updateMany?: Prisma.DatPhongUpdateManyWithWhereWithoutLoaiPhongInput | Prisma.DatPhongUpdateManyWithWhereWithoutLoaiPhongInput[]
+  deleteMany?: Prisma.DatPhongScalarWhereInput | Prisma.DatPhongScalarWhereInput[]
+}
+
+export type DatPhongCreateWithoutBinhLuanInput = {
+  ten_loai_phong_snapshot?: string | null
+  so_luong_phong_dat?: number
   ngay_den: Date | string
   ngay_di: Date | string
   so_luong_khach: number
-  trang_thai?: $Enums.DatPhong_trang_thai | null
+  so_nguoi_lon?: number
+  so_tre_em?: number
+  so_thu_cung?: number
+  gia_don_vi?: runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tong_tien?: runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tien_phong?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_tre_em?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_thu_cung?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  tam_tinh?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  ten_hang_vip_snapshot?: string | null
+  ty_le_giam_vip?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  tien_giam_vip?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  ma_voucher_snapshot?: string | null
+  tien_giam_voucher?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  tong_giam_gia?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  trang_thai?: $Enums.DatPhong_trang_thai
+  het_han_giu_cho?: Date | string | null
+  ten_nguoi_dat?: string | null
+  sdt_nguoi_dat?: string | null
+  email_nguoi_dat?: string | null
+  yeu_cau_dac_biet?: string | null
+  check_in_thuc_te?: Date | string | null
+  check_out_thuc_te?: Date | string | null
+  ngay_huy?: Date | string | null
+  ly_do_huy?: string | null
   deletedBy?: number
   isDeleted?: boolean
   deletedAt?: Date | string | null
   createdAt?: Date | string
   updatedAt?: Date | string
   Phong: Prisma.PhongCreateNestedOneWithoutDatPhongInput
+  NguoiDung: Prisma.NguoiDungCreateNestedOneWithoutDatPhongInput
+  HangVip?: Prisma.HangVipCreateNestedOneWithoutDatPhongInput
+  LoaiPhong?: Prisma.LoaiPhongCreateNestedOneWithoutDatPhongInput
+  NguoiDung_DatPhong_nguoi_huy_idToNguoiDung?: Prisma.NguoiDungCreateNestedOneWithoutDatPhong_DatPhong_nguoi_huy_idToNguoiDungInput
+  Voucher?: Prisma.VoucherCreateNestedOneWithoutDatPhongInput
+  HoanTien?: Prisma.HoanTienCreateNestedOneWithoutDatPhongInput
+  LichSuHangVip?: Prisma.LichSuHangVipCreateNestedManyWithoutDatPhongInput
+  ThanhToan?: Prisma.ThanhToanCreateNestedManyWithoutDatPhongInput
+  TreEmDatPhong?: Prisma.TreEmDatPhongCreateNestedManyWithoutDatPhongInput
+  VoucherKhachHang?: Prisma.VoucherKhachHangCreateNestedOneWithoutDatPhongInput
 }
 
-export type DatPhongUncheckedCreateWithoutNguoiDungInput = {
+export type DatPhongUncheckedCreateWithoutBinhLuanInput = {
   id?: number
   ma_phong: number
+  loai_phong_id?: number | null
+  ten_loai_phong_snapshot?: string | null
+  so_luong_phong_dat?: number
+  ma_nguoi_dat: number
   ngay_den: Date | string
   ngay_di: Date | string
   so_luong_khach: number
-  trang_thai?: $Enums.DatPhong_trang_thai | null
+  so_nguoi_lon?: number
+  so_tre_em?: number
+  so_thu_cung?: number
+  gia_don_vi?: runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tong_tien?: runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tien_phong?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_tre_em?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_thu_cung?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  tam_tinh?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  hang_vip_id?: number | null
+  ten_hang_vip_snapshot?: string | null
+  ty_le_giam_vip?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  tien_giam_vip?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  voucher_id?: number | null
+  ma_voucher_snapshot?: string | null
+  tien_giam_voucher?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  tong_giam_gia?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  trang_thai?: $Enums.DatPhong_trang_thai
+  het_han_giu_cho?: Date | string | null
+  ten_nguoi_dat?: string | null
+  sdt_nguoi_dat?: string | null
+  email_nguoi_dat?: string | null
+  yeu_cau_dac_biet?: string | null
+  check_in_thuc_te?: Date | string | null
+  check_out_thuc_te?: Date | string | null
+  ngay_huy?: Date | string | null
+  ly_do_huy?: string | null
+  nguoi_huy_id?: number | null
   deletedBy?: number
   isDeleted?: boolean
   deletedAt?: Date | string | null
   createdAt?: Date | string
   updatedAt?: Date | string
+  HoanTien?: Prisma.HoanTienUncheckedCreateNestedOneWithoutDatPhongInput
+  LichSuHangVip?: Prisma.LichSuHangVipUncheckedCreateNestedManyWithoutDatPhongInput
+  ThanhToan?: Prisma.ThanhToanUncheckedCreateNestedManyWithoutDatPhongInput
+  TreEmDatPhong?: Prisma.TreEmDatPhongUncheckedCreateNestedManyWithoutDatPhongInput
+  VoucherKhachHang?: Prisma.VoucherKhachHangUncheckedCreateNestedOneWithoutDatPhongInput
+}
+
+export type DatPhongCreateOrConnectWithoutBinhLuanInput = {
+  where: Prisma.DatPhongWhereUniqueInput
+  create: Prisma.XOR<Prisma.DatPhongCreateWithoutBinhLuanInput, Prisma.DatPhongUncheckedCreateWithoutBinhLuanInput>
+}
+
+export type DatPhongUpsertWithoutBinhLuanInput = {
+  update: Prisma.XOR<Prisma.DatPhongUpdateWithoutBinhLuanInput, Prisma.DatPhongUncheckedUpdateWithoutBinhLuanInput>
+  create: Prisma.XOR<Prisma.DatPhongCreateWithoutBinhLuanInput, Prisma.DatPhongUncheckedCreateWithoutBinhLuanInput>
+  where?: Prisma.DatPhongWhereInput
+}
+
+export type DatPhongUpdateToOneWithWhereWithoutBinhLuanInput = {
+  where?: Prisma.DatPhongWhereInput
+  data: Prisma.XOR<Prisma.DatPhongUpdateWithoutBinhLuanInput, Prisma.DatPhongUncheckedUpdateWithoutBinhLuanInput>
+}
+
+export type DatPhongUpdateWithoutBinhLuanInput = {
+  ten_loai_phong_snapshot?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  so_luong_phong_dat?: Prisma.IntFieldUpdateOperationsInput | number
+  ngay_den?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  ngay_di?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  so_luong_khach?: Prisma.IntFieldUpdateOperationsInput | number
+  so_nguoi_lon?: Prisma.IntFieldUpdateOperationsInput | number
+  so_tre_em?: Prisma.IntFieldUpdateOperationsInput | number
+  so_thu_cung?: Prisma.IntFieldUpdateOperationsInput | number
+  gia_don_vi?: Prisma.NullableDecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tong_tien?: Prisma.NullableDecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tien_phong?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_tre_em?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_thu_cung?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tam_tinh?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  ten_hang_vip_snapshot?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  ty_le_giam_vip?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tien_giam_vip?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  ma_voucher_snapshot?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  tien_giam_voucher?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tong_giam_gia?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  trang_thai?: Prisma.EnumDatPhong_trang_thaiFieldUpdateOperationsInput | $Enums.DatPhong_trang_thai
+  het_han_giu_cho?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  ten_nguoi_dat?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  sdt_nguoi_dat?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  email_nguoi_dat?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  yeu_cau_dac_biet?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  check_in_thuc_te?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  check_out_thuc_te?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  ngay_huy?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  ly_do_huy?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  deletedBy?: Prisma.IntFieldUpdateOperationsInput | number
+  isDeleted?: Prisma.BoolFieldUpdateOperationsInput | boolean
+  deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  Phong?: Prisma.PhongUpdateOneRequiredWithoutDatPhongNestedInput
+  NguoiDung?: Prisma.NguoiDungUpdateOneRequiredWithoutDatPhongNestedInput
+  HangVip?: Prisma.HangVipUpdateOneWithoutDatPhongNestedInput
+  LoaiPhong?: Prisma.LoaiPhongUpdateOneWithoutDatPhongNestedInput
+  NguoiDung_DatPhong_nguoi_huy_idToNguoiDung?: Prisma.NguoiDungUpdateOneWithoutDatPhong_DatPhong_nguoi_huy_idToNguoiDungNestedInput
+  Voucher?: Prisma.VoucherUpdateOneWithoutDatPhongNestedInput
+  HoanTien?: Prisma.HoanTienUpdateOneWithoutDatPhongNestedInput
+  LichSuHangVip?: Prisma.LichSuHangVipUpdateManyWithoutDatPhongNestedInput
+  ThanhToan?: Prisma.ThanhToanUpdateManyWithoutDatPhongNestedInput
+  TreEmDatPhong?: Prisma.TreEmDatPhongUpdateManyWithoutDatPhongNestedInput
+  VoucherKhachHang?: Prisma.VoucherKhachHangUpdateOneWithoutDatPhongNestedInput
+}
+
+export type DatPhongUncheckedUpdateWithoutBinhLuanInput = {
+  id?: Prisma.IntFieldUpdateOperationsInput | number
+  ma_phong?: Prisma.IntFieldUpdateOperationsInput | number
+  loai_phong_id?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  ten_loai_phong_snapshot?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  so_luong_phong_dat?: Prisma.IntFieldUpdateOperationsInput | number
+  ma_nguoi_dat?: Prisma.IntFieldUpdateOperationsInput | number
+  ngay_den?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  ngay_di?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  so_luong_khach?: Prisma.IntFieldUpdateOperationsInput | number
+  so_nguoi_lon?: Prisma.IntFieldUpdateOperationsInput | number
+  so_tre_em?: Prisma.IntFieldUpdateOperationsInput | number
+  so_thu_cung?: Prisma.IntFieldUpdateOperationsInput | number
+  gia_don_vi?: Prisma.NullableDecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tong_tien?: Prisma.NullableDecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tien_phong?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_tre_em?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_thu_cung?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tam_tinh?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  hang_vip_id?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  ten_hang_vip_snapshot?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  ty_le_giam_vip?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tien_giam_vip?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  voucher_id?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  ma_voucher_snapshot?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  tien_giam_voucher?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tong_giam_gia?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  trang_thai?: Prisma.EnumDatPhong_trang_thaiFieldUpdateOperationsInput | $Enums.DatPhong_trang_thai
+  het_han_giu_cho?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  ten_nguoi_dat?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  sdt_nguoi_dat?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  email_nguoi_dat?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  yeu_cau_dac_biet?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  check_in_thuc_te?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  check_out_thuc_te?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  ngay_huy?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  ly_do_huy?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  nguoi_huy_id?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  deletedBy?: Prisma.IntFieldUpdateOperationsInput | number
+  isDeleted?: Prisma.BoolFieldUpdateOperationsInput | boolean
+  deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  HoanTien?: Prisma.HoanTienUncheckedUpdateOneWithoutDatPhongNestedInput
+  LichSuHangVip?: Prisma.LichSuHangVipUncheckedUpdateManyWithoutDatPhongNestedInput
+  ThanhToan?: Prisma.ThanhToanUncheckedUpdateManyWithoutDatPhongNestedInput
+  TreEmDatPhong?: Prisma.TreEmDatPhongUncheckedUpdateManyWithoutDatPhongNestedInput
+  VoucherKhachHang?: Prisma.VoucherKhachHangUncheckedUpdateOneWithoutDatPhongNestedInput
+}
+
+export type DatPhongCreateWithoutNguoiDungInput = {
+  ten_loai_phong_snapshot?: string | null
+  so_luong_phong_dat?: number
+  ngay_den: Date | string
+  ngay_di: Date | string
+  so_luong_khach: number
+  so_nguoi_lon?: number
+  so_tre_em?: number
+  so_thu_cung?: number
+  gia_don_vi?: runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tong_tien?: runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tien_phong?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_tre_em?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_thu_cung?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  tam_tinh?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  ten_hang_vip_snapshot?: string | null
+  ty_le_giam_vip?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  tien_giam_vip?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  ma_voucher_snapshot?: string | null
+  tien_giam_voucher?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  tong_giam_gia?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  trang_thai?: $Enums.DatPhong_trang_thai
+  het_han_giu_cho?: Date | string | null
+  ten_nguoi_dat?: string | null
+  sdt_nguoi_dat?: string | null
+  email_nguoi_dat?: string | null
+  yeu_cau_dac_biet?: string | null
+  check_in_thuc_te?: Date | string | null
+  check_out_thuc_te?: Date | string | null
+  ngay_huy?: Date | string | null
+  ly_do_huy?: string | null
+  deletedBy?: number
+  isDeleted?: boolean
+  deletedAt?: Date | string | null
+  createdAt?: Date | string
+  updatedAt?: Date | string
+  BinhLuan?: Prisma.BinhLuanCreateNestedOneWithoutDatPhongInput
+  Phong: Prisma.PhongCreateNestedOneWithoutDatPhongInput
+  HangVip?: Prisma.HangVipCreateNestedOneWithoutDatPhongInput
+  LoaiPhong?: Prisma.LoaiPhongCreateNestedOneWithoutDatPhongInput
+  NguoiDung_DatPhong_nguoi_huy_idToNguoiDung?: Prisma.NguoiDungCreateNestedOneWithoutDatPhong_DatPhong_nguoi_huy_idToNguoiDungInput
+  Voucher?: Prisma.VoucherCreateNestedOneWithoutDatPhongInput
+  HoanTien?: Prisma.HoanTienCreateNestedOneWithoutDatPhongInput
+  LichSuHangVip?: Prisma.LichSuHangVipCreateNestedManyWithoutDatPhongInput
+  ThanhToan?: Prisma.ThanhToanCreateNestedManyWithoutDatPhongInput
+  TreEmDatPhong?: Prisma.TreEmDatPhongCreateNestedManyWithoutDatPhongInput
+  VoucherKhachHang?: Prisma.VoucherKhachHangCreateNestedOneWithoutDatPhongInput
+}
+
+export type DatPhongUncheckedCreateWithoutNguoiDungInput = {
+  id?: number
+  ma_phong: number
+  loai_phong_id?: number | null
+  ten_loai_phong_snapshot?: string | null
+  so_luong_phong_dat?: number
+  ngay_den: Date | string
+  ngay_di: Date | string
+  so_luong_khach: number
+  so_nguoi_lon?: number
+  so_tre_em?: number
+  so_thu_cung?: number
+  gia_don_vi?: runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tong_tien?: runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tien_phong?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_tre_em?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_thu_cung?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  tam_tinh?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  hang_vip_id?: number | null
+  ten_hang_vip_snapshot?: string | null
+  ty_le_giam_vip?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  tien_giam_vip?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  voucher_id?: number | null
+  ma_voucher_snapshot?: string | null
+  tien_giam_voucher?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  tong_giam_gia?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  trang_thai?: $Enums.DatPhong_trang_thai
+  het_han_giu_cho?: Date | string | null
+  ten_nguoi_dat?: string | null
+  sdt_nguoi_dat?: string | null
+  email_nguoi_dat?: string | null
+  yeu_cau_dac_biet?: string | null
+  check_in_thuc_te?: Date | string | null
+  check_out_thuc_te?: Date | string | null
+  ngay_huy?: Date | string | null
+  ly_do_huy?: string | null
+  nguoi_huy_id?: number | null
+  deletedBy?: number
+  isDeleted?: boolean
+  deletedAt?: Date | string | null
+  createdAt?: Date | string
+  updatedAt?: Date | string
+  BinhLuan?: Prisma.BinhLuanUncheckedCreateNestedOneWithoutDatPhongInput
+  HoanTien?: Prisma.HoanTienUncheckedCreateNestedOneWithoutDatPhongInput
+  LichSuHangVip?: Prisma.LichSuHangVipUncheckedCreateNestedManyWithoutDatPhongInput
+  ThanhToan?: Prisma.ThanhToanUncheckedCreateNestedManyWithoutDatPhongInput
+  TreEmDatPhong?: Prisma.TreEmDatPhongUncheckedCreateNestedManyWithoutDatPhongInput
+  VoucherKhachHang?: Prisma.VoucherKhachHangUncheckedCreateNestedOneWithoutDatPhongInput
 }
 
 export type DatPhongCreateOrConnectWithoutNguoiDungInput = {
@@ -660,6 +2055,115 @@ export type DatPhongCreateOrConnectWithoutNguoiDungInput = {
 
 export type DatPhongCreateManyNguoiDungInputEnvelope = {
   data: Prisma.DatPhongCreateManyNguoiDungInput | Prisma.DatPhongCreateManyNguoiDungInput[]
+  skipDuplicates?: boolean
+}
+
+export type DatPhongCreateWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungInput = {
+  ten_loai_phong_snapshot?: string | null
+  so_luong_phong_dat?: number
+  ngay_den: Date | string
+  ngay_di: Date | string
+  so_luong_khach: number
+  so_nguoi_lon?: number
+  so_tre_em?: number
+  so_thu_cung?: number
+  gia_don_vi?: runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tong_tien?: runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tien_phong?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_tre_em?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_thu_cung?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  tam_tinh?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  ten_hang_vip_snapshot?: string | null
+  ty_le_giam_vip?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  tien_giam_vip?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  ma_voucher_snapshot?: string | null
+  tien_giam_voucher?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  tong_giam_gia?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  trang_thai?: $Enums.DatPhong_trang_thai
+  het_han_giu_cho?: Date | string | null
+  ten_nguoi_dat?: string | null
+  sdt_nguoi_dat?: string | null
+  email_nguoi_dat?: string | null
+  yeu_cau_dac_biet?: string | null
+  check_in_thuc_te?: Date | string | null
+  check_out_thuc_te?: Date | string | null
+  ngay_huy?: Date | string | null
+  ly_do_huy?: string | null
+  deletedBy?: number
+  isDeleted?: boolean
+  deletedAt?: Date | string | null
+  createdAt?: Date | string
+  updatedAt?: Date | string
+  BinhLuan?: Prisma.BinhLuanCreateNestedOneWithoutDatPhongInput
+  Phong: Prisma.PhongCreateNestedOneWithoutDatPhongInput
+  NguoiDung: Prisma.NguoiDungCreateNestedOneWithoutDatPhongInput
+  HangVip?: Prisma.HangVipCreateNestedOneWithoutDatPhongInput
+  LoaiPhong?: Prisma.LoaiPhongCreateNestedOneWithoutDatPhongInput
+  Voucher?: Prisma.VoucherCreateNestedOneWithoutDatPhongInput
+  HoanTien?: Prisma.HoanTienCreateNestedOneWithoutDatPhongInput
+  LichSuHangVip?: Prisma.LichSuHangVipCreateNestedManyWithoutDatPhongInput
+  ThanhToan?: Prisma.ThanhToanCreateNestedManyWithoutDatPhongInput
+  TreEmDatPhong?: Prisma.TreEmDatPhongCreateNestedManyWithoutDatPhongInput
+  VoucherKhachHang?: Prisma.VoucherKhachHangCreateNestedOneWithoutDatPhongInput
+}
+
+export type DatPhongUncheckedCreateWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungInput = {
+  id?: number
+  ma_phong: number
+  loai_phong_id?: number | null
+  ten_loai_phong_snapshot?: string | null
+  so_luong_phong_dat?: number
+  ma_nguoi_dat: number
+  ngay_den: Date | string
+  ngay_di: Date | string
+  so_luong_khach: number
+  so_nguoi_lon?: number
+  so_tre_em?: number
+  so_thu_cung?: number
+  gia_don_vi?: runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tong_tien?: runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tien_phong?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_tre_em?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_thu_cung?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  tam_tinh?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  hang_vip_id?: number | null
+  ten_hang_vip_snapshot?: string | null
+  ty_le_giam_vip?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  tien_giam_vip?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  voucher_id?: number | null
+  ma_voucher_snapshot?: string | null
+  tien_giam_voucher?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  tong_giam_gia?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  trang_thai?: $Enums.DatPhong_trang_thai
+  het_han_giu_cho?: Date | string | null
+  ten_nguoi_dat?: string | null
+  sdt_nguoi_dat?: string | null
+  email_nguoi_dat?: string | null
+  yeu_cau_dac_biet?: string | null
+  check_in_thuc_te?: Date | string | null
+  check_out_thuc_te?: Date | string | null
+  ngay_huy?: Date | string | null
+  ly_do_huy?: string | null
+  deletedBy?: number
+  isDeleted?: boolean
+  deletedAt?: Date | string | null
+  createdAt?: Date | string
+  updatedAt?: Date | string
+  BinhLuan?: Prisma.BinhLuanUncheckedCreateNestedOneWithoutDatPhongInput
+  HoanTien?: Prisma.HoanTienUncheckedCreateNestedOneWithoutDatPhongInput
+  LichSuHangVip?: Prisma.LichSuHangVipUncheckedCreateNestedManyWithoutDatPhongInput
+  ThanhToan?: Prisma.ThanhToanUncheckedCreateNestedManyWithoutDatPhongInput
+  TreEmDatPhong?: Prisma.TreEmDatPhongUncheckedCreateNestedManyWithoutDatPhongInput
+  VoucherKhachHang?: Prisma.VoucherKhachHangUncheckedCreateNestedOneWithoutDatPhongInput
+}
+
+export type DatPhongCreateOrConnectWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungInput = {
+  where: Prisma.DatPhongWhereUniqueInput
+  create: Prisma.XOR<Prisma.DatPhongCreateWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungInput, Prisma.DatPhongUncheckedCreateWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungInput>
+}
+
+export type DatPhongCreateManyNguoiDung_DatPhong_nguoi_huy_idToNguoiDungInputEnvelope = {
+  data: Prisma.DatPhongCreateManyNguoiDung_DatPhong_nguoi_huy_idToNguoiDungInput | Prisma.DatPhongCreateManyNguoiDung_DatPhong_nguoi_huy_idToNguoiDungInput[]
   skipDuplicates?: boolean
 }
 
@@ -685,11 +2189,41 @@ export type DatPhongScalarWhereInput = {
   NOT?: Prisma.DatPhongScalarWhereInput | Prisma.DatPhongScalarWhereInput[]
   id?: Prisma.IntFilter<"DatPhong"> | number
   ma_phong?: Prisma.IntFilter<"DatPhong"> | number
+  loai_phong_id?: Prisma.IntNullableFilter<"DatPhong"> | number | null
+  ten_loai_phong_snapshot?: Prisma.StringNullableFilter<"DatPhong"> | string | null
+  so_luong_phong_dat?: Prisma.IntFilter<"DatPhong"> | number
   ma_nguoi_dat?: Prisma.IntFilter<"DatPhong"> | number
   ngay_den?: Prisma.DateTimeFilter<"DatPhong"> | Date | string
   ngay_di?: Prisma.DateTimeFilter<"DatPhong"> | Date | string
   so_luong_khach?: Prisma.IntFilter<"DatPhong"> | number
-  trang_thai?: Prisma.EnumDatPhong_trang_thaiNullableFilter<"DatPhong"> | $Enums.DatPhong_trang_thai | null
+  so_nguoi_lon?: Prisma.IntFilter<"DatPhong"> | number
+  so_tre_em?: Prisma.IntFilter<"DatPhong"> | number
+  so_thu_cung?: Prisma.IntFilter<"DatPhong"> | number
+  gia_don_vi?: Prisma.DecimalNullableFilter<"DatPhong"> | runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tong_tien?: Prisma.DecimalNullableFilter<"DatPhong"> | runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tien_phong?: Prisma.DecimalFilter<"DatPhong"> | runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_tre_em?: Prisma.DecimalFilter<"DatPhong"> | runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_thu_cung?: Prisma.DecimalFilter<"DatPhong"> | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tam_tinh?: Prisma.DecimalFilter<"DatPhong"> | runtime.Decimal | runtime.DecimalJsLike | number | string
+  hang_vip_id?: Prisma.IntNullableFilter<"DatPhong"> | number | null
+  ten_hang_vip_snapshot?: Prisma.StringNullableFilter<"DatPhong"> | string | null
+  ty_le_giam_vip?: Prisma.DecimalFilter<"DatPhong"> | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tien_giam_vip?: Prisma.DecimalFilter<"DatPhong"> | runtime.Decimal | runtime.DecimalJsLike | number | string
+  voucher_id?: Prisma.IntNullableFilter<"DatPhong"> | number | null
+  ma_voucher_snapshot?: Prisma.StringNullableFilter<"DatPhong"> | string | null
+  tien_giam_voucher?: Prisma.DecimalFilter<"DatPhong"> | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tong_giam_gia?: Prisma.DecimalFilter<"DatPhong"> | runtime.Decimal | runtime.DecimalJsLike | number | string
+  trang_thai?: Prisma.EnumDatPhong_trang_thaiFilter<"DatPhong"> | $Enums.DatPhong_trang_thai
+  het_han_giu_cho?: Prisma.DateTimeNullableFilter<"DatPhong"> | Date | string | null
+  ten_nguoi_dat?: Prisma.StringNullableFilter<"DatPhong"> | string | null
+  sdt_nguoi_dat?: Prisma.StringNullableFilter<"DatPhong"> | string | null
+  email_nguoi_dat?: Prisma.StringNullableFilter<"DatPhong"> | string | null
+  yeu_cau_dac_biet?: Prisma.StringNullableFilter<"DatPhong"> | string | null
+  check_in_thuc_te?: Prisma.DateTimeNullableFilter<"DatPhong"> | Date | string | null
+  check_out_thuc_te?: Prisma.DateTimeNullableFilter<"DatPhong"> | Date | string | null
+  ngay_huy?: Prisma.DateTimeNullableFilter<"DatPhong"> | Date | string | null
+  ly_do_huy?: Prisma.StringNullableFilter<"DatPhong"> | string | null
+  nguoi_huy_id?: Prisma.IntNullableFilter<"DatPhong"> | number | null
   deletedBy?: Prisma.IntFilter<"DatPhong"> | number
   isDeleted?: Prisma.BoolFilter<"DatPhong"> | boolean
   deletedAt?: Prisma.DateTimeNullableFilter<"DatPhong"> | Date | string | null
@@ -697,31 +2231,119 @@ export type DatPhongScalarWhereInput = {
   updatedAt?: Prisma.DateTimeFilter<"DatPhong"> | Date | string
 }
 
+export type DatPhongUpsertWithWhereUniqueWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungInput = {
+  where: Prisma.DatPhongWhereUniqueInput
+  update: Prisma.XOR<Prisma.DatPhongUpdateWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungInput, Prisma.DatPhongUncheckedUpdateWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungInput>
+  create: Prisma.XOR<Prisma.DatPhongCreateWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungInput, Prisma.DatPhongUncheckedCreateWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungInput>
+}
+
+export type DatPhongUpdateWithWhereUniqueWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungInput = {
+  where: Prisma.DatPhongWhereUniqueInput
+  data: Prisma.XOR<Prisma.DatPhongUpdateWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungInput, Prisma.DatPhongUncheckedUpdateWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungInput>
+}
+
+export type DatPhongUpdateManyWithWhereWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungInput = {
+  where: Prisma.DatPhongScalarWhereInput
+  data: Prisma.XOR<Prisma.DatPhongUpdateManyMutationInput, Prisma.DatPhongUncheckedUpdateManyWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungInput>
+}
+
 export type DatPhongCreateWithoutPhongInput = {
+  ten_loai_phong_snapshot?: string | null
+  so_luong_phong_dat?: number
   ngay_den: Date | string
   ngay_di: Date | string
   so_luong_khach: number
-  trang_thai?: $Enums.DatPhong_trang_thai | null
+  so_nguoi_lon?: number
+  so_tre_em?: number
+  so_thu_cung?: number
+  gia_don_vi?: runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tong_tien?: runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tien_phong?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_tre_em?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_thu_cung?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  tam_tinh?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  ten_hang_vip_snapshot?: string | null
+  ty_le_giam_vip?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  tien_giam_vip?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  ma_voucher_snapshot?: string | null
+  tien_giam_voucher?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  tong_giam_gia?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  trang_thai?: $Enums.DatPhong_trang_thai
+  het_han_giu_cho?: Date | string | null
+  ten_nguoi_dat?: string | null
+  sdt_nguoi_dat?: string | null
+  email_nguoi_dat?: string | null
+  yeu_cau_dac_biet?: string | null
+  check_in_thuc_te?: Date | string | null
+  check_out_thuc_te?: Date | string | null
+  ngay_huy?: Date | string | null
+  ly_do_huy?: string | null
   deletedBy?: number
   isDeleted?: boolean
   deletedAt?: Date | string | null
   createdAt?: Date | string
   updatedAt?: Date | string
+  BinhLuan?: Prisma.BinhLuanCreateNestedOneWithoutDatPhongInput
   NguoiDung: Prisma.NguoiDungCreateNestedOneWithoutDatPhongInput
+  HangVip?: Prisma.HangVipCreateNestedOneWithoutDatPhongInput
+  LoaiPhong?: Prisma.LoaiPhongCreateNestedOneWithoutDatPhongInput
+  NguoiDung_DatPhong_nguoi_huy_idToNguoiDung?: Prisma.NguoiDungCreateNestedOneWithoutDatPhong_DatPhong_nguoi_huy_idToNguoiDungInput
+  Voucher?: Prisma.VoucherCreateNestedOneWithoutDatPhongInput
+  HoanTien?: Prisma.HoanTienCreateNestedOneWithoutDatPhongInput
+  LichSuHangVip?: Prisma.LichSuHangVipCreateNestedManyWithoutDatPhongInput
+  ThanhToan?: Prisma.ThanhToanCreateNestedManyWithoutDatPhongInput
+  TreEmDatPhong?: Prisma.TreEmDatPhongCreateNestedManyWithoutDatPhongInput
+  VoucherKhachHang?: Prisma.VoucherKhachHangCreateNestedOneWithoutDatPhongInput
 }
 
 export type DatPhongUncheckedCreateWithoutPhongInput = {
   id?: number
+  loai_phong_id?: number | null
+  ten_loai_phong_snapshot?: string | null
+  so_luong_phong_dat?: number
   ma_nguoi_dat: number
   ngay_den: Date | string
   ngay_di: Date | string
   so_luong_khach: number
-  trang_thai?: $Enums.DatPhong_trang_thai | null
+  so_nguoi_lon?: number
+  so_tre_em?: number
+  so_thu_cung?: number
+  gia_don_vi?: runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tong_tien?: runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tien_phong?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_tre_em?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_thu_cung?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  tam_tinh?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  hang_vip_id?: number | null
+  ten_hang_vip_snapshot?: string | null
+  ty_le_giam_vip?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  tien_giam_vip?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  voucher_id?: number | null
+  ma_voucher_snapshot?: string | null
+  tien_giam_voucher?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  tong_giam_gia?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  trang_thai?: $Enums.DatPhong_trang_thai
+  het_han_giu_cho?: Date | string | null
+  ten_nguoi_dat?: string | null
+  sdt_nguoi_dat?: string | null
+  email_nguoi_dat?: string | null
+  yeu_cau_dac_biet?: string | null
+  check_in_thuc_te?: Date | string | null
+  check_out_thuc_te?: Date | string | null
+  ngay_huy?: Date | string | null
+  ly_do_huy?: string | null
+  nguoi_huy_id?: number | null
   deletedBy?: number
   isDeleted?: boolean
   deletedAt?: Date | string | null
   createdAt?: Date | string
   updatedAt?: Date | string
+  BinhLuan?: Prisma.BinhLuanUncheckedCreateNestedOneWithoutDatPhongInput
+  HoanTien?: Prisma.HoanTienUncheckedCreateNestedOneWithoutDatPhongInput
+  LichSuHangVip?: Prisma.LichSuHangVipUncheckedCreateNestedManyWithoutDatPhongInput
+  ThanhToan?: Prisma.ThanhToanUncheckedCreateNestedManyWithoutDatPhongInput
+  TreEmDatPhong?: Prisma.TreEmDatPhongUncheckedCreateNestedManyWithoutDatPhongInput
+  VoucherKhachHang?: Prisma.VoucherKhachHangUncheckedCreateNestedOneWithoutDatPhongInput
 }
 
 export type DatPhongCreateOrConnectWithoutPhongInput = {
@@ -750,13 +2372,1532 @@ export type DatPhongUpdateManyWithWhereWithoutPhongInput = {
   data: Prisma.XOR<Prisma.DatPhongUpdateManyMutationInput, Prisma.DatPhongUncheckedUpdateManyWithoutPhongInput>
 }
 
-export type DatPhongCreateManyNguoiDungInput = {
-  id?: number
-  ma_phong: number
+export type DatPhongCreateWithoutThanhToanInput = {
+  ten_loai_phong_snapshot?: string | null
+  so_luong_phong_dat?: number
   ngay_den: Date | string
   ngay_di: Date | string
   so_luong_khach: number
-  trang_thai?: $Enums.DatPhong_trang_thai | null
+  so_nguoi_lon?: number
+  so_tre_em?: number
+  so_thu_cung?: number
+  gia_don_vi?: runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tong_tien?: runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tien_phong?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_tre_em?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_thu_cung?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  tam_tinh?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  ten_hang_vip_snapshot?: string | null
+  ty_le_giam_vip?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  tien_giam_vip?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  ma_voucher_snapshot?: string | null
+  tien_giam_voucher?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  tong_giam_gia?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  trang_thai?: $Enums.DatPhong_trang_thai
+  het_han_giu_cho?: Date | string | null
+  ten_nguoi_dat?: string | null
+  sdt_nguoi_dat?: string | null
+  email_nguoi_dat?: string | null
+  yeu_cau_dac_biet?: string | null
+  check_in_thuc_te?: Date | string | null
+  check_out_thuc_te?: Date | string | null
+  ngay_huy?: Date | string | null
+  ly_do_huy?: string | null
+  deletedBy?: number
+  isDeleted?: boolean
+  deletedAt?: Date | string | null
+  createdAt?: Date | string
+  updatedAt?: Date | string
+  BinhLuan?: Prisma.BinhLuanCreateNestedOneWithoutDatPhongInput
+  Phong: Prisma.PhongCreateNestedOneWithoutDatPhongInput
+  NguoiDung: Prisma.NguoiDungCreateNestedOneWithoutDatPhongInput
+  HangVip?: Prisma.HangVipCreateNestedOneWithoutDatPhongInput
+  LoaiPhong?: Prisma.LoaiPhongCreateNestedOneWithoutDatPhongInput
+  NguoiDung_DatPhong_nguoi_huy_idToNguoiDung?: Prisma.NguoiDungCreateNestedOneWithoutDatPhong_DatPhong_nguoi_huy_idToNguoiDungInput
+  Voucher?: Prisma.VoucherCreateNestedOneWithoutDatPhongInput
+  HoanTien?: Prisma.HoanTienCreateNestedOneWithoutDatPhongInput
+  LichSuHangVip?: Prisma.LichSuHangVipCreateNestedManyWithoutDatPhongInput
+  TreEmDatPhong?: Prisma.TreEmDatPhongCreateNestedManyWithoutDatPhongInput
+  VoucherKhachHang?: Prisma.VoucherKhachHangCreateNestedOneWithoutDatPhongInput
+}
+
+export type DatPhongUncheckedCreateWithoutThanhToanInput = {
+  id?: number
+  ma_phong: number
+  loai_phong_id?: number | null
+  ten_loai_phong_snapshot?: string | null
+  so_luong_phong_dat?: number
+  ma_nguoi_dat: number
+  ngay_den: Date | string
+  ngay_di: Date | string
+  so_luong_khach: number
+  so_nguoi_lon?: number
+  so_tre_em?: number
+  so_thu_cung?: number
+  gia_don_vi?: runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tong_tien?: runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tien_phong?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_tre_em?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_thu_cung?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  tam_tinh?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  hang_vip_id?: number | null
+  ten_hang_vip_snapshot?: string | null
+  ty_le_giam_vip?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  tien_giam_vip?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  voucher_id?: number | null
+  ma_voucher_snapshot?: string | null
+  tien_giam_voucher?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  tong_giam_gia?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  trang_thai?: $Enums.DatPhong_trang_thai
+  het_han_giu_cho?: Date | string | null
+  ten_nguoi_dat?: string | null
+  sdt_nguoi_dat?: string | null
+  email_nguoi_dat?: string | null
+  yeu_cau_dac_biet?: string | null
+  check_in_thuc_te?: Date | string | null
+  check_out_thuc_te?: Date | string | null
+  ngay_huy?: Date | string | null
+  ly_do_huy?: string | null
+  nguoi_huy_id?: number | null
+  deletedBy?: number
+  isDeleted?: boolean
+  deletedAt?: Date | string | null
+  createdAt?: Date | string
+  updatedAt?: Date | string
+  BinhLuan?: Prisma.BinhLuanUncheckedCreateNestedOneWithoutDatPhongInput
+  HoanTien?: Prisma.HoanTienUncheckedCreateNestedOneWithoutDatPhongInput
+  LichSuHangVip?: Prisma.LichSuHangVipUncheckedCreateNestedManyWithoutDatPhongInput
+  TreEmDatPhong?: Prisma.TreEmDatPhongUncheckedCreateNestedManyWithoutDatPhongInput
+  VoucherKhachHang?: Prisma.VoucherKhachHangUncheckedCreateNestedOneWithoutDatPhongInput
+}
+
+export type DatPhongCreateOrConnectWithoutThanhToanInput = {
+  where: Prisma.DatPhongWhereUniqueInput
+  create: Prisma.XOR<Prisma.DatPhongCreateWithoutThanhToanInput, Prisma.DatPhongUncheckedCreateWithoutThanhToanInput>
+}
+
+export type DatPhongUpsertWithoutThanhToanInput = {
+  update: Prisma.XOR<Prisma.DatPhongUpdateWithoutThanhToanInput, Prisma.DatPhongUncheckedUpdateWithoutThanhToanInput>
+  create: Prisma.XOR<Prisma.DatPhongCreateWithoutThanhToanInput, Prisma.DatPhongUncheckedCreateWithoutThanhToanInput>
+  where?: Prisma.DatPhongWhereInput
+}
+
+export type DatPhongUpdateToOneWithWhereWithoutThanhToanInput = {
+  where?: Prisma.DatPhongWhereInput
+  data: Prisma.XOR<Prisma.DatPhongUpdateWithoutThanhToanInput, Prisma.DatPhongUncheckedUpdateWithoutThanhToanInput>
+}
+
+export type DatPhongUpdateWithoutThanhToanInput = {
+  ten_loai_phong_snapshot?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  so_luong_phong_dat?: Prisma.IntFieldUpdateOperationsInput | number
+  ngay_den?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  ngay_di?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  so_luong_khach?: Prisma.IntFieldUpdateOperationsInput | number
+  so_nguoi_lon?: Prisma.IntFieldUpdateOperationsInput | number
+  so_tre_em?: Prisma.IntFieldUpdateOperationsInput | number
+  so_thu_cung?: Prisma.IntFieldUpdateOperationsInput | number
+  gia_don_vi?: Prisma.NullableDecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tong_tien?: Prisma.NullableDecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tien_phong?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_tre_em?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_thu_cung?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tam_tinh?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  ten_hang_vip_snapshot?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  ty_le_giam_vip?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tien_giam_vip?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  ma_voucher_snapshot?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  tien_giam_voucher?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tong_giam_gia?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  trang_thai?: Prisma.EnumDatPhong_trang_thaiFieldUpdateOperationsInput | $Enums.DatPhong_trang_thai
+  het_han_giu_cho?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  ten_nguoi_dat?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  sdt_nguoi_dat?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  email_nguoi_dat?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  yeu_cau_dac_biet?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  check_in_thuc_te?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  check_out_thuc_te?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  ngay_huy?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  ly_do_huy?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  deletedBy?: Prisma.IntFieldUpdateOperationsInput | number
+  isDeleted?: Prisma.BoolFieldUpdateOperationsInput | boolean
+  deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  BinhLuan?: Prisma.BinhLuanUpdateOneWithoutDatPhongNestedInput
+  Phong?: Prisma.PhongUpdateOneRequiredWithoutDatPhongNestedInput
+  NguoiDung?: Prisma.NguoiDungUpdateOneRequiredWithoutDatPhongNestedInput
+  HangVip?: Prisma.HangVipUpdateOneWithoutDatPhongNestedInput
+  LoaiPhong?: Prisma.LoaiPhongUpdateOneWithoutDatPhongNestedInput
+  NguoiDung_DatPhong_nguoi_huy_idToNguoiDung?: Prisma.NguoiDungUpdateOneWithoutDatPhong_DatPhong_nguoi_huy_idToNguoiDungNestedInput
+  Voucher?: Prisma.VoucherUpdateOneWithoutDatPhongNestedInput
+  HoanTien?: Prisma.HoanTienUpdateOneWithoutDatPhongNestedInput
+  LichSuHangVip?: Prisma.LichSuHangVipUpdateManyWithoutDatPhongNestedInput
+  TreEmDatPhong?: Prisma.TreEmDatPhongUpdateManyWithoutDatPhongNestedInput
+  VoucherKhachHang?: Prisma.VoucherKhachHangUpdateOneWithoutDatPhongNestedInput
+}
+
+export type DatPhongUncheckedUpdateWithoutThanhToanInput = {
+  id?: Prisma.IntFieldUpdateOperationsInput | number
+  ma_phong?: Prisma.IntFieldUpdateOperationsInput | number
+  loai_phong_id?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  ten_loai_phong_snapshot?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  so_luong_phong_dat?: Prisma.IntFieldUpdateOperationsInput | number
+  ma_nguoi_dat?: Prisma.IntFieldUpdateOperationsInput | number
+  ngay_den?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  ngay_di?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  so_luong_khach?: Prisma.IntFieldUpdateOperationsInput | number
+  so_nguoi_lon?: Prisma.IntFieldUpdateOperationsInput | number
+  so_tre_em?: Prisma.IntFieldUpdateOperationsInput | number
+  so_thu_cung?: Prisma.IntFieldUpdateOperationsInput | number
+  gia_don_vi?: Prisma.NullableDecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tong_tien?: Prisma.NullableDecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tien_phong?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_tre_em?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_thu_cung?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tam_tinh?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  hang_vip_id?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  ten_hang_vip_snapshot?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  ty_le_giam_vip?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tien_giam_vip?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  voucher_id?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  ma_voucher_snapshot?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  tien_giam_voucher?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tong_giam_gia?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  trang_thai?: Prisma.EnumDatPhong_trang_thaiFieldUpdateOperationsInput | $Enums.DatPhong_trang_thai
+  het_han_giu_cho?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  ten_nguoi_dat?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  sdt_nguoi_dat?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  email_nguoi_dat?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  yeu_cau_dac_biet?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  check_in_thuc_te?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  check_out_thuc_te?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  ngay_huy?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  ly_do_huy?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  nguoi_huy_id?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  deletedBy?: Prisma.IntFieldUpdateOperationsInput | number
+  isDeleted?: Prisma.BoolFieldUpdateOperationsInput | boolean
+  deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  BinhLuan?: Prisma.BinhLuanUncheckedUpdateOneWithoutDatPhongNestedInput
+  HoanTien?: Prisma.HoanTienUncheckedUpdateOneWithoutDatPhongNestedInput
+  LichSuHangVip?: Prisma.LichSuHangVipUncheckedUpdateManyWithoutDatPhongNestedInput
+  TreEmDatPhong?: Prisma.TreEmDatPhongUncheckedUpdateManyWithoutDatPhongNestedInput
+  VoucherKhachHang?: Prisma.VoucherKhachHangUncheckedUpdateOneWithoutDatPhongNestedInput
+}
+
+export type DatPhongCreateWithoutTreEmDatPhongInput = {
+  ten_loai_phong_snapshot?: string | null
+  so_luong_phong_dat?: number
+  ngay_den: Date | string
+  ngay_di: Date | string
+  so_luong_khach: number
+  so_nguoi_lon?: number
+  so_tre_em?: number
+  so_thu_cung?: number
+  gia_don_vi?: runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tong_tien?: runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tien_phong?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_tre_em?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_thu_cung?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  tam_tinh?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  ten_hang_vip_snapshot?: string | null
+  ty_le_giam_vip?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  tien_giam_vip?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  ma_voucher_snapshot?: string | null
+  tien_giam_voucher?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  tong_giam_gia?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  trang_thai?: $Enums.DatPhong_trang_thai
+  het_han_giu_cho?: Date | string | null
+  ten_nguoi_dat?: string | null
+  sdt_nguoi_dat?: string | null
+  email_nguoi_dat?: string | null
+  yeu_cau_dac_biet?: string | null
+  check_in_thuc_te?: Date | string | null
+  check_out_thuc_te?: Date | string | null
+  ngay_huy?: Date | string | null
+  ly_do_huy?: string | null
+  deletedBy?: number
+  isDeleted?: boolean
+  deletedAt?: Date | string | null
+  createdAt?: Date | string
+  updatedAt?: Date | string
+  BinhLuan?: Prisma.BinhLuanCreateNestedOneWithoutDatPhongInput
+  Phong: Prisma.PhongCreateNestedOneWithoutDatPhongInput
+  NguoiDung: Prisma.NguoiDungCreateNestedOneWithoutDatPhongInput
+  HangVip?: Prisma.HangVipCreateNestedOneWithoutDatPhongInput
+  LoaiPhong?: Prisma.LoaiPhongCreateNestedOneWithoutDatPhongInput
+  NguoiDung_DatPhong_nguoi_huy_idToNguoiDung?: Prisma.NguoiDungCreateNestedOneWithoutDatPhong_DatPhong_nguoi_huy_idToNguoiDungInput
+  Voucher?: Prisma.VoucherCreateNestedOneWithoutDatPhongInput
+  HoanTien?: Prisma.HoanTienCreateNestedOneWithoutDatPhongInput
+  LichSuHangVip?: Prisma.LichSuHangVipCreateNestedManyWithoutDatPhongInput
+  ThanhToan?: Prisma.ThanhToanCreateNestedManyWithoutDatPhongInput
+  VoucherKhachHang?: Prisma.VoucherKhachHangCreateNestedOneWithoutDatPhongInput
+}
+
+export type DatPhongUncheckedCreateWithoutTreEmDatPhongInput = {
+  id?: number
+  ma_phong: number
+  loai_phong_id?: number | null
+  ten_loai_phong_snapshot?: string | null
+  so_luong_phong_dat?: number
+  ma_nguoi_dat: number
+  ngay_den: Date | string
+  ngay_di: Date | string
+  so_luong_khach: number
+  so_nguoi_lon?: number
+  so_tre_em?: number
+  so_thu_cung?: number
+  gia_don_vi?: runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tong_tien?: runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tien_phong?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_tre_em?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_thu_cung?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  tam_tinh?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  hang_vip_id?: number | null
+  ten_hang_vip_snapshot?: string | null
+  ty_le_giam_vip?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  tien_giam_vip?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  voucher_id?: number | null
+  ma_voucher_snapshot?: string | null
+  tien_giam_voucher?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  tong_giam_gia?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  trang_thai?: $Enums.DatPhong_trang_thai
+  het_han_giu_cho?: Date | string | null
+  ten_nguoi_dat?: string | null
+  sdt_nguoi_dat?: string | null
+  email_nguoi_dat?: string | null
+  yeu_cau_dac_biet?: string | null
+  check_in_thuc_te?: Date | string | null
+  check_out_thuc_te?: Date | string | null
+  ngay_huy?: Date | string | null
+  ly_do_huy?: string | null
+  nguoi_huy_id?: number | null
+  deletedBy?: number
+  isDeleted?: boolean
+  deletedAt?: Date | string | null
+  createdAt?: Date | string
+  updatedAt?: Date | string
+  BinhLuan?: Prisma.BinhLuanUncheckedCreateNestedOneWithoutDatPhongInput
+  HoanTien?: Prisma.HoanTienUncheckedCreateNestedOneWithoutDatPhongInput
+  LichSuHangVip?: Prisma.LichSuHangVipUncheckedCreateNestedManyWithoutDatPhongInput
+  ThanhToan?: Prisma.ThanhToanUncheckedCreateNestedManyWithoutDatPhongInput
+  VoucherKhachHang?: Prisma.VoucherKhachHangUncheckedCreateNestedOneWithoutDatPhongInput
+}
+
+export type DatPhongCreateOrConnectWithoutTreEmDatPhongInput = {
+  where: Prisma.DatPhongWhereUniqueInput
+  create: Prisma.XOR<Prisma.DatPhongCreateWithoutTreEmDatPhongInput, Prisma.DatPhongUncheckedCreateWithoutTreEmDatPhongInput>
+}
+
+export type DatPhongUpsertWithoutTreEmDatPhongInput = {
+  update: Prisma.XOR<Prisma.DatPhongUpdateWithoutTreEmDatPhongInput, Prisma.DatPhongUncheckedUpdateWithoutTreEmDatPhongInput>
+  create: Prisma.XOR<Prisma.DatPhongCreateWithoutTreEmDatPhongInput, Prisma.DatPhongUncheckedCreateWithoutTreEmDatPhongInput>
+  where?: Prisma.DatPhongWhereInput
+}
+
+export type DatPhongUpdateToOneWithWhereWithoutTreEmDatPhongInput = {
+  where?: Prisma.DatPhongWhereInput
+  data: Prisma.XOR<Prisma.DatPhongUpdateWithoutTreEmDatPhongInput, Prisma.DatPhongUncheckedUpdateWithoutTreEmDatPhongInput>
+}
+
+export type DatPhongUpdateWithoutTreEmDatPhongInput = {
+  ten_loai_phong_snapshot?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  so_luong_phong_dat?: Prisma.IntFieldUpdateOperationsInput | number
+  ngay_den?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  ngay_di?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  so_luong_khach?: Prisma.IntFieldUpdateOperationsInput | number
+  so_nguoi_lon?: Prisma.IntFieldUpdateOperationsInput | number
+  so_tre_em?: Prisma.IntFieldUpdateOperationsInput | number
+  so_thu_cung?: Prisma.IntFieldUpdateOperationsInput | number
+  gia_don_vi?: Prisma.NullableDecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tong_tien?: Prisma.NullableDecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tien_phong?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_tre_em?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_thu_cung?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tam_tinh?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  ten_hang_vip_snapshot?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  ty_le_giam_vip?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tien_giam_vip?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  ma_voucher_snapshot?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  tien_giam_voucher?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tong_giam_gia?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  trang_thai?: Prisma.EnumDatPhong_trang_thaiFieldUpdateOperationsInput | $Enums.DatPhong_trang_thai
+  het_han_giu_cho?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  ten_nguoi_dat?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  sdt_nguoi_dat?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  email_nguoi_dat?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  yeu_cau_dac_biet?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  check_in_thuc_te?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  check_out_thuc_te?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  ngay_huy?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  ly_do_huy?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  deletedBy?: Prisma.IntFieldUpdateOperationsInput | number
+  isDeleted?: Prisma.BoolFieldUpdateOperationsInput | boolean
+  deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  BinhLuan?: Prisma.BinhLuanUpdateOneWithoutDatPhongNestedInput
+  Phong?: Prisma.PhongUpdateOneRequiredWithoutDatPhongNestedInput
+  NguoiDung?: Prisma.NguoiDungUpdateOneRequiredWithoutDatPhongNestedInput
+  HangVip?: Prisma.HangVipUpdateOneWithoutDatPhongNestedInput
+  LoaiPhong?: Prisma.LoaiPhongUpdateOneWithoutDatPhongNestedInput
+  NguoiDung_DatPhong_nguoi_huy_idToNguoiDung?: Prisma.NguoiDungUpdateOneWithoutDatPhong_DatPhong_nguoi_huy_idToNguoiDungNestedInput
+  Voucher?: Prisma.VoucherUpdateOneWithoutDatPhongNestedInput
+  HoanTien?: Prisma.HoanTienUpdateOneWithoutDatPhongNestedInput
+  LichSuHangVip?: Prisma.LichSuHangVipUpdateManyWithoutDatPhongNestedInput
+  ThanhToan?: Prisma.ThanhToanUpdateManyWithoutDatPhongNestedInput
+  VoucherKhachHang?: Prisma.VoucherKhachHangUpdateOneWithoutDatPhongNestedInput
+}
+
+export type DatPhongUncheckedUpdateWithoutTreEmDatPhongInput = {
+  id?: Prisma.IntFieldUpdateOperationsInput | number
+  ma_phong?: Prisma.IntFieldUpdateOperationsInput | number
+  loai_phong_id?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  ten_loai_phong_snapshot?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  so_luong_phong_dat?: Prisma.IntFieldUpdateOperationsInput | number
+  ma_nguoi_dat?: Prisma.IntFieldUpdateOperationsInput | number
+  ngay_den?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  ngay_di?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  so_luong_khach?: Prisma.IntFieldUpdateOperationsInput | number
+  so_nguoi_lon?: Prisma.IntFieldUpdateOperationsInput | number
+  so_tre_em?: Prisma.IntFieldUpdateOperationsInput | number
+  so_thu_cung?: Prisma.IntFieldUpdateOperationsInput | number
+  gia_don_vi?: Prisma.NullableDecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tong_tien?: Prisma.NullableDecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tien_phong?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_tre_em?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_thu_cung?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tam_tinh?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  hang_vip_id?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  ten_hang_vip_snapshot?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  ty_le_giam_vip?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tien_giam_vip?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  voucher_id?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  ma_voucher_snapshot?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  tien_giam_voucher?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tong_giam_gia?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  trang_thai?: Prisma.EnumDatPhong_trang_thaiFieldUpdateOperationsInput | $Enums.DatPhong_trang_thai
+  het_han_giu_cho?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  ten_nguoi_dat?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  sdt_nguoi_dat?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  email_nguoi_dat?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  yeu_cau_dac_biet?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  check_in_thuc_te?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  check_out_thuc_te?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  ngay_huy?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  ly_do_huy?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  nguoi_huy_id?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  deletedBy?: Prisma.IntFieldUpdateOperationsInput | number
+  isDeleted?: Prisma.BoolFieldUpdateOperationsInput | boolean
+  deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  BinhLuan?: Prisma.BinhLuanUncheckedUpdateOneWithoutDatPhongNestedInput
+  HoanTien?: Prisma.HoanTienUncheckedUpdateOneWithoutDatPhongNestedInput
+  LichSuHangVip?: Prisma.LichSuHangVipUncheckedUpdateManyWithoutDatPhongNestedInput
+  ThanhToan?: Prisma.ThanhToanUncheckedUpdateManyWithoutDatPhongNestedInput
+  VoucherKhachHang?: Prisma.VoucherKhachHangUncheckedUpdateOneWithoutDatPhongNestedInput
+}
+
+export type DatPhongCreateWithoutHoanTienInput = {
+  ten_loai_phong_snapshot?: string | null
+  so_luong_phong_dat?: number
+  ngay_den: Date | string
+  ngay_di: Date | string
+  so_luong_khach: number
+  so_nguoi_lon?: number
+  so_tre_em?: number
+  so_thu_cung?: number
+  gia_don_vi?: runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tong_tien?: runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tien_phong?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_tre_em?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_thu_cung?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  tam_tinh?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  ten_hang_vip_snapshot?: string | null
+  ty_le_giam_vip?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  tien_giam_vip?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  ma_voucher_snapshot?: string | null
+  tien_giam_voucher?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  tong_giam_gia?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  trang_thai?: $Enums.DatPhong_trang_thai
+  het_han_giu_cho?: Date | string | null
+  ten_nguoi_dat?: string | null
+  sdt_nguoi_dat?: string | null
+  email_nguoi_dat?: string | null
+  yeu_cau_dac_biet?: string | null
+  check_in_thuc_te?: Date | string | null
+  check_out_thuc_te?: Date | string | null
+  ngay_huy?: Date | string | null
+  ly_do_huy?: string | null
+  deletedBy?: number
+  isDeleted?: boolean
+  deletedAt?: Date | string | null
+  createdAt?: Date | string
+  updatedAt?: Date | string
+  BinhLuan?: Prisma.BinhLuanCreateNestedOneWithoutDatPhongInput
+  Phong: Prisma.PhongCreateNestedOneWithoutDatPhongInput
+  NguoiDung: Prisma.NguoiDungCreateNestedOneWithoutDatPhongInput
+  HangVip?: Prisma.HangVipCreateNestedOneWithoutDatPhongInput
+  LoaiPhong?: Prisma.LoaiPhongCreateNestedOneWithoutDatPhongInput
+  NguoiDung_DatPhong_nguoi_huy_idToNguoiDung?: Prisma.NguoiDungCreateNestedOneWithoutDatPhong_DatPhong_nguoi_huy_idToNguoiDungInput
+  Voucher?: Prisma.VoucherCreateNestedOneWithoutDatPhongInput
+  LichSuHangVip?: Prisma.LichSuHangVipCreateNestedManyWithoutDatPhongInput
+  ThanhToan?: Prisma.ThanhToanCreateNestedManyWithoutDatPhongInput
+  TreEmDatPhong?: Prisma.TreEmDatPhongCreateNestedManyWithoutDatPhongInput
+  VoucherKhachHang?: Prisma.VoucherKhachHangCreateNestedOneWithoutDatPhongInput
+}
+
+export type DatPhongUncheckedCreateWithoutHoanTienInput = {
+  id?: number
+  ma_phong: number
+  loai_phong_id?: number | null
+  ten_loai_phong_snapshot?: string | null
+  so_luong_phong_dat?: number
+  ma_nguoi_dat: number
+  ngay_den: Date | string
+  ngay_di: Date | string
+  so_luong_khach: number
+  so_nguoi_lon?: number
+  so_tre_em?: number
+  so_thu_cung?: number
+  gia_don_vi?: runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tong_tien?: runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tien_phong?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_tre_em?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_thu_cung?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  tam_tinh?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  hang_vip_id?: number | null
+  ten_hang_vip_snapshot?: string | null
+  ty_le_giam_vip?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  tien_giam_vip?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  voucher_id?: number | null
+  ma_voucher_snapshot?: string | null
+  tien_giam_voucher?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  tong_giam_gia?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  trang_thai?: $Enums.DatPhong_trang_thai
+  het_han_giu_cho?: Date | string | null
+  ten_nguoi_dat?: string | null
+  sdt_nguoi_dat?: string | null
+  email_nguoi_dat?: string | null
+  yeu_cau_dac_biet?: string | null
+  check_in_thuc_te?: Date | string | null
+  check_out_thuc_te?: Date | string | null
+  ngay_huy?: Date | string | null
+  ly_do_huy?: string | null
+  nguoi_huy_id?: number | null
+  deletedBy?: number
+  isDeleted?: boolean
+  deletedAt?: Date | string | null
+  createdAt?: Date | string
+  updatedAt?: Date | string
+  BinhLuan?: Prisma.BinhLuanUncheckedCreateNestedOneWithoutDatPhongInput
+  LichSuHangVip?: Prisma.LichSuHangVipUncheckedCreateNestedManyWithoutDatPhongInput
+  ThanhToan?: Prisma.ThanhToanUncheckedCreateNestedManyWithoutDatPhongInput
+  TreEmDatPhong?: Prisma.TreEmDatPhongUncheckedCreateNestedManyWithoutDatPhongInput
+  VoucherKhachHang?: Prisma.VoucherKhachHangUncheckedCreateNestedOneWithoutDatPhongInput
+}
+
+export type DatPhongCreateOrConnectWithoutHoanTienInput = {
+  where: Prisma.DatPhongWhereUniqueInput
+  create: Prisma.XOR<Prisma.DatPhongCreateWithoutHoanTienInput, Prisma.DatPhongUncheckedCreateWithoutHoanTienInput>
+}
+
+export type DatPhongUpsertWithoutHoanTienInput = {
+  update: Prisma.XOR<Prisma.DatPhongUpdateWithoutHoanTienInput, Prisma.DatPhongUncheckedUpdateWithoutHoanTienInput>
+  create: Prisma.XOR<Prisma.DatPhongCreateWithoutHoanTienInput, Prisma.DatPhongUncheckedCreateWithoutHoanTienInput>
+  where?: Prisma.DatPhongWhereInput
+}
+
+export type DatPhongUpdateToOneWithWhereWithoutHoanTienInput = {
+  where?: Prisma.DatPhongWhereInput
+  data: Prisma.XOR<Prisma.DatPhongUpdateWithoutHoanTienInput, Prisma.DatPhongUncheckedUpdateWithoutHoanTienInput>
+}
+
+export type DatPhongUpdateWithoutHoanTienInput = {
+  ten_loai_phong_snapshot?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  so_luong_phong_dat?: Prisma.IntFieldUpdateOperationsInput | number
+  ngay_den?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  ngay_di?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  so_luong_khach?: Prisma.IntFieldUpdateOperationsInput | number
+  so_nguoi_lon?: Prisma.IntFieldUpdateOperationsInput | number
+  so_tre_em?: Prisma.IntFieldUpdateOperationsInput | number
+  so_thu_cung?: Prisma.IntFieldUpdateOperationsInput | number
+  gia_don_vi?: Prisma.NullableDecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tong_tien?: Prisma.NullableDecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tien_phong?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_tre_em?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_thu_cung?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tam_tinh?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  ten_hang_vip_snapshot?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  ty_le_giam_vip?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tien_giam_vip?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  ma_voucher_snapshot?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  tien_giam_voucher?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tong_giam_gia?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  trang_thai?: Prisma.EnumDatPhong_trang_thaiFieldUpdateOperationsInput | $Enums.DatPhong_trang_thai
+  het_han_giu_cho?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  ten_nguoi_dat?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  sdt_nguoi_dat?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  email_nguoi_dat?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  yeu_cau_dac_biet?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  check_in_thuc_te?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  check_out_thuc_te?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  ngay_huy?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  ly_do_huy?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  deletedBy?: Prisma.IntFieldUpdateOperationsInput | number
+  isDeleted?: Prisma.BoolFieldUpdateOperationsInput | boolean
+  deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  BinhLuan?: Prisma.BinhLuanUpdateOneWithoutDatPhongNestedInput
+  Phong?: Prisma.PhongUpdateOneRequiredWithoutDatPhongNestedInput
+  NguoiDung?: Prisma.NguoiDungUpdateOneRequiredWithoutDatPhongNestedInput
+  HangVip?: Prisma.HangVipUpdateOneWithoutDatPhongNestedInput
+  LoaiPhong?: Prisma.LoaiPhongUpdateOneWithoutDatPhongNestedInput
+  NguoiDung_DatPhong_nguoi_huy_idToNguoiDung?: Prisma.NguoiDungUpdateOneWithoutDatPhong_DatPhong_nguoi_huy_idToNguoiDungNestedInput
+  Voucher?: Prisma.VoucherUpdateOneWithoutDatPhongNestedInput
+  LichSuHangVip?: Prisma.LichSuHangVipUpdateManyWithoutDatPhongNestedInput
+  ThanhToan?: Prisma.ThanhToanUpdateManyWithoutDatPhongNestedInput
+  TreEmDatPhong?: Prisma.TreEmDatPhongUpdateManyWithoutDatPhongNestedInput
+  VoucherKhachHang?: Prisma.VoucherKhachHangUpdateOneWithoutDatPhongNestedInput
+}
+
+export type DatPhongUncheckedUpdateWithoutHoanTienInput = {
+  id?: Prisma.IntFieldUpdateOperationsInput | number
+  ma_phong?: Prisma.IntFieldUpdateOperationsInput | number
+  loai_phong_id?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  ten_loai_phong_snapshot?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  so_luong_phong_dat?: Prisma.IntFieldUpdateOperationsInput | number
+  ma_nguoi_dat?: Prisma.IntFieldUpdateOperationsInput | number
+  ngay_den?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  ngay_di?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  so_luong_khach?: Prisma.IntFieldUpdateOperationsInput | number
+  so_nguoi_lon?: Prisma.IntFieldUpdateOperationsInput | number
+  so_tre_em?: Prisma.IntFieldUpdateOperationsInput | number
+  so_thu_cung?: Prisma.IntFieldUpdateOperationsInput | number
+  gia_don_vi?: Prisma.NullableDecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tong_tien?: Prisma.NullableDecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tien_phong?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_tre_em?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_thu_cung?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tam_tinh?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  hang_vip_id?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  ten_hang_vip_snapshot?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  ty_le_giam_vip?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tien_giam_vip?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  voucher_id?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  ma_voucher_snapshot?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  tien_giam_voucher?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tong_giam_gia?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  trang_thai?: Prisma.EnumDatPhong_trang_thaiFieldUpdateOperationsInput | $Enums.DatPhong_trang_thai
+  het_han_giu_cho?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  ten_nguoi_dat?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  sdt_nguoi_dat?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  email_nguoi_dat?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  yeu_cau_dac_biet?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  check_in_thuc_te?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  check_out_thuc_te?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  ngay_huy?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  ly_do_huy?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  nguoi_huy_id?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  deletedBy?: Prisma.IntFieldUpdateOperationsInput | number
+  isDeleted?: Prisma.BoolFieldUpdateOperationsInput | boolean
+  deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  BinhLuan?: Prisma.BinhLuanUncheckedUpdateOneWithoutDatPhongNestedInput
+  LichSuHangVip?: Prisma.LichSuHangVipUncheckedUpdateManyWithoutDatPhongNestedInput
+  ThanhToan?: Prisma.ThanhToanUncheckedUpdateManyWithoutDatPhongNestedInput
+  TreEmDatPhong?: Prisma.TreEmDatPhongUncheckedUpdateManyWithoutDatPhongNestedInput
+  VoucherKhachHang?: Prisma.VoucherKhachHangUncheckedUpdateOneWithoutDatPhongNestedInput
+}
+
+export type DatPhongCreateWithoutHangVipInput = {
+  ten_loai_phong_snapshot?: string | null
+  so_luong_phong_dat?: number
+  ngay_den: Date | string
+  ngay_di: Date | string
+  so_luong_khach: number
+  so_nguoi_lon?: number
+  so_tre_em?: number
+  so_thu_cung?: number
+  gia_don_vi?: runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tong_tien?: runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tien_phong?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_tre_em?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_thu_cung?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  tam_tinh?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  ten_hang_vip_snapshot?: string | null
+  ty_le_giam_vip?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  tien_giam_vip?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  ma_voucher_snapshot?: string | null
+  tien_giam_voucher?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  tong_giam_gia?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  trang_thai?: $Enums.DatPhong_trang_thai
+  het_han_giu_cho?: Date | string | null
+  ten_nguoi_dat?: string | null
+  sdt_nguoi_dat?: string | null
+  email_nguoi_dat?: string | null
+  yeu_cau_dac_biet?: string | null
+  check_in_thuc_te?: Date | string | null
+  check_out_thuc_te?: Date | string | null
+  ngay_huy?: Date | string | null
+  ly_do_huy?: string | null
+  deletedBy?: number
+  isDeleted?: boolean
+  deletedAt?: Date | string | null
+  createdAt?: Date | string
+  updatedAt?: Date | string
+  BinhLuan?: Prisma.BinhLuanCreateNestedOneWithoutDatPhongInput
+  Phong: Prisma.PhongCreateNestedOneWithoutDatPhongInput
+  NguoiDung: Prisma.NguoiDungCreateNestedOneWithoutDatPhongInput
+  LoaiPhong?: Prisma.LoaiPhongCreateNestedOneWithoutDatPhongInput
+  NguoiDung_DatPhong_nguoi_huy_idToNguoiDung?: Prisma.NguoiDungCreateNestedOneWithoutDatPhong_DatPhong_nguoi_huy_idToNguoiDungInput
+  Voucher?: Prisma.VoucherCreateNestedOneWithoutDatPhongInput
+  HoanTien?: Prisma.HoanTienCreateNestedOneWithoutDatPhongInput
+  LichSuHangVip?: Prisma.LichSuHangVipCreateNestedManyWithoutDatPhongInput
+  ThanhToan?: Prisma.ThanhToanCreateNestedManyWithoutDatPhongInput
+  TreEmDatPhong?: Prisma.TreEmDatPhongCreateNestedManyWithoutDatPhongInput
+  VoucherKhachHang?: Prisma.VoucherKhachHangCreateNestedOneWithoutDatPhongInput
+}
+
+export type DatPhongUncheckedCreateWithoutHangVipInput = {
+  id?: number
+  ma_phong: number
+  loai_phong_id?: number | null
+  ten_loai_phong_snapshot?: string | null
+  so_luong_phong_dat?: number
+  ma_nguoi_dat: number
+  ngay_den: Date | string
+  ngay_di: Date | string
+  so_luong_khach: number
+  so_nguoi_lon?: number
+  so_tre_em?: number
+  so_thu_cung?: number
+  gia_don_vi?: runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tong_tien?: runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tien_phong?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_tre_em?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_thu_cung?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  tam_tinh?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  ten_hang_vip_snapshot?: string | null
+  ty_le_giam_vip?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  tien_giam_vip?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  voucher_id?: number | null
+  ma_voucher_snapshot?: string | null
+  tien_giam_voucher?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  tong_giam_gia?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  trang_thai?: $Enums.DatPhong_trang_thai
+  het_han_giu_cho?: Date | string | null
+  ten_nguoi_dat?: string | null
+  sdt_nguoi_dat?: string | null
+  email_nguoi_dat?: string | null
+  yeu_cau_dac_biet?: string | null
+  check_in_thuc_te?: Date | string | null
+  check_out_thuc_te?: Date | string | null
+  ngay_huy?: Date | string | null
+  ly_do_huy?: string | null
+  nguoi_huy_id?: number | null
+  deletedBy?: number
+  isDeleted?: boolean
+  deletedAt?: Date | string | null
+  createdAt?: Date | string
+  updatedAt?: Date | string
+  BinhLuan?: Prisma.BinhLuanUncheckedCreateNestedOneWithoutDatPhongInput
+  HoanTien?: Prisma.HoanTienUncheckedCreateNestedOneWithoutDatPhongInput
+  LichSuHangVip?: Prisma.LichSuHangVipUncheckedCreateNestedManyWithoutDatPhongInput
+  ThanhToan?: Prisma.ThanhToanUncheckedCreateNestedManyWithoutDatPhongInput
+  TreEmDatPhong?: Prisma.TreEmDatPhongUncheckedCreateNestedManyWithoutDatPhongInput
+  VoucherKhachHang?: Prisma.VoucherKhachHangUncheckedCreateNestedOneWithoutDatPhongInput
+}
+
+export type DatPhongCreateOrConnectWithoutHangVipInput = {
+  where: Prisma.DatPhongWhereUniqueInput
+  create: Prisma.XOR<Prisma.DatPhongCreateWithoutHangVipInput, Prisma.DatPhongUncheckedCreateWithoutHangVipInput>
+}
+
+export type DatPhongCreateManyHangVipInputEnvelope = {
+  data: Prisma.DatPhongCreateManyHangVipInput | Prisma.DatPhongCreateManyHangVipInput[]
+  skipDuplicates?: boolean
+}
+
+export type DatPhongUpsertWithWhereUniqueWithoutHangVipInput = {
+  where: Prisma.DatPhongWhereUniqueInput
+  update: Prisma.XOR<Prisma.DatPhongUpdateWithoutHangVipInput, Prisma.DatPhongUncheckedUpdateWithoutHangVipInput>
+  create: Prisma.XOR<Prisma.DatPhongCreateWithoutHangVipInput, Prisma.DatPhongUncheckedCreateWithoutHangVipInput>
+}
+
+export type DatPhongUpdateWithWhereUniqueWithoutHangVipInput = {
+  where: Prisma.DatPhongWhereUniqueInput
+  data: Prisma.XOR<Prisma.DatPhongUpdateWithoutHangVipInput, Prisma.DatPhongUncheckedUpdateWithoutHangVipInput>
+}
+
+export type DatPhongUpdateManyWithWhereWithoutHangVipInput = {
+  where: Prisma.DatPhongScalarWhereInput
+  data: Prisma.XOR<Prisma.DatPhongUpdateManyMutationInput, Prisma.DatPhongUncheckedUpdateManyWithoutHangVipInput>
+}
+
+export type DatPhongCreateWithoutLichSuHangVipInput = {
+  ten_loai_phong_snapshot?: string | null
+  so_luong_phong_dat?: number
+  ngay_den: Date | string
+  ngay_di: Date | string
+  so_luong_khach: number
+  so_nguoi_lon?: number
+  so_tre_em?: number
+  so_thu_cung?: number
+  gia_don_vi?: runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tong_tien?: runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tien_phong?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_tre_em?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_thu_cung?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  tam_tinh?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  ten_hang_vip_snapshot?: string | null
+  ty_le_giam_vip?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  tien_giam_vip?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  ma_voucher_snapshot?: string | null
+  tien_giam_voucher?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  tong_giam_gia?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  trang_thai?: $Enums.DatPhong_trang_thai
+  het_han_giu_cho?: Date | string | null
+  ten_nguoi_dat?: string | null
+  sdt_nguoi_dat?: string | null
+  email_nguoi_dat?: string | null
+  yeu_cau_dac_biet?: string | null
+  check_in_thuc_te?: Date | string | null
+  check_out_thuc_te?: Date | string | null
+  ngay_huy?: Date | string | null
+  ly_do_huy?: string | null
+  deletedBy?: number
+  isDeleted?: boolean
+  deletedAt?: Date | string | null
+  createdAt?: Date | string
+  updatedAt?: Date | string
+  BinhLuan?: Prisma.BinhLuanCreateNestedOneWithoutDatPhongInput
+  Phong: Prisma.PhongCreateNestedOneWithoutDatPhongInput
+  NguoiDung: Prisma.NguoiDungCreateNestedOneWithoutDatPhongInput
+  HangVip?: Prisma.HangVipCreateNestedOneWithoutDatPhongInput
+  LoaiPhong?: Prisma.LoaiPhongCreateNestedOneWithoutDatPhongInput
+  NguoiDung_DatPhong_nguoi_huy_idToNguoiDung?: Prisma.NguoiDungCreateNestedOneWithoutDatPhong_DatPhong_nguoi_huy_idToNguoiDungInput
+  Voucher?: Prisma.VoucherCreateNestedOneWithoutDatPhongInput
+  HoanTien?: Prisma.HoanTienCreateNestedOneWithoutDatPhongInput
+  ThanhToan?: Prisma.ThanhToanCreateNestedManyWithoutDatPhongInput
+  TreEmDatPhong?: Prisma.TreEmDatPhongCreateNestedManyWithoutDatPhongInput
+  VoucherKhachHang?: Prisma.VoucherKhachHangCreateNestedOneWithoutDatPhongInput
+}
+
+export type DatPhongUncheckedCreateWithoutLichSuHangVipInput = {
+  id?: number
+  ma_phong: number
+  loai_phong_id?: number | null
+  ten_loai_phong_snapshot?: string | null
+  so_luong_phong_dat?: number
+  ma_nguoi_dat: number
+  ngay_den: Date | string
+  ngay_di: Date | string
+  so_luong_khach: number
+  so_nguoi_lon?: number
+  so_tre_em?: number
+  so_thu_cung?: number
+  gia_don_vi?: runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tong_tien?: runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tien_phong?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_tre_em?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_thu_cung?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  tam_tinh?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  hang_vip_id?: number | null
+  ten_hang_vip_snapshot?: string | null
+  ty_le_giam_vip?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  tien_giam_vip?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  voucher_id?: number | null
+  ma_voucher_snapshot?: string | null
+  tien_giam_voucher?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  tong_giam_gia?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  trang_thai?: $Enums.DatPhong_trang_thai
+  het_han_giu_cho?: Date | string | null
+  ten_nguoi_dat?: string | null
+  sdt_nguoi_dat?: string | null
+  email_nguoi_dat?: string | null
+  yeu_cau_dac_biet?: string | null
+  check_in_thuc_te?: Date | string | null
+  check_out_thuc_te?: Date | string | null
+  ngay_huy?: Date | string | null
+  ly_do_huy?: string | null
+  nguoi_huy_id?: number | null
+  deletedBy?: number
+  isDeleted?: boolean
+  deletedAt?: Date | string | null
+  createdAt?: Date | string
+  updatedAt?: Date | string
+  BinhLuan?: Prisma.BinhLuanUncheckedCreateNestedOneWithoutDatPhongInput
+  HoanTien?: Prisma.HoanTienUncheckedCreateNestedOneWithoutDatPhongInput
+  ThanhToan?: Prisma.ThanhToanUncheckedCreateNestedManyWithoutDatPhongInput
+  TreEmDatPhong?: Prisma.TreEmDatPhongUncheckedCreateNestedManyWithoutDatPhongInput
+  VoucherKhachHang?: Prisma.VoucherKhachHangUncheckedCreateNestedOneWithoutDatPhongInput
+}
+
+export type DatPhongCreateOrConnectWithoutLichSuHangVipInput = {
+  where: Prisma.DatPhongWhereUniqueInput
+  create: Prisma.XOR<Prisma.DatPhongCreateWithoutLichSuHangVipInput, Prisma.DatPhongUncheckedCreateWithoutLichSuHangVipInput>
+}
+
+export type DatPhongUpsertWithoutLichSuHangVipInput = {
+  update: Prisma.XOR<Prisma.DatPhongUpdateWithoutLichSuHangVipInput, Prisma.DatPhongUncheckedUpdateWithoutLichSuHangVipInput>
+  create: Prisma.XOR<Prisma.DatPhongCreateWithoutLichSuHangVipInput, Prisma.DatPhongUncheckedCreateWithoutLichSuHangVipInput>
+  where?: Prisma.DatPhongWhereInput
+}
+
+export type DatPhongUpdateToOneWithWhereWithoutLichSuHangVipInput = {
+  where?: Prisma.DatPhongWhereInput
+  data: Prisma.XOR<Prisma.DatPhongUpdateWithoutLichSuHangVipInput, Prisma.DatPhongUncheckedUpdateWithoutLichSuHangVipInput>
+}
+
+export type DatPhongUpdateWithoutLichSuHangVipInput = {
+  ten_loai_phong_snapshot?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  so_luong_phong_dat?: Prisma.IntFieldUpdateOperationsInput | number
+  ngay_den?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  ngay_di?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  so_luong_khach?: Prisma.IntFieldUpdateOperationsInput | number
+  so_nguoi_lon?: Prisma.IntFieldUpdateOperationsInput | number
+  so_tre_em?: Prisma.IntFieldUpdateOperationsInput | number
+  so_thu_cung?: Prisma.IntFieldUpdateOperationsInput | number
+  gia_don_vi?: Prisma.NullableDecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tong_tien?: Prisma.NullableDecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tien_phong?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_tre_em?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_thu_cung?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tam_tinh?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  ten_hang_vip_snapshot?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  ty_le_giam_vip?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tien_giam_vip?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  ma_voucher_snapshot?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  tien_giam_voucher?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tong_giam_gia?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  trang_thai?: Prisma.EnumDatPhong_trang_thaiFieldUpdateOperationsInput | $Enums.DatPhong_trang_thai
+  het_han_giu_cho?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  ten_nguoi_dat?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  sdt_nguoi_dat?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  email_nguoi_dat?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  yeu_cau_dac_biet?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  check_in_thuc_te?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  check_out_thuc_te?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  ngay_huy?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  ly_do_huy?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  deletedBy?: Prisma.IntFieldUpdateOperationsInput | number
+  isDeleted?: Prisma.BoolFieldUpdateOperationsInput | boolean
+  deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  BinhLuan?: Prisma.BinhLuanUpdateOneWithoutDatPhongNestedInput
+  Phong?: Prisma.PhongUpdateOneRequiredWithoutDatPhongNestedInput
+  NguoiDung?: Prisma.NguoiDungUpdateOneRequiredWithoutDatPhongNestedInput
+  HangVip?: Prisma.HangVipUpdateOneWithoutDatPhongNestedInput
+  LoaiPhong?: Prisma.LoaiPhongUpdateOneWithoutDatPhongNestedInput
+  NguoiDung_DatPhong_nguoi_huy_idToNguoiDung?: Prisma.NguoiDungUpdateOneWithoutDatPhong_DatPhong_nguoi_huy_idToNguoiDungNestedInput
+  Voucher?: Prisma.VoucherUpdateOneWithoutDatPhongNestedInput
+  HoanTien?: Prisma.HoanTienUpdateOneWithoutDatPhongNestedInput
+  ThanhToan?: Prisma.ThanhToanUpdateManyWithoutDatPhongNestedInput
+  TreEmDatPhong?: Prisma.TreEmDatPhongUpdateManyWithoutDatPhongNestedInput
+  VoucherKhachHang?: Prisma.VoucherKhachHangUpdateOneWithoutDatPhongNestedInput
+}
+
+export type DatPhongUncheckedUpdateWithoutLichSuHangVipInput = {
+  id?: Prisma.IntFieldUpdateOperationsInput | number
+  ma_phong?: Prisma.IntFieldUpdateOperationsInput | number
+  loai_phong_id?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  ten_loai_phong_snapshot?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  so_luong_phong_dat?: Prisma.IntFieldUpdateOperationsInput | number
+  ma_nguoi_dat?: Prisma.IntFieldUpdateOperationsInput | number
+  ngay_den?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  ngay_di?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  so_luong_khach?: Prisma.IntFieldUpdateOperationsInput | number
+  so_nguoi_lon?: Prisma.IntFieldUpdateOperationsInput | number
+  so_tre_em?: Prisma.IntFieldUpdateOperationsInput | number
+  so_thu_cung?: Prisma.IntFieldUpdateOperationsInput | number
+  gia_don_vi?: Prisma.NullableDecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tong_tien?: Prisma.NullableDecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tien_phong?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_tre_em?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_thu_cung?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tam_tinh?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  hang_vip_id?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  ten_hang_vip_snapshot?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  ty_le_giam_vip?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tien_giam_vip?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  voucher_id?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  ma_voucher_snapshot?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  tien_giam_voucher?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tong_giam_gia?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  trang_thai?: Prisma.EnumDatPhong_trang_thaiFieldUpdateOperationsInput | $Enums.DatPhong_trang_thai
+  het_han_giu_cho?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  ten_nguoi_dat?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  sdt_nguoi_dat?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  email_nguoi_dat?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  yeu_cau_dac_biet?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  check_in_thuc_te?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  check_out_thuc_te?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  ngay_huy?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  ly_do_huy?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  nguoi_huy_id?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  deletedBy?: Prisma.IntFieldUpdateOperationsInput | number
+  isDeleted?: Prisma.BoolFieldUpdateOperationsInput | boolean
+  deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  BinhLuan?: Prisma.BinhLuanUncheckedUpdateOneWithoutDatPhongNestedInput
+  HoanTien?: Prisma.HoanTienUncheckedUpdateOneWithoutDatPhongNestedInput
+  ThanhToan?: Prisma.ThanhToanUncheckedUpdateManyWithoutDatPhongNestedInput
+  TreEmDatPhong?: Prisma.TreEmDatPhongUncheckedUpdateManyWithoutDatPhongNestedInput
+  VoucherKhachHang?: Prisma.VoucherKhachHangUncheckedUpdateOneWithoutDatPhongNestedInput
+}
+
+export type DatPhongCreateWithoutVoucherInput = {
+  ten_loai_phong_snapshot?: string | null
+  so_luong_phong_dat?: number
+  ngay_den: Date | string
+  ngay_di: Date | string
+  so_luong_khach: number
+  so_nguoi_lon?: number
+  so_tre_em?: number
+  so_thu_cung?: number
+  gia_don_vi?: runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tong_tien?: runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tien_phong?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_tre_em?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_thu_cung?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  tam_tinh?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  ten_hang_vip_snapshot?: string | null
+  ty_le_giam_vip?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  tien_giam_vip?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  ma_voucher_snapshot?: string | null
+  tien_giam_voucher?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  tong_giam_gia?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  trang_thai?: $Enums.DatPhong_trang_thai
+  het_han_giu_cho?: Date | string | null
+  ten_nguoi_dat?: string | null
+  sdt_nguoi_dat?: string | null
+  email_nguoi_dat?: string | null
+  yeu_cau_dac_biet?: string | null
+  check_in_thuc_te?: Date | string | null
+  check_out_thuc_te?: Date | string | null
+  ngay_huy?: Date | string | null
+  ly_do_huy?: string | null
+  deletedBy?: number
+  isDeleted?: boolean
+  deletedAt?: Date | string | null
+  createdAt?: Date | string
+  updatedAt?: Date | string
+  BinhLuan?: Prisma.BinhLuanCreateNestedOneWithoutDatPhongInput
+  Phong: Prisma.PhongCreateNestedOneWithoutDatPhongInput
+  NguoiDung: Prisma.NguoiDungCreateNestedOneWithoutDatPhongInput
+  HangVip?: Prisma.HangVipCreateNestedOneWithoutDatPhongInput
+  LoaiPhong?: Prisma.LoaiPhongCreateNestedOneWithoutDatPhongInput
+  NguoiDung_DatPhong_nguoi_huy_idToNguoiDung?: Prisma.NguoiDungCreateNestedOneWithoutDatPhong_DatPhong_nguoi_huy_idToNguoiDungInput
+  HoanTien?: Prisma.HoanTienCreateNestedOneWithoutDatPhongInput
+  LichSuHangVip?: Prisma.LichSuHangVipCreateNestedManyWithoutDatPhongInput
+  ThanhToan?: Prisma.ThanhToanCreateNestedManyWithoutDatPhongInput
+  TreEmDatPhong?: Prisma.TreEmDatPhongCreateNestedManyWithoutDatPhongInput
+  VoucherKhachHang?: Prisma.VoucherKhachHangCreateNestedOneWithoutDatPhongInput
+}
+
+export type DatPhongUncheckedCreateWithoutVoucherInput = {
+  id?: number
+  ma_phong: number
+  loai_phong_id?: number | null
+  ten_loai_phong_snapshot?: string | null
+  so_luong_phong_dat?: number
+  ma_nguoi_dat: number
+  ngay_den: Date | string
+  ngay_di: Date | string
+  so_luong_khach: number
+  so_nguoi_lon?: number
+  so_tre_em?: number
+  so_thu_cung?: number
+  gia_don_vi?: runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tong_tien?: runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tien_phong?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_tre_em?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_thu_cung?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  tam_tinh?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  hang_vip_id?: number | null
+  ten_hang_vip_snapshot?: string | null
+  ty_le_giam_vip?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  tien_giam_vip?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  ma_voucher_snapshot?: string | null
+  tien_giam_voucher?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  tong_giam_gia?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  trang_thai?: $Enums.DatPhong_trang_thai
+  het_han_giu_cho?: Date | string | null
+  ten_nguoi_dat?: string | null
+  sdt_nguoi_dat?: string | null
+  email_nguoi_dat?: string | null
+  yeu_cau_dac_biet?: string | null
+  check_in_thuc_te?: Date | string | null
+  check_out_thuc_te?: Date | string | null
+  ngay_huy?: Date | string | null
+  ly_do_huy?: string | null
+  nguoi_huy_id?: number | null
+  deletedBy?: number
+  isDeleted?: boolean
+  deletedAt?: Date | string | null
+  createdAt?: Date | string
+  updatedAt?: Date | string
+  BinhLuan?: Prisma.BinhLuanUncheckedCreateNestedOneWithoutDatPhongInput
+  HoanTien?: Prisma.HoanTienUncheckedCreateNestedOneWithoutDatPhongInput
+  LichSuHangVip?: Prisma.LichSuHangVipUncheckedCreateNestedManyWithoutDatPhongInput
+  ThanhToan?: Prisma.ThanhToanUncheckedCreateNestedManyWithoutDatPhongInput
+  TreEmDatPhong?: Prisma.TreEmDatPhongUncheckedCreateNestedManyWithoutDatPhongInput
+  VoucherKhachHang?: Prisma.VoucherKhachHangUncheckedCreateNestedOneWithoutDatPhongInput
+}
+
+export type DatPhongCreateOrConnectWithoutVoucherInput = {
+  where: Prisma.DatPhongWhereUniqueInput
+  create: Prisma.XOR<Prisma.DatPhongCreateWithoutVoucherInput, Prisma.DatPhongUncheckedCreateWithoutVoucherInput>
+}
+
+export type DatPhongCreateManyVoucherInputEnvelope = {
+  data: Prisma.DatPhongCreateManyVoucherInput | Prisma.DatPhongCreateManyVoucherInput[]
+  skipDuplicates?: boolean
+}
+
+export type DatPhongUpsertWithWhereUniqueWithoutVoucherInput = {
+  where: Prisma.DatPhongWhereUniqueInput
+  update: Prisma.XOR<Prisma.DatPhongUpdateWithoutVoucherInput, Prisma.DatPhongUncheckedUpdateWithoutVoucherInput>
+  create: Prisma.XOR<Prisma.DatPhongCreateWithoutVoucherInput, Prisma.DatPhongUncheckedCreateWithoutVoucherInput>
+}
+
+export type DatPhongUpdateWithWhereUniqueWithoutVoucherInput = {
+  where: Prisma.DatPhongWhereUniqueInput
+  data: Prisma.XOR<Prisma.DatPhongUpdateWithoutVoucherInput, Prisma.DatPhongUncheckedUpdateWithoutVoucherInput>
+}
+
+export type DatPhongUpdateManyWithWhereWithoutVoucherInput = {
+  where: Prisma.DatPhongScalarWhereInput
+  data: Prisma.XOR<Prisma.DatPhongUpdateManyMutationInput, Prisma.DatPhongUncheckedUpdateManyWithoutVoucherInput>
+}
+
+export type DatPhongCreateWithoutVoucherKhachHangInput = {
+  ten_loai_phong_snapshot?: string | null
+  so_luong_phong_dat?: number
+  ngay_den: Date | string
+  ngay_di: Date | string
+  so_luong_khach: number
+  so_nguoi_lon?: number
+  so_tre_em?: number
+  so_thu_cung?: number
+  gia_don_vi?: runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tong_tien?: runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tien_phong?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_tre_em?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_thu_cung?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  tam_tinh?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  ten_hang_vip_snapshot?: string | null
+  ty_le_giam_vip?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  tien_giam_vip?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  ma_voucher_snapshot?: string | null
+  tien_giam_voucher?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  tong_giam_gia?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  trang_thai?: $Enums.DatPhong_trang_thai
+  het_han_giu_cho?: Date | string | null
+  ten_nguoi_dat?: string | null
+  sdt_nguoi_dat?: string | null
+  email_nguoi_dat?: string | null
+  yeu_cau_dac_biet?: string | null
+  check_in_thuc_te?: Date | string | null
+  check_out_thuc_te?: Date | string | null
+  ngay_huy?: Date | string | null
+  ly_do_huy?: string | null
+  deletedBy?: number
+  isDeleted?: boolean
+  deletedAt?: Date | string | null
+  createdAt?: Date | string
+  updatedAt?: Date | string
+  BinhLuan?: Prisma.BinhLuanCreateNestedOneWithoutDatPhongInput
+  Phong: Prisma.PhongCreateNestedOneWithoutDatPhongInput
+  NguoiDung: Prisma.NguoiDungCreateNestedOneWithoutDatPhongInput
+  HangVip?: Prisma.HangVipCreateNestedOneWithoutDatPhongInput
+  LoaiPhong?: Prisma.LoaiPhongCreateNestedOneWithoutDatPhongInput
+  NguoiDung_DatPhong_nguoi_huy_idToNguoiDung?: Prisma.NguoiDungCreateNestedOneWithoutDatPhong_DatPhong_nguoi_huy_idToNguoiDungInput
+  Voucher?: Prisma.VoucherCreateNestedOneWithoutDatPhongInput
+  HoanTien?: Prisma.HoanTienCreateNestedOneWithoutDatPhongInput
+  LichSuHangVip?: Prisma.LichSuHangVipCreateNestedManyWithoutDatPhongInput
+  ThanhToan?: Prisma.ThanhToanCreateNestedManyWithoutDatPhongInput
+  TreEmDatPhong?: Prisma.TreEmDatPhongCreateNestedManyWithoutDatPhongInput
+}
+
+export type DatPhongUncheckedCreateWithoutVoucherKhachHangInput = {
+  id?: number
+  ma_phong: number
+  loai_phong_id?: number | null
+  ten_loai_phong_snapshot?: string | null
+  so_luong_phong_dat?: number
+  ma_nguoi_dat: number
+  ngay_den: Date | string
+  ngay_di: Date | string
+  so_luong_khach: number
+  so_nguoi_lon?: number
+  so_tre_em?: number
+  so_thu_cung?: number
+  gia_don_vi?: runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tong_tien?: runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tien_phong?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_tre_em?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_thu_cung?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  tam_tinh?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  hang_vip_id?: number | null
+  ten_hang_vip_snapshot?: string | null
+  ty_le_giam_vip?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  tien_giam_vip?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  voucher_id?: number | null
+  ma_voucher_snapshot?: string | null
+  tien_giam_voucher?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  tong_giam_gia?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  trang_thai?: $Enums.DatPhong_trang_thai
+  het_han_giu_cho?: Date | string | null
+  ten_nguoi_dat?: string | null
+  sdt_nguoi_dat?: string | null
+  email_nguoi_dat?: string | null
+  yeu_cau_dac_biet?: string | null
+  check_in_thuc_te?: Date | string | null
+  check_out_thuc_te?: Date | string | null
+  ngay_huy?: Date | string | null
+  ly_do_huy?: string | null
+  nguoi_huy_id?: number | null
+  deletedBy?: number
+  isDeleted?: boolean
+  deletedAt?: Date | string | null
+  createdAt?: Date | string
+  updatedAt?: Date | string
+  BinhLuan?: Prisma.BinhLuanUncheckedCreateNestedOneWithoutDatPhongInput
+  HoanTien?: Prisma.HoanTienUncheckedCreateNestedOneWithoutDatPhongInput
+  LichSuHangVip?: Prisma.LichSuHangVipUncheckedCreateNestedManyWithoutDatPhongInput
+  ThanhToan?: Prisma.ThanhToanUncheckedCreateNestedManyWithoutDatPhongInput
+  TreEmDatPhong?: Prisma.TreEmDatPhongUncheckedCreateNestedManyWithoutDatPhongInput
+}
+
+export type DatPhongCreateOrConnectWithoutVoucherKhachHangInput = {
+  where: Prisma.DatPhongWhereUniqueInput
+  create: Prisma.XOR<Prisma.DatPhongCreateWithoutVoucherKhachHangInput, Prisma.DatPhongUncheckedCreateWithoutVoucherKhachHangInput>
+}
+
+export type DatPhongUpsertWithoutVoucherKhachHangInput = {
+  update: Prisma.XOR<Prisma.DatPhongUpdateWithoutVoucherKhachHangInput, Prisma.DatPhongUncheckedUpdateWithoutVoucherKhachHangInput>
+  create: Prisma.XOR<Prisma.DatPhongCreateWithoutVoucherKhachHangInput, Prisma.DatPhongUncheckedCreateWithoutVoucherKhachHangInput>
+  where?: Prisma.DatPhongWhereInput
+}
+
+export type DatPhongUpdateToOneWithWhereWithoutVoucherKhachHangInput = {
+  where?: Prisma.DatPhongWhereInput
+  data: Prisma.XOR<Prisma.DatPhongUpdateWithoutVoucherKhachHangInput, Prisma.DatPhongUncheckedUpdateWithoutVoucherKhachHangInput>
+}
+
+export type DatPhongUpdateWithoutVoucherKhachHangInput = {
+  ten_loai_phong_snapshot?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  so_luong_phong_dat?: Prisma.IntFieldUpdateOperationsInput | number
+  ngay_den?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  ngay_di?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  so_luong_khach?: Prisma.IntFieldUpdateOperationsInput | number
+  so_nguoi_lon?: Prisma.IntFieldUpdateOperationsInput | number
+  so_tre_em?: Prisma.IntFieldUpdateOperationsInput | number
+  so_thu_cung?: Prisma.IntFieldUpdateOperationsInput | number
+  gia_don_vi?: Prisma.NullableDecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tong_tien?: Prisma.NullableDecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tien_phong?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_tre_em?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_thu_cung?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tam_tinh?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  ten_hang_vip_snapshot?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  ty_le_giam_vip?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tien_giam_vip?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  ma_voucher_snapshot?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  tien_giam_voucher?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tong_giam_gia?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  trang_thai?: Prisma.EnumDatPhong_trang_thaiFieldUpdateOperationsInput | $Enums.DatPhong_trang_thai
+  het_han_giu_cho?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  ten_nguoi_dat?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  sdt_nguoi_dat?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  email_nguoi_dat?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  yeu_cau_dac_biet?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  check_in_thuc_te?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  check_out_thuc_te?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  ngay_huy?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  ly_do_huy?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  deletedBy?: Prisma.IntFieldUpdateOperationsInput | number
+  isDeleted?: Prisma.BoolFieldUpdateOperationsInput | boolean
+  deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  BinhLuan?: Prisma.BinhLuanUpdateOneWithoutDatPhongNestedInput
+  Phong?: Prisma.PhongUpdateOneRequiredWithoutDatPhongNestedInput
+  NguoiDung?: Prisma.NguoiDungUpdateOneRequiredWithoutDatPhongNestedInput
+  HangVip?: Prisma.HangVipUpdateOneWithoutDatPhongNestedInput
+  LoaiPhong?: Prisma.LoaiPhongUpdateOneWithoutDatPhongNestedInput
+  NguoiDung_DatPhong_nguoi_huy_idToNguoiDung?: Prisma.NguoiDungUpdateOneWithoutDatPhong_DatPhong_nguoi_huy_idToNguoiDungNestedInput
+  Voucher?: Prisma.VoucherUpdateOneWithoutDatPhongNestedInput
+  HoanTien?: Prisma.HoanTienUpdateOneWithoutDatPhongNestedInput
+  LichSuHangVip?: Prisma.LichSuHangVipUpdateManyWithoutDatPhongNestedInput
+  ThanhToan?: Prisma.ThanhToanUpdateManyWithoutDatPhongNestedInput
+  TreEmDatPhong?: Prisma.TreEmDatPhongUpdateManyWithoutDatPhongNestedInput
+}
+
+export type DatPhongUncheckedUpdateWithoutVoucherKhachHangInput = {
+  id?: Prisma.IntFieldUpdateOperationsInput | number
+  ma_phong?: Prisma.IntFieldUpdateOperationsInput | number
+  loai_phong_id?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  ten_loai_phong_snapshot?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  so_luong_phong_dat?: Prisma.IntFieldUpdateOperationsInput | number
+  ma_nguoi_dat?: Prisma.IntFieldUpdateOperationsInput | number
+  ngay_den?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  ngay_di?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  so_luong_khach?: Prisma.IntFieldUpdateOperationsInput | number
+  so_nguoi_lon?: Prisma.IntFieldUpdateOperationsInput | number
+  so_tre_em?: Prisma.IntFieldUpdateOperationsInput | number
+  so_thu_cung?: Prisma.IntFieldUpdateOperationsInput | number
+  gia_don_vi?: Prisma.NullableDecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tong_tien?: Prisma.NullableDecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tien_phong?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_tre_em?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_thu_cung?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tam_tinh?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  hang_vip_id?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  ten_hang_vip_snapshot?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  ty_le_giam_vip?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tien_giam_vip?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  voucher_id?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  ma_voucher_snapshot?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  tien_giam_voucher?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tong_giam_gia?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  trang_thai?: Prisma.EnumDatPhong_trang_thaiFieldUpdateOperationsInput | $Enums.DatPhong_trang_thai
+  het_han_giu_cho?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  ten_nguoi_dat?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  sdt_nguoi_dat?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  email_nguoi_dat?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  yeu_cau_dac_biet?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  check_in_thuc_te?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  check_out_thuc_te?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  ngay_huy?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  ly_do_huy?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  nguoi_huy_id?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  deletedBy?: Prisma.IntFieldUpdateOperationsInput | number
+  isDeleted?: Prisma.BoolFieldUpdateOperationsInput | boolean
+  deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  BinhLuan?: Prisma.BinhLuanUncheckedUpdateOneWithoutDatPhongNestedInput
+  HoanTien?: Prisma.HoanTienUncheckedUpdateOneWithoutDatPhongNestedInput
+  LichSuHangVip?: Prisma.LichSuHangVipUncheckedUpdateManyWithoutDatPhongNestedInput
+  ThanhToan?: Prisma.ThanhToanUncheckedUpdateManyWithoutDatPhongNestedInput
+  TreEmDatPhong?: Prisma.TreEmDatPhongUncheckedUpdateManyWithoutDatPhongNestedInput
+}
+
+export type DatPhongCreateWithoutLoaiPhongInput = {
+  ten_loai_phong_snapshot?: string | null
+  so_luong_phong_dat?: number
+  ngay_den: Date | string
+  ngay_di: Date | string
+  so_luong_khach: number
+  so_nguoi_lon?: number
+  so_tre_em?: number
+  so_thu_cung?: number
+  gia_don_vi?: runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tong_tien?: runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tien_phong?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_tre_em?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_thu_cung?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  tam_tinh?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  ten_hang_vip_snapshot?: string | null
+  ty_le_giam_vip?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  tien_giam_vip?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  ma_voucher_snapshot?: string | null
+  tien_giam_voucher?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  tong_giam_gia?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  trang_thai?: $Enums.DatPhong_trang_thai
+  het_han_giu_cho?: Date | string | null
+  ten_nguoi_dat?: string | null
+  sdt_nguoi_dat?: string | null
+  email_nguoi_dat?: string | null
+  yeu_cau_dac_biet?: string | null
+  check_in_thuc_te?: Date | string | null
+  check_out_thuc_te?: Date | string | null
+  ngay_huy?: Date | string | null
+  ly_do_huy?: string | null
+  deletedBy?: number
+  isDeleted?: boolean
+  deletedAt?: Date | string | null
+  createdAt?: Date | string
+  updatedAt?: Date | string
+  BinhLuan?: Prisma.BinhLuanCreateNestedOneWithoutDatPhongInput
+  Phong: Prisma.PhongCreateNestedOneWithoutDatPhongInput
+  NguoiDung: Prisma.NguoiDungCreateNestedOneWithoutDatPhongInput
+  HangVip?: Prisma.HangVipCreateNestedOneWithoutDatPhongInput
+  NguoiDung_DatPhong_nguoi_huy_idToNguoiDung?: Prisma.NguoiDungCreateNestedOneWithoutDatPhong_DatPhong_nguoi_huy_idToNguoiDungInput
+  Voucher?: Prisma.VoucherCreateNestedOneWithoutDatPhongInput
+  HoanTien?: Prisma.HoanTienCreateNestedOneWithoutDatPhongInput
+  LichSuHangVip?: Prisma.LichSuHangVipCreateNestedManyWithoutDatPhongInput
+  ThanhToan?: Prisma.ThanhToanCreateNestedManyWithoutDatPhongInput
+  TreEmDatPhong?: Prisma.TreEmDatPhongCreateNestedManyWithoutDatPhongInput
+  VoucherKhachHang?: Prisma.VoucherKhachHangCreateNestedOneWithoutDatPhongInput
+}
+
+export type DatPhongUncheckedCreateWithoutLoaiPhongInput = {
+  id?: number
+  ma_phong: number
+  ten_loai_phong_snapshot?: string | null
+  so_luong_phong_dat?: number
+  ma_nguoi_dat: number
+  ngay_den: Date | string
+  ngay_di: Date | string
+  so_luong_khach: number
+  so_nguoi_lon?: number
+  so_tre_em?: number
+  so_thu_cung?: number
+  gia_don_vi?: runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tong_tien?: runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tien_phong?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_tre_em?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_thu_cung?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  tam_tinh?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  hang_vip_id?: number | null
+  ten_hang_vip_snapshot?: string | null
+  ty_le_giam_vip?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  tien_giam_vip?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  voucher_id?: number | null
+  ma_voucher_snapshot?: string | null
+  tien_giam_voucher?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  tong_giam_gia?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  trang_thai?: $Enums.DatPhong_trang_thai
+  het_han_giu_cho?: Date | string | null
+  ten_nguoi_dat?: string | null
+  sdt_nguoi_dat?: string | null
+  email_nguoi_dat?: string | null
+  yeu_cau_dac_biet?: string | null
+  check_in_thuc_te?: Date | string | null
+  check_out_thuc_te?: Date | string | null
+  ngay_huy?: Date | string | null
+  ly_do_huy?: string | null
+  nguoi_huy_id?: number | null
+  deletedBy?: number
+  isDeleted?: boolean
+  deletedAt?: Date | string | null
+  createdAt?: Date | string
+  updatedAt?: Date | string
+  BinhLuan?: Prisma.BinhLuanUncheckedCreateNestedOneWithoutDatPhongInput
+  HoanTien?: Prisma.HoanTienUncheckedCreateNestedOneWithoutDatPhongInput
+  LichSuHangVip?: Prisma.LichSuHangVipUncheckedCreateNestedManyWithoutDatPhongInput
+  ThanhToan?: Prisma.ThanhToanUncheckedCreateNestedManyWithoutDatPhongInput
+  TreEmDatPhong?: Prisma.TreEmDatPhongUncheckedCreateNestedManyWithoutDatPhongInput
+  VoucherKhachHang?: Prisma.VoucherKhachHangUncheckedCreateNestedOneWithoutDatPhongInput
+}
+
+export type DatPhongCreateOrConnectWithoutLoaiPhongInput = {
+  where: Prisma.DatPhongWhereUniqueInput
+  create: Prisma.XOR<Prisma.DatPhongCreateWithoutLoaiPhongInput, Prisma.DatPhongUncheckedCreateWithoutLoaiPhongInput>
+}
+
+export type DatPhongCreateManyLoaiPhongInputEnvelope = {
+  data: Prisma.DatPhongCreateManyLoaiPhongInput | Prisma.DatPhongCreateManyLoaiPhongInput[]
+  skipDuplicates?: boolean
+}
+
+export type DatPhongUpsertWithWhereUniqueWithoutLoaiPhongInput = {
+  where: Prisma.DatPhongWhereUniqueInput
+  update: Prisma.XOR<Prisma.DatPhongUpdateWithoutLoaiPhongInput, Prisma.DatPhongUncheckedUpdateWithoutLoaiPhongInput>
+  create: Prisma.XOR<Prisma.DatPhongCreateWithoutLoaiPhongInput, Prisma.DatPhongUncheckedCreateWithoutLoaiPhongInput>
+}
+
+export type DatPhongUpdateWithWhereUniqueWithoutLoaiPhongInput = {
+  where: Prisma.DatPhongWhereUniqueInput
+  data: Prisma.XOR<Prisma.DatPhongUpdateWithoutLoaiPhongInput, Prisma.DatPhongUncheckedUpdateWithoutLoaiPhongInput>
+}
+
+export type DatPhongUpdateManyWithWhereWithoutLoaiPhongInput = {
+  where: Prisma.DatPhongScalarWhereInput
+  data: Prisma.XOR<Prisma.DatPhongUpdateManyMutationInput, Prisma.DatPhongUncheckedUpdateManyWithoutLoaiPhongInput>
+}
+
+export type DatPhongCreateManyNguoiDungInput = {
+  id?: number
+  ma_phong: number
+  loai_phong_id?: number | null
+  ten_loai_phong_snapshot?: string | null
+  so_luong_phong_dat?: number
+  ngay_den: Date | string
+  ngay_di: Date | string
+  so_luong_khach: number
+  so_nguoi_lon?: number
+  so_tre_em?: number
+  so_thu_cung?: number
+  gia_don_vi?: runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tong_tien?: runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tien_phong?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_tre_em?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_thu_cung?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  tam_tinh?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  hang_vip_id?: number | null
+  ten_hang_vip_snapshot?: string | null
+  ty_le_giam_vip?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  tien_giam_vip?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  voucher_id?: number | null
+  ma_voucher_snapshot?: string | null
+  tien_giam_voucher?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  tong_giam_gia?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  trang_thai?: $Enums.DatPhong_trang_thai
+  het_han_giu_cho?: Date | string | null
+  ten_nguoi_dat?: string | null
+  sdt_nguoi_dat?: string | null
+  email_nguoi_dat?: string | null
+  yeu_cau_dac_biet?: string | null
+  check_in_thuc_te?: Date | string | null
+  check_out_thuc_te?: Date | string | null
+  ngay_huy?: Date | string | null
+  ly_do_huy?: string | null
+  nguoi_huy_id?: number | null
+  deletedBy?: number
+  isDeleted?: boolean
+  deletedAt?: Date | string | null
+  createdAt?: Date | string
+  updatedAt?: Date | string
+}
+
+export type DatPhongCreateManyNguoiDung_DatPhong_nguoi_huy_idToNguoiDungInput = {
+  id?: number
+  ma_phong: number
+  loai_phong_id?: number | null
+  ten_loai_phong_snapshot?: string | null
+  so_luong_phong_dat?: number
+  ma_nguoi_dat: number
+  ngay_den: Date | string
+  ngay_di: Date | string
+  so_luong_khach: number
+  so_nguoi_lon?: number
+  so_tre_em?: number
+  so_thu_cung?: number
+  gia_don_vi?: runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tong_tien?: runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tien_phong?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_tre_em?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_thu_cung?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  tam_tinh?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  hang_vip_id?: number | null
+  ten_hang_vip_snapshot?: string | null
+  ty_le_giam_vip?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  tien_giam_vip?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  voucher_id?: number | null
+  ma_voucher_snapshot?: string | null
+  tien_giam_voucher?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  tong_giam_gia?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  trang_thai?: $Enums.DatPhong_trang_thai
+  het_han_giu_cho?: Date | string | null
+  ten_nguoi_dat?: string | null
+  sdt_nguoi_dat?: string | null
+  email_nguoi_dat?: string | null
+  yeu_cau_dac_biet?: string | null
+  check_in_thuc_te?: Date | string | null
+  check_out_thuc_te?: Date | string | null
+  ngay_huy?: Date | string | null
+  ly_do_huy?: string | null
   deletedBy?: number
   isDeleted?: boolean
   deletedAt?: Date | string | null
@@ -765,25 +3906,141 @@ export type DatPhongCreateManyNguoiDungInput = {
 }
 
 export type DatPhongUpdateWithoutNguoiDungInput = {
+  ten_loai_phong_snapshot?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  so_luong_phong_dat?: Prisma.IntFieldUpdateOperationsInput | number
   ngay_den?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   ngay_di?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   so_luong_khach?: Prisma.IntFieldUpdateOperationsInput | number
-  trang_thai?: Prisma.NullableEnumDatPhong_trang_thaiFieldUpdateOperationsInput | $Enums.DatPhong_trang_thai | null
+  so_nguoi_lon?: Prisma.IntFieldUpdateOperationsInput | number
+  so_tre_em?: Prisma.IntFieldUpdateOperationsInput | number
+  so_thu_cung?: Prisma.IntFieldUpdateOperationsInput | number
+  gia_don_vi?: Prisma.NullableDecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tong_tien?: Prisma.NullableDecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tien_phong?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_tre_em?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_thu_cung?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tam_tinh?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  ten_hang_vip_snapshot?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  ty_le_giam_vip?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tien_giam_vip?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  ma_voucher_snapshot?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  tien_giam_voucher?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tong_giam_gia?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  trang_thai?: Prisma.EnumDatPhong_trang_thaiFieldUpdateOperationsInput | $Enums.DatPhong_trang_thai
+  het_han_giu_cho?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  ten_nguoi_dat?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  sdt_nguoi_dat?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  email_nguoi_dat?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  yeu_cau_dac_biet?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  check_in_thuc_te?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  check_out_thuc_te?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  ngay_huy?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  ly_do_huy?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   deletedBy?: Prisma.IntFieldUpdateOperationsInput | number
   isDeleted?: Prisma.BoolFieldUpdateOperationsInput | boolean
   deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  BinhLuan?: Prisma.BinhLuanUpdateOneWithoutDatPhongNestedInput
   Phong?: Prisma.PhongUpdateOneRequiredWithoutDatPhongNestedInput
+  HangVip?: Prisma.HangVipUpdateOneWithoutDatPhongNestedInput
+  LoaiPhong?: Prisma.LoaiPhongUpdateOneWithoutDatPhongNestedInput
+  NguoiDung_DatPhong_nguoi_huy_idToNguoiDung?: Prisma.NguoiDungUpdateOneWithoutDatPhong_DatPhong_nguoi_huy_idToNguoiDungNestedInput
+  Voucher?: Prisma.VoucherUpdateOneWithoutDatPhongNestedInput
+  HoanTien?: Prisma.HoanTienUpdateOneWithoutDatPhongNestedInput
+  LichSuHangVip?: Prisma.LichSuHangVipUpdateManyWithoutDatPhongNestedInput
+  ThanhToan?: Prisma.ThanhToanUpdateManyWithoutDatPhongNestedInput
+  TreEmDatPhong?: Prisma.TreEmDatPhongUpdateManyWithoutDatPhongNestedInput
+  VoucherKhachHang?: Prisma.VoucherKhachHangUpdateOneWithoutDatPhongNestedInput
 }
 
 export type DatPhongUncheckedUpdateWithoutNguoiDungInput = {
   id?: Prisma.IntFieldUpdateOperationsInput | number
   ma_phong?: Prisma.IntFieldUpdateOperationsInput | number
+  loai_phong_id?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  ten_loai_phong_snapshot?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  so_luong_phong_dat?: Prisma.IntFieldUpdateOperationsInput | number
   ngay_den?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   ngay_di?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   so_luong_khach?: Prisma.IntFieldUpdateOperationsInput | number
-  trang_thai?: Prisma.NullableEnumDatPhong_trang_thaiFieldUpdateOperationsInput | $Enums.DatPhong_trang_thai | null
+  so_nguoi_lon?: Prisma.IntFieldUpdateOperationsInput | number
+  so_tre_em?: Prisma.IntFieldUpdateOperationsInput | number
+  so_thu_cung?: Prisma.IntFieldUpdateOperationsInput | number
+  gia_don_vi?: Prisma.NullableDecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tong_tien?: Prisma.NullableDecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tien_phong?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_tre_em?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_thu_cung?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tam_tinh?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  hang_vip_id?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  ten_hang_vip_snapshot?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  ty_le_giam_vip?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tien_giam_vip?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  voucher_id?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  ma_voucher_snapshot?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  tien_giam_voucher?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tong_giam_gia?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  trang_thai?: Prisma.EnumDatPhong_trang_thaiFieldUpdateOperationsInput | $Enums.DatPhong_trang_thai
+  het_han_giu_cho?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  ten_nguoi_dat?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  sdt_nguoi_dat?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  email_nguoi_dat?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  yeu_cau_dac_biet?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  check_in_thuc_te?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  check_out_thuc_te?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  ngay_huy?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  ly_do_huy?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  nguoi_huy_id?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  deletedBy?: Prisma.IntFieldUpdateOperationsInput | number
+  isDeleted?: Prisma.BoolFieldUpdateOperationsInput | boolean
+  deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  BinhLuan?: Prisma.BinhLuanUncheckedUpdateOneWithoutDatPhongNestedInput
+  HoanTien?: Prisma.HoanTienUncheckedUpdateOneWithoutDatPhongNestedInput
+  LichSuHangVip?: Prisma.LichSuHangVipUncheckedUpdateManyWithoutDatPhongNestedInput
+  ThanhToan?: Prisma.ThanhToanUncheckedUpdateManyWithoutDatPhongNestedInput
+  TreEmDatPhong?: Prisma.TreEmDatPhongUncheckedUpdateManyWithoutDatPhongNestedInput
+  VoucherKhachHang?: Prisma.VoucherKhachHangUncheckedUpdateOneWithoutDatPhongNestedInput
+}
+
+export type DatPhongUncheckedUpdateManyWithoutNguoiDungInput = {
+  id?: Prisma.IntFieldUpdateOperationsInput | number
+  ma_phong?: Prisma.IntFieldUpdateOperationsInput | number
+  loai_phong_id?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  ten_loai_phong_snapshot?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  so_luong_phong_dat?: Prisma.IntFieldUpdateOperationsInput | number
+  ngay_den?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  ngay_di?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  so_luong_khach?: Prisma.IntFieldUpdateOperationsInput | number
+  so_nguoi_lon?: Prisma.IntFieldUpdateOperationsInput | number
+  so_tre_em?: Prisma.IntFieldUpdateOperationsInput | number
+  so_thu_cung?: Prisma.IntFieldUpdateOperationsInput | number
+  gia_don_vi?: Prisma.NullableDecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tong_tien?: Prisma.NullableDecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tien_phong?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_tre_em?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_thu_cung?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tam_tinh?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  hang_vip_id?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  ten_hang_vip_snapshot?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  ty_le_giam_vip?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tien_giam_vip?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  voucher_id?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  ma_voucher_snapshot?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  tien_giam_voucher?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tong_giam_gia?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  trang_thai?: Prisma.EnumDatPhong_trang_thaiFieldUpdateOperationsInput | $Enums.DatPhong_trang_thai
+  het_han_giu_cho?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  ten_nguoi_dat?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  sdt_nguoi_dat?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  email_nguoi_dat?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  yeu_cau_dac_biet?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  check_in_thuc_te?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  check_out_thuc_te?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  ngay_huy?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  ly_do_huy?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  nguoi_huy_id?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
   deletedBy?: Prisma.IntFieldUpdateOperationsInput | number
   isDeleted?: Prisma.BoolFieldUpdateOperationsInput | boolean
   deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
@@ -791,13 +4048,142 @@ export type DatPhongUncheckedUpdateWithoutNguoiDungInput = {
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
 }
 
-export type DatPhongUncheckedUpdateManyWithoutNguoiDungInput = {
-  id?: Prisma.IntFieldUpdateOperationsInput | number
-  ma_phong?: Prisma.IntFieldUpdateOperationsInput | number
+export type DatPhongUpdateWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungInput = {
+  ten_loai_phong_snapshot?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  so_luong_phong_dat?: Prisma.IntFieldUpdateOperationsInput | number
   ngay_den?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   ngay_di?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   so_luong_khach?: Prisma.IntFieldUpdateOperationsInput | number
-  trang_thai?: Prisma.NullableEnumDatPhong_trang_thaiFieldUpdateOperationsInput | $Enums.DatPhong_trang_thai | null
+  so_nguoi_lon?: Prisma.IntFieldUpdateOperationsInput | number
+  so_tre_em?: Prisma.IntFieldUpdateOperationsInput | number
+  so_thu_cung?: Prisma.IntFieldUpdateOperationsInput | number
+  gia_don_vi?: Prisma.NullableDecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tong_tien?: Prisma.NullableDecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tien_phong?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_tre_em?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_thu_cung?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tam_tinh?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  ten_hang_vip_snapshot?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  ty_le_giam_vip?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tien_giam_vip?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  ma_voucher_snapshot?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  tien_giam_voucher?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tong_giam_gia?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  trang_thai?: Prisma.EnumDatPhong_trang_thaiFieldUpdateOperationsInput | $Enums.DatPhong_trang_thai
+  het_han_giu_cho?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  ten_nguoi_dat?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  sdt_nguoi_dat?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  email_nguoi_dat?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  yeu_cau_dac_biet?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  check_in_thuc_te?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  check_out_thuc_te?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  ngay_huy?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  ly_do_huy?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  deletedBy?: Prisma.IntFieldUpdateOperationsInput | number
+  isDeleted?: Prisma.BoolFieldUpdateOperationsInput | boolean
+  deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  BinhLuan?: Prisma.BinhLuanUpdateOneWithoutDatPhongNestedInput
+  Phong?: Prisma.PhongUpdateOneRequiredWithoutDatPhongNestedInput
+  NguoiDung?: Prisma.NguoiDungUpdateOneRequiredWithoutDatPhongNestedInput
+  HangVip?: Prisma.HangVipUpdateOneWithoutDatPhongNestedInput
+  LoaiPhong?: Prisma.LoaiPhongUpdateOneWithoutDatPhongNestedInput
+  Voucher?: Prisma.VoucherUpdateOneWithoutDatPhongNestedInput
+  HoanTien?: Prisma.HoanTienUpdateOneWithoutDatPhongNestedInput
+  LichSuHangVip?: Prisma.LichSuHangVipUpdateManyWithoutDatPhongNestedInput
+  ThanhToan?: Prisma.ThanhToanUpdateManyWithoutDatPhongNestedInput
+  TreEmDatPhong?: Prisma.TreEmDatPhongUpdateManyWithoutDatPhongNestedInput
+  VoucherKhachHang?: Prisma.VoucherKhachHangUpdateOneWithoutDatPhongNestedInput
+}
+
+export type DatPhongUncheckedUpdateWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungInput = {
+  id?: Prisma.IntFieldUpdateOperationsInput | number
+  ma_phong?: Prisma.IntFieldUpdateOperationsInput | number
+  loai_phong_id?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  ten_loai_phong_snapshot?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  so_luong_phong_dat?: Prisma.IntFieldUpdateOperationsInput | number
+  ma_nguoi_dat?: Prisma.IntFieldUpdateOperationsInput | number
+  ngay_den?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  ngay_di?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  so_luong_khach?: Prisma.IntFieldUpdateOperationsInput | number
+  so_nguoi_lon?: Prisma.IntFieldUpdateOperationsInput | number
+  so_tre_em?: Prisma.IntFieldUpdateOperationsInput | number
+  so_thu_cung?: Prisma.IntFieldUpdateOperationsInput | number
+  gia_don_vi?: Prisma.NullableDecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tong_tien?: Prisma.NullableDecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tien_phong?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_tre_em?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_thu_cung?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tam_tinh?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  hang_vip_id?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  ten_hang_vip_snapshot?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  ty_le_giam_vip?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tien_giam_vip?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  voucher_id?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  ma_voucher_snapshot?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  tien_giam_voucher?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tong_giam_gia?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  trang_thai?: Prisma.EnumDatPhong_trang_thaiFieldUpdateOperationsInput | $Enums.DatPhong_trang_thai
+  het_han_giu_cho?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  ten_nguoi_dat?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  sdt_nguoi_dat?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  email_nguoi_dat?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  yeu_cau_dac_biet?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  check_in_thuc_te?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  check_out_thuc_te?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  ngay_huy?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  ly_do_huy?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  deletedBy?: Prisma.IntFieldUpdateOperationsInput | number
+  isDeleted?: Prisma.BoolFieldUpdateOperationsInput | boolean
+  deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  BinhLuan?: Prisma.BinhLuanUncheckedUpdateOneWithoutDatPhongNestedInput
+  HoanTien?: Prisma.HoanTienUncheckedUpdateOneWithoutDatPhongNestedInput
+  LichSuHangVip?: Prisma.LichSuHangVipUncheckedUpdateManyWithoutDatPhongNestedInput
+  ThanhToan?: Prisma.ThanhToanUncheckedUpdateManyWithoutDatPhongNestedInput
+  TreEmDatPhong?: Prisma.TreEmDatPhongUncheckedUpdateManyWithoutDatPhongNestedInput
+  VoucherKhachHang?: Prisma.VoucherKhachHangUncheckedUpdateOneWithoutDatPhongNestedInput
+}
+
+export type DatPhongUncheckedUpdateManyWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungInput = {
+  id?: Prisma.IntFieldUpdateOperationsInput | number
+  ma_phong?: Prisma.IntFieldUpdateOperationsInput | number
+  loai_phong_id?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  ten_loai_phong_snapshot?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  so_luong_phong_dat?: Prisma.IntFieldUpdateOperationsInput | number
+  ma_nguoi_dat?: Prisma.IntFieldUpdateOperationsInput | number
+  ngay_den?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  ngay_di?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  so_luong_khach?: Prisma.IntFieldUpdateOperationsInput | number
+  so_nguoi_lon?: Prisma.IntFieldUpdateOperationsInput | number
+  so_tre_em?: Prisma.IntFieldUpdateOperationsInput | number
+  so_thu_cung?: Prisma.IntFieldUpdateOperationsInput | number
+  gia_don_vi?: Prisma.NullableDecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tong_tien?: Prisma.NullableDecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tien_phong?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_tre_em?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_thu_cung?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tam_tinh?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  hang_vip_id?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  ten_hang_vip_snapshot?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  ty_le_giam_vip?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tien_giam_vip?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  voucher_id?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  ma_voucher_snapshot?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  tien_giam_voucher?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tong_giam_gia?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  trang_thai?: Prisma.EnumDatPhong_trang_thaiFieldUpdateOperationsInput | $Enums.DatPhong_trang_thai
+  het_han_giu_cho?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  ten_nguoi_dat?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  sdt_nguoi_dat?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  email_nguoi_dat?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  yeu_cau_dac_biet?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  check_in_thuc_te?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  check_out_thuc_te?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  ngay_huy?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  ly_do_huy?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   deletedBy?: Prisma.IntFieldUpdateOperationsInput | number
   isDeleted?: Prisma.BoolFieldUpdateOperationsInput | boolean
   deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
@@ -807,11 +4193,41 @@ export type DatPhongUncheckedUpdateManyWithoutNguoiDungInput = {
 
 export type DatPhongCreateManyPhongInput = {
   id?: number
+  loai_phong_id?: number | null
+  ten_loai_phong_snapshot?: string | null
+  so_luong_phong_dat?: number
   ma_nguoi_dat: number
   ngay_den: Date | string
   ngay_di: Date | string
   so_luong_khach: number
-  trang_thai?: $Enums.DatPhong_trang_thai | null
+  so_nguoi_lon?: number
+  so_tre_em?: number
+  so_thu_cung?: number
+  gia_don_vi?: runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tong_tien?: runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tien_phong?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_tre_em?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_thu_cung?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  tam_tinh?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  hang_vip_id?: number | null
+  ten_hang_vip_snapshot?: string | null
+  ty_le_giam_vip?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  tien_giam_vip?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  voucher_id?: number | null
+  ma_voucher_snapshot?: string | null
+  tien_giam_voucher?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  tong_giam_gia?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  trang_thai?: $Enums.DatPhong_trang_thai
+  het_han_giu_cho?: Date | string | null
+  ten_nguoi_dat?: string | null
+  sdt_nguoi_dat?: string | null
+  email_nguoi_dat?: string | null
+  yeu_cau_dac_biet?: string | null
+  check_in_thuc_te?: Date | string | null
+  check_out_thuc_te?: Date | string | null
+  ngay_huy?: Date | string | null
+  ly_do_huy?: string | null
+  nguoi_huy_id?: number | null
   deletedBy?: number
   isDeleted?: boolean
   deletedAt?: Date | string | null
@@ -820,39 +4236,141 @@ export type DatPhongCreateManyPhongInput = {
 }
 
 export type DatPhongUpdateWithoutPhongInput = {
+  ten_loai_phong_snapshot?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  so_luong_phong_dat?: Prisma.IntFieldUpdateOperationsInput | number
   ngay_den?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   ngay_di?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   so_luong_khach?: Prisma.IntFieldUpdateOperationsInput | number
-  trang_thai?: Prisma.NullableEnumDatPhong_trang_thaiFieldUpdateOperationsInput | $Enums.DatPhong_trang_thai | null
+  so_nguoi_lon?: Prisma.IntFieldUpdateOperationsInput | number
+  so_tre_em?: Prisma.IntFieldUpdateOperationsInput | number
+  so_thu_cung?: Prisma.IntFieldUpdateOperationsInput | number
+  gia_don_vi?: Prisma.NullableDecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tong_tien?: Prisma.NullableDecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tien_phong?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_tre_em?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_thu_cung?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tam_tinh?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  ten_hang_vip_snapshot?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  ty_le_giam_vip?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tien_giam_vip?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  ma_voucher_snapshot?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  tien_giam_voucher?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tong_giam_gia?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  trang_thai?: Prisma.EnumDatPhong_trang_thaiFieldUpdateOperationsInput | $Enums.DatPhong_trang_thai
+  het_han_giu_cho?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  ten_nguoi_dat?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  sdt_nguoi_dat?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  email_nguoi_dat?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  yeu_cau_dac_biet?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  check_in_thuc_te?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  check_out_thuc_te?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  ngay_huy?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  ly_do_huy?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   deletedBy?: Prisma.IntFieldUpdateOperationsInput | number
   isDeleted?: Prisma.BoolFieldUpdateOperationsInput | boolean
   deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  BinhLuan?: Prisma.BinhLuanUpdateOneWithoutDatPhongNestedInput
   NguoiDung?: Prisma.NguoiDungUpdateOneRequiredWithoutDatPhongNestedInput
+  HangVip?: Prisma.HangVipUpdateOneWithoutDatPhongNestedInput
+  LoaiPhong?: Prisma.LoaiPhongUpdateOneWithoutDatPhongNestedInput
+  NguoiDung_DatPhong_nguoi_huy_idToNguoiDung?: Prisma.NguoiDungUpdateOneWithoutDatPhong_DatPhong_nguoi_huy_idToNguoiDungNestedInput
+  Voucher?: Prisma.VoucherUpdateOneWithoutDatPhongNestedInput
+  HoanTien?: Prisma.HoanTienUpdateOneWithoutDatPhongNestedInput
+  LichSuHangVip?: Prisma.LichSuHangVipUpdateManyWithoutDatPhongNestedInput
+  ThanhToan?: Prisma.ThanhToanUpdateManyWithoutDatPhongNestedInput
+  TreEmDatPhong?: Prisma.TreEmDatPhongUpdateManyWithoutDatPhongNestedInput
+  VoucherKhachHang?: Prisma.VoucherKhachHangUpdateOneWithoutDatPhongNestedInput
 }
 
 export type DatPhongUncheckedUpdateWithoutPhongInput = {
   id?: Prisma.IntFieldUpdateOperationsInput | number
+  loai_phong_id?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  ten_loai_phong_snapshot?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  so_luong_phong_dat?: Prisma.IntFieldUpdateOperationsInput | number
   ma_nguoi_dat?: Prisma.IntFieldUpdateOperationsInput | number
   ngay_den?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   ngay_di?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   so_luong_khach?: Prisma.IntFieldUpdateOperationsInput | number
-  trang_thai?: Prisma.NullableEnumDatPhong_trang_thaiFieldUpdateOperationsInput | $Enums.DatPhong_trang_thai | null
+  so_nguoi_lon?: Prisma.IntFieldUpdateOperationsInput | number
+  so_tre_em?: Prisma.IntFieldUpdateOperationsInput | number
+  so_thu_cung?: Prisma.IntFieldUpdateOperationsInput | number
+  gia_don_vi?: Prisma.NullableDecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tong_tien?: Prisma.NullableDecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tien_phong?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_tre_em?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_thu_cung?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tam_tinh?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  hang_vip_id?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  ten_hang_vip_snapshot?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  ty_le_giam_vip?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tien_giam_vip?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  voucher_id?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  ma_voucher_snapshot?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  tien_giam_voucher?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tong_giam_gia?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  trang_thai?: Prisma.EnumDatPhong_trang_thaiFieldUpdateOperationsInput | $Enums.DatPhong_trang_thai
+  het_han_giu_cho?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  ten_nguoi_dat?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  sdt_nguoi_dat?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  email_nguoi_dat?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  yeu_cau_dac_biet?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  check_in_thuc_te?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  check_out_thuc_te?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  ngay_huy?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  ly_do_huy?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  nguoi_huy_id?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
   deletedBy?: Prisma.IntFieldUpdateOperationsInput | number
   isDeleted?: Prisma.BoolFieldUpdateOperationsInput | boolean
   deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  BinhLuan?: Prisma.BinhLuanUncheckedUpdateOneWithoutDatPhongNestedInput
+  HoanTien?: Prisma.HoanTienUncheckedUpdateOneWithoutDatPhongNestedInput
+  LichSuHangVip?: Prisma.LichSuHangVipUncheckedUpdateManyWithoutDatPhongNestedInput
+  ThanhToan?: Prisma.ThanhToanUncheckedUpdateManyWithoutDatPhongNestedInput
+  TreEmDatPhong?: Prisma.TreEmDatPhongUncheckedUpdateManyWithoutDatPhongNestedInput
+  VoucherKhachHang?: Prisma.VoucherKhachHangUncheckedUpdateOneWithoutDatPhongNestedInput
 }
 
 export type DatPhongUncheckedUpdateManyWithoutPhongInput = {
   id?: Prisma.IntFieldUpdateOperationsInput | number
+  loai_phong_id?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  ten_loai_phong_snapshot?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  so_luong_phong_dat?: Prisma.IntFieldUpdateOperationsInput | number
   ma_nguoi_dat?: Prisma.IntFieldUpdateOperationsInput | number
   ngay_den?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   ngay_di?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   so_luong_khach?: Prisma.IntFieldUpdateOperationsInput | number
-  trang_thai?: Prisma.NullableEnumDatPhong_trang_thaiFieldUpdateOperationsInput | $Enums.DatPhong_trang_thai | null
+  so_nguoi_lon?: Prisma.IntFieldUpdateOperationsInput | number
+  so_tre_em?: Prisma.IntFieldUpdateOperationsInput | number
+  so_thu_cung?: Prisma.IntFieldUpdateOperationsInput | number
+  gia_don_vi?: Prisma.NullableDecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tong_tien?: Prisma.NullableDecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tien_phong?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_tre_em?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_thu_cung?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tam_tinh?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  hang_vip_id?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  ten_hang_vip_snapshot?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  ty_le_giam_vip?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tien_giam_vip?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  voucher_id?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  ma_voucher_snapshot?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  tien_giam_voucher?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tong_giam_gia?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  trang_thai?: Prisma.EnumDatPhong_trang_thaiFieldUpdateOperationsInput | $Enums.DatPhong_trang_thai
+  het_han_giu_cho?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  ten_nguoi_dat?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  sdt_nguoi_dat?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  email_nguoi_dat?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  yeu_cau_dac_biet?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  check_in_thuc_te?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  check_out_thuc_te?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  ngay_huy?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  ly_do_huy?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  nguoi_huy_id?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
   deletedBy?: Prisma.IntFieldUpdateOperationsInput | number
   isDeleted?: Prisma.BoolFieldUpdateOperationsInput | boolean
   deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
@@ -860,23 +4378,672 @@ export type DatPhongUncheckedUpdateManyWithoutPhongInput = {
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
 }
 
+export type DatPhongCreateManyHangVipInput = {
+  id?: number
+  ma_phong: number
+  loai_phong_id?: number | null
+  ten_loai_phong_snapshot?: string | null
+  so_luong_phong_dat?: number
+  ma_nguoi_dat: number
+  ngay_den: Date | string
+  ngay_di: Date | string
+  so_luong_khach: number
+  so_nguoi_lon?: number
+  so_tre_em?: number
+  so_thu_cung?: number
+  gia_don_vi?: runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tong_tien?: runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tien_phong?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_tre_em?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_thu_cung?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  tam_tinh?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  ten_hang_vip_snapshot?: string | null
+  ty_le_giam_vip?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  tien_giam_vip?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  voucher_id?: number | null
+  ma_voucher_snapshot?: string | null
+  tien_giam_voucher?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  tong_giam_gia?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  trang_thai?: $Enums.DatPhong_trang_thai
+  het_han_giu_cho?: Date | string | null
+  ten_nguoi_dat?: string | null
+  sdt_nguoi_dat?: string | null
+  email_nguoi_dat?: string | null
+  yeu_cau_dac_biet?: string | null
+  check_in_thuc_te?: Date | string | null
+  check_out_thuc_te?: Date | string | null
+  ngay_huy?: Date | string | null
+  ly_do_huy?: string | null
+  nguoi_huy_id?: number | null
+  deletedBy?: number
+  isDeleted?: boolean
+  deletedAt?: Date | string | null
+  createdAt?: Date | string
+  updatedAt?: Date | string
+}
+
+export type DatPhongUpdateWithoutHangVipInput = {
+  ten_loai_phong_snapshot?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  so_luong_phong_dat?: Prisma.IntFieldUpdateOperationsInput | number
+  ngay_den?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  ngay_di?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  so_luong_khach?: Prisma.IntFieldUpdateOperationsInput | number
+  so_nguoi_lon?: Prisma.IntFieldUpdateOperationsInput | number
+  so_tre_em?: Prisma.IntFieldUpdateOperationsInput | number
+  so_thu_cung?: Prisma.IntFieldUpdateOperationsInput | number
+  gia_don_vi?: Prisma.NullableDecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tong_tien?: Prisma.NullableDecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tien_phong?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_tre_em?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_thu_cung?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tam_tinh?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  ten_hang_vip_snapshot?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  ty_le_giam_vip?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tien_giam_vip?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  ma_voucher_snapshot?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  tien_giam_voucher?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tong_giam_gia?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  trang_thai?: Prisma.EnumDatPhong_trang_thaiFieldUpdateOperationsInput | $Enums.DatPhong_trang_thai
+  het_han_giu_cho?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  ten_nguoi_dat?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  sdt_nguoi_dat?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  email_nguoi_dat?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  yeu_cau_dac_biet?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  check_in_thuc_te?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  check_out_thuc_te?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  ngay_huy?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  ly_do_huy?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  deletedBy?: Prisma.IntFieldUpdateOperationsInput | number
+  isDeleted?: Prisma.BoolFieldUpdateOperationsInput | boolean
+  deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  BinhLuan?: Prisma.BinhLuanUpdateOneWithoutDatPhongNestedInput
+  Phong?: Prisma.PhongUpdateOneRequiredWithoutDatPhongNestedInput
+  NguoiDung?: Prisma.NguoiDungUpdateOneRequiredWithoutDatPhongNestedInput
+  LoaiPhong?: Prisma.LoaiPhongUpdateOneWithoutDatPhongNestedInput
+  NguoiDung_DatPhong_nguoi_huy_idToNguoiDung?: Prisma.NguoiDungUpdateOneWithoutDatPhong_DatPhong_nguoi_huy_idToNguoiDungNestedInput
+  Voucher?: Prisma.VoucherUpdateOneWithoutDatPhongNestedInput
+  HoanTien?: Prisma.HoanTienUpdateOneWithoutDatPhongNestedInput
+  LichSuHangVip?: Prisma.LichSuHangVipUpdateManyWithoutDatPhongNestedInput
+  ThanhToan?: Prisma.ThanhToanUpdateManyWithoutDatPhongNestedInput
+  TreEmDatPhong?: Prisma.TreEmDatPhongUpdateManyWithoutDatPhongNestedInput
+  VoucherKhachHang?: Prisma.VoucherKhachHangUpdateOneWithoutDatPhongNestedInput
+}
+
+export type DatPhongUncheckedUpdateWithoutHangVipInput = {
+  id?: Prisma.IntFieldUpdateOperationsInput | number
+  ma_phong?: Prisma.IntFieldUpdateOperationsInput | number
+  loai_phong_id?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  ten_loai_phong_snapshot?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  so_luong_phong_dat?: Prisma.IntFieldUpdateOperationsInput | number
+  ma_nguoi_dat?: Prisma.IntFieldUpdateOperationsInput | number
+  ngay_den?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  ngay_di?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  so_luong_khach?: Prisma.IntFieldUpdateOperationsInput | number
+  so_nguoi_lon?: Prisma.IntFieldUpdateOperationsInput | number
+  so_tre_em?: Prisma.IntFieldUpdateOperationsInput | number
+  so_thu_cung?: Prisma.IntFieldUpdateOperationsInput | number
+  gia_don_vi?: Prisma.NullableDecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tong_tien?: Prisma.NullableDecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tien_phong?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_tre_em?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_thu_cung?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tam_tinh?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  ten_hang_vip_snapshot?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  ty_le_giam_vip?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tien_giam_vip?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  voucher_id?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  ma_voucher_snapshot?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  tien_giam_voucher?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tong_giam_gia?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  trang_thai?: Prisma.EnumDatPhong_trang_thaiFieldUpdateOperationsInput | $Enums.DatPhong_trang_thai
+  het_han_giu_cho?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  ten_nguoi_dat?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  sdt_nguoi_dat?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  email_nguoi_dat?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  yeu_cau_dac_biet?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  check_in_thuc_te?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  check_out_thuc_te?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  ngay_huy?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  ly_do_huy?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  nguoi_huy_id?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  deletedBy?: Prisma.IntFieldUpdateOperationsInput | number
+  isDeleted?: Prisma.BoolFieldUpdateOperationsInput | boolean
+  deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  BinhLuan?: Prisma.BinhLuanUncheckedUpdateOneWithoutDatPhongNestedInput
+  HoanTien?: Prisma.HoanTienUncheckedUpdateOneWithoutDatPhongNestedInput
+  LichSuHangVip?: Prisma.LichSuHangVipUncheckedUpdateManyWithoutDatPhongNestedInput
+  ThanhToan?: Prisma.ThanhToanUncheckedUpdateManyWithoutDatPhongNestedInput
+  TreEmDatPhong?: Prisma.TreEmDatPhongUncheckedUpdateManyWithoutDatPhongNestedInput
+  VoucherKhachHang?: Prisma.VoucherKhachHangUncheckedUpdateOneWithoutDatPhongNestedInput
+}
+
+export type DatPhongUncheckedUpdateManyWithoutHangVipInput = {
+  id?: Prisma.IntFieldUpdateOperationsInput | number
+  ma_phong?: Prisma.IntFieldUpdateOperationsInput | number
+  loai_phong_id?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  ten_loai_phong_snapshot?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  so_luong_phong_dat?: Prisma.IntFieldUpdateOperationsInput | number
+  ma_nguoi_dat?: Prisma.IntFieldUpdateOperationsInput | number
+  ngay_den?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  ngay_di?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  so_luong_khach?: Prisma.IntFieldUpdateOperationsInput | number
+  so_nguoi_lon?: Prisma.IntFieldUpdateOperationsInput | number
+  so_tre_em?: Prisma.IntFieldUpdateOperationsInput | number
+  so_thu_cung?: Prisma.IntFieldUpdateOperationsInput | number
+  gia_don_vi?: Prisma.NullableDecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tong_tien?: Prisma.NullableDecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tien_phong?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_tre_em?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_thu_cung?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tam_tinh?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  ten_hang_vip_snapshot?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  ty_le_giam_vip?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tien_giam_vip?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  voucher_id?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  ma_voucher_snapshot?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  tien_giam_voucher?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tong_giam_gia?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  trang_thai?: Prisma.EnumDatPhong_trang_thaiFieldUpdateOperationsInput | $Enums.DatPhong_trang_thai
+  het_han_giu_cho?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  ten_nguoi_dat?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  sdt_nguoi_dat?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  email_nguoi_dat?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  yeu_cau_dac_biet?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  check_in_thuc_te?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  check_out_thuc_te?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  ngay_huy?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  ly_do_huy?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  nguoi_huy_id?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  deletedBy?: Prisma.IntFieldUpdateOperationsInput | number
+  isDeleted?: Prisma.BoolFieldUpdateOperationsInput | boolean
+  deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+}
+
+export type DatPhongCreateManyVoucherInput = {
+  id?: number
+  ma_phong: number
+  loai_phong_id?: number | null
+  ten_loai_phong_snapshot?: string | null
+  so_luong_phong_dat?: number
+  ma_nguoi_dat: number
+  ngay_den: Date | string
+  ngay_di: Date | string
+  so_luong_khach: number
+  so_nguoi_lon?: number
+  so_tre_em?: number
+  so_thu_cung?: number
+  gia_don_vi?: runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tong_tien?: runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tien_phong?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_tre_em?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_thu_cung?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  tam_tinh?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  hang_vip_id?: number | null
+  ten_hang_vip_snapshot?: string | null
+  ty_le_giam_vip?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  tien_giam_vip?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  ma_voucher_snapshot?: string | null
+  tien_giam_voucher?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  tong_giam_gia?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  trang_thai?: $Enums.DatPhong_trang_thai
+  het_han_giu_cho?: Date | string | null
+  ten_nguoi_dat?: string | null
+  sdt_nguoi_dat?: string | null
+  email_nguoi_dat?: string | null
+  yeu_cau_dac_biet?: string | null
+  check_in_thuc_te?: Date | string | null
+  check_out_thuc_te?: Date | string | null
+  ngay_huy?: Date | string | null
+  ly_do_huy?: string | null
+  nguoi_huy_id?: number | null
+  deletedBy?: number
+  isDeleted?: boolean
+  deletedAt?: Date | string | null
+  createdAt?: Date | string
+  updatedAt?: Date | string
+}
+
+export type DatPhongUpdateWithoutVoucherInput = {
+  ten_loai_phong_snapshot?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  so_luong_phong_dat?: Prisma.IntFieldUpdateOperationsInput | number
+  ngay_den?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  ngay_di?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  so_luong_khach?: Prisma.IntFieldUpdateOperationsInput | number
+  so_nguoi_lon?: Prisma.IntFieldUpdateOperationsInput | number
+  so_tre_em?: Prisma.IntFieldUpdateOperationsInput | number
+  so_thu_cung?: Prisma.IntFieldUpdateOperationsInput | number
+  gia_don_vi?: Prisma.NullableDecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tong_tien?: Prisma.NullableDecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tien_phong?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_tre_em?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_thu_cung?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tam_tinh?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  ten_hang_vip_snapshot?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  ty_le_giam_vip?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tien_giam_vip?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  ma_voucher_snapshot?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  tien_giam_voucher?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tong_giam_gia?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  trang_thai?: Prisma.EnumDatPhong_trang_thaiFieldUpdateOperationsInput | $Enums.DatPhong_trang_thai
+  het_han_giu_cho?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  ten_nguoi_dat?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  sdt_nguoi_dat?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  email_nguoi_dat?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  yeu_cau_dac_biet?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  check_in_thuc_te?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  check_out_thuc_te?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  ngay_huy?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  ly_do_huy?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  deletedBy?: Prisma.IntFieldUpdateOperationsInput | number
+  isDeleted?: Prisma.BoolFieldUpdateOperationsInput | boolean
+  deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  BinhLuan?: Prisma.BinhLuanUpdateOneWithoutDatPhongNestedInput
+  Phong?: Prisma.PhongUpdateOneRequiredWithoutDatPhongNestedInput
+  NguoiDung?: Prisma.NguoiDungUpdateOneRequiredWithoutDatPhongNestedInput
+  HangVip?: Prisma.HangVipUpdateOneWithoutDatPhongNestedInput
+  LoaiPhong?: Prisma.LoaiPhongUpdateOneWithoutDatPhongNestedInput
+  NguoiDung_DatPhong_nguoi_huy_idToNguoiDung?: Prisma.NguoiDungUpdateOneWithoutDatPhong_DatPhong_nguoi_huy_idToNguoiDungNestedInput
+  HoanTien?: Prisma.HoanTienUpdateOneWithoutDatPhongNestedInput
+  LichSuHangVip?: Prisma.LichSuHangVipUpdateManyWithoutDatPhongNestedInput
+  ThanhToan?: Prisma.ThanhToanUpdateManyWithoutDatPhongNestedInput
+  TreEmDatPhong?: Prisma.TreEmDatPhongUpdateManyWithoutDatPhongNestedInput
+  VoucherKhachHang?: Prisma.VoucherKhachHangUpdateOneWithoutDatPhongNestedInput
+}
+
+export type DatPhongUncheckedUpdateWithoutVoucherInput = {
+  id?: Prisma.IntFieldUpdateOperationsInput | number
+  ma_phong?: Prisma.IntFieldUpdateOperationsInput | number
+  loai_phong_id?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  ten_loai_phong_snapshot?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  so_luong_phong_dat?: Prisma.IntFieldUpdateOperationsInput | number
+  ma_nguoi_dat?: Prisma.IntFieldUpdateOperationsInput | number
+  ngay_den?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  ngay_di?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  so_luong_khach?: Prisma.IntFieldUpdateOperationsInput | number
+  so_nguoi_lon?: Prisma.IntFieldUpdateOperationsInput | number
+  so_tre_em?: Prisma.IntFieldUpdateOperationsInput | number
+  so_thu_cung?: Prisma.IntFieldUpdateOperationsInput | number
+  gia_don_vi?: Prisma.NullableDecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tong_tien?: Prisma.NullableDecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tien_phong?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_tre_em?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_thu_cung?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tam_tinh?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  hang_vip_id?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  ten_hang_vip_snapshot?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  ty_le_giam_vip?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tien_giam_vip?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  ma_voucher_snapshot?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  tien_giam_voucher?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tong_giam_gia?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  trang_thai?: Prisma.EnumDatPhong_trang_thaiFieldUpdateOperationsInput | $Enums.DatPhong_trang_thai
+  het_han_giu_cho?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  ten_nguoi_dat?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  sdt_nguoi_dat?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  email_nguoi_dat?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  yeu_cau_dac_biet?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  check_in_thuc_te?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  check_out_thuc_te?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  ngay_huy?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  ly_do_huy?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  nguoi_huy_id?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  deletedBy?: Prisma.IntFieldUpdateOperationsInput | number
+  isDeleted?: Prisma.BoolFieldUpdateOperationsInput | boolean
+  deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  BinhLuan?: Prisma.BinhLuanUncheckedUpdateOneWithoutDatPhongNestedInput
+  HoanTien?: Prisma.HoanTienUncheckedUpdateOneWithoutDatPhongNestedInput
+  LichSuHangVip?: Prisma.LichSuHangVipUncheckedUpdateManyWithoutDatPhongNestedInput
+  ThanhToan?: Prisma.ThanhToanUncheckedUpdateManyWithoutDatPhongNestedInput
+  TreEmDatPhong?: Prisma.TreEmDatPhongUncheckedUpdateManyWithoutDatPhongNestedInput
+  VoucherKhachHang?: Prisma.VoucherKhachHangUncheckedUpdateOneWithoutDatPhongNestedInput
+}
+
+export type DatPhongUncheckedUpdateManyWithoutVoucherInput = {
+  id?: Prisma.IntFieldUpdateOperationsInput | number
+  ma_phong?: Prisma.IntFieldUpdateOperationsInput | number
+  loai_phong_id?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  ten_loai_phong_snapshot?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  so_luong_phong_dat?: Prisma.IntFieldUpdateOperationsInput | number
+  ma_nguoi_dat?: Prisma.IntFieldUpdateOperationsInput | number
+  ngay_den?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  ngay_di?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  so_luong_khach?: Prisma.IntFieldUpdateOperationsInput | number
+  so_nguoi_lon?: Prisma.IntFieldUpdateOperationsInput | number
+  so_tre_em?: Prisma.IntFieldUpdateOperationsInput | number
+  so_thu_cung?: Prisma.IntFieldUpdateOperationsInput | number
+  gia_don_vi?: Prisma.NullableDecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tong_tien?: Prisma.NullableDecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tien_phong?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_tre_em?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_thu_cung?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tam_tinh?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  hang_vip_id?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  ten_hang_vip_snapshot?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  ty_le_giam_vip?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tien_giam_vip?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  ma_voucher_snapshot?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  tien_giam_voucher?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tong_giam_gia?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  trang_thai?: Prisma.EnumDatPhong_trang_thaiFieldUpdateOperationsInput | $Enums.DatPhong_trang_thai
+  het_han_giu_cho?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  ten_nguoi_dat?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  sdt_nguoi_dat?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  email_nguoi_dat?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  yeu_cau_dac_biet?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  check_in_thuc_te?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  check_out_thuc_te?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  ngay_huy?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  ly_do_huy?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  nguoi_huy_id?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  deletedBy?: Prisma.IntFieldUpdateOperationsInput | number
+  isDeleted?: Prisma.BoolFieldUpdateOperationsInput | boolean
+  deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+}
+
+export type DatPhongCreateManyLoaiPhongInput = {
+  id?: number
+  ma_phong: number
+  ten_loai_phong_snapshot?: string | null
+  so_luong_phong_dat?: number
+  ma_nguoi_dat: number
+  ngay_den: Date | string
+  ngay_di: Date | string
+  so_luong_khach: number
+  so_nguoi_lon?: number
+  so_tre_em?: number
+  so_thu_cung?: number
+  gia_don_vi?: runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tong_tien?: runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tien_phong?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_tre_em?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_thu_cung?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  tam_tinh?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  hang_vip_id?: number | null
+  ten_hang_vip_snapshot?: string | null
+  ty_le_giam_vip?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  tien_giam_vip?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  voucher_id?: number | null
+  ma_voucher_snapshot?: string | null
+  tien_giam_voucher?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  tong_giam_gia?: runtime.Decimal | runtime.DecimalJsLike | number | string
+  trang_thai?: $Enums.DatPhong_trang_thai
+  het_han_giu_cho?: Date | string | null
+  ten_nguoi_dat?: string | null
+  sdt_nguoi_dat?: string | null
+  email_nguoi_dat?: string | null
+  yeu_cau_dac_biet?: string | null
+  check_in_thuc_te?: Date | string | null
+  check_out_thuc_te?: Date | string | null
+  ngay_huy?: Date | string | null
+  ly_do_huy?: string | null
+  nguoi_huy_id?: number | null
+  deletedBy?: number
+  isDeleted?: boolean
+  deletedAt?: Date | string | null
+  createdAt?: Date | string
+  updatedAt?: Date | string
+}
+
+export type DatPhongUpdateWithoutLoaiPhongInput = {
+  ten_loai_phong_snapshot?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  so_luong_phong_dat?: Prisma.IntFieldUpdateOperationsInput | number
+  ngay_den?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  ngay_di?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  so_luong_khach?: Prisma.IntFieldUpdateOperationsInput | number
+  so_nguoi_lon?: Prisma.IntFieldUpdateOperationsInput | number
+  so_tre_em?: Prisma.IntFieldUpdateOperationsInput | number
+  so_thu_cung?: Prisma.IntFieldUpdateOperationsInput | number
+  gia_don_vi?: Prisma.NullableDecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tong_tien?: Prisma.NullableDecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tien_phong?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_tre_em?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_thu_cung?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tam_tinh?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  ten_hang_vip_snapshot?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  ty_le_giam_vip?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tien_giam_vip?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  ma_voucher_snapshot?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  tien_giam_voucher?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tong_giam_gia?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  trang_thai?: Prisma.EnumDatPhong_trang_thaiFieldUpdateOperationsInput | $Enums.DatPhong_trang_thai
+  het_han_giu_cho?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  ten_nguoi_dat?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  sdt_nguoi_dat?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  email_nguoi_dat?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  yeu_cau_dac_biet?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  check_in_thuc_te?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  check_out_thuc_te?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  ngay_huy?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  ly_do_huy?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  deletedBy?: Prisma.IntFieldUpdateOperationsInput | number
+  isDeleted?: Prisma.BoolFieldUpdateOperationsInput | boolean
+  deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  BinhLuan?: Prisma.BinhLuanUpdateOneWithoutDatPhongNestedInput
+  Phong?: Prisma.PhongUpdateOneRequiredWithoutDatPhongNestedInput
+  NguoiDung?: Prisma.NguoiDungUpdateOneRequiredWithoutDatPhongNestedInput
+  HangVip?: Prisma.HangVipUpdateOneWithoutDatPhongNestedInput
+  NguoiDung_DatPhong_nguoi_huy_idToNguoiDung?: Prisma.NguoiDungUpdateOneWithoutDatPhong_DatPhong_nguoi_huy_idToNguoiDungNestedInput
+  Voucher?: Prisma.VoucherUpdateOneWithoutDatPhongNestedInput
+  HoanTien?: Prisma.HoanTienUpdateOneWithoutDatPhongNestedInput
+  LichSuHangVip?: Prisma.LichSuHangVipUpdateManyWithoutDatPhongNestedInput
+  ThanhToan?: Prisma.ThanhToanUpdateManyWithoutDatPhongNestedInput
+  TreEmDatPhong?: Prisma.TreEmDatPhongUpdateManyWithoutDatPhongNestedInput
+  VoucherKhachHang?: Prisma.VoucherKhachHangUpdateOneWithoutDatPhongNestedInput
+}
+
+export type DatPhongUncheckedUpdateWithoutLoaiPhongInput = {
+  id?: Prisma.IntFieldUpdateOperationsInput | number
+  ma_phong?: Prisma.IntFieldUpdateOperationsInput | number
+  ten_loai_phong_snapshot?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  so_luong_phong_dat?: Prisma.IntFieldUpdateOperationsInput | number
+  ma_nguoi_dat?: Prisma.IntFieldUpdateOperationsInput | number
+  ngay_den?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  ngay_di?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  so_luong_khach?: Prisma.IntFieldUpdateOperationsInput | number
+  so_nguoi_lon?: Prisma.IntFieldUpdateOperationsInput | number
+  so_tre_em?: Prisma.IntFieldUpdateOperationsInput | number
+  so_thu_cung?: Prisma.IntFieldUpdateOperationsInput | number
+  gia_don_vi?: Prisma.NullableDecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tong_tien?: Prisma.NullableDecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tien_phong?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_tre_em?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_thu_cung?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tam_tinh?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  hang_vip_id?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  ten_hang_vip_snapshot?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  ty_le_giam_vip?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tien_giam_vip?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  voucher_id?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  ma_voucher_snapshot?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  tien_giam_voucher?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tong_giam_gia?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  trang_thai?: Prisma.EnumDatPhong_trang_thaiFieldUpdateOperationsInput | $Enums.DatPhong_trang_thai
+  het_han_giu_cho?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  ten_nguoi_dat?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  sdt_nguoi_dat?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  email_nguoi_dat?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  yeu_cau_dac_biet?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  check_in_thuc_te?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  check_out_thuc_te?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  ngay_huy?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  ly_do_huy?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  nguoi_huy_id?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  deletedBy?: Prisma.IntFieldUpdateOperationsInput | number
+  isDeleted?: Prisma.BoolFieldUpdateOperationsInput | boolean
+  deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  BinhLuan?: Prisma.BinhLuanUncheckedUpdateOneWithoutDatPhongNestedInput
+  HoanTien?: Prisma.HoanTienUncheckedUpdateOneWithoutDatPhongNestedInput
+  LichSuHangVip?: Prisma.LichSuHangVipUncheckedUpdateManyWithoutDatPhongNestedInput
+  ThanhToan?: Prisma.ThanhToanUncheckedUpdateManyWithoutDatPhongNestedInput
+  TreEmDatPhong?: Prisma.TreEmDatPhongUncheckedUpdateManyWithoutDatPhongNestedInput
+  VoucherKhachHang?: Prisma.VoucherKhachHangUncheckedUpdateOneWithoutDatPhongNestedInput
+}
+
+export type DatPhongUncheckedUpdateManyWithoutLoaiPhongInput = {
+  id?: Prisma.IntFieldUpdateOperationsInput | number
+  ma_phong?: Prisma.IntFieldUpdateOperationsInput | number
+  ten_loai_phong_snapshot?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  so_luong_phong_dat?: Prisma.IntFieldUpdateOperationsInput | number
+  ma_nguoi_dat?: Prisma.IntFieldUpdateOperationsInput | number
+  ngay_den?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  ngay_di?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  so_luong_khach?: Prisma.IntFieldUpdateOperationsInput | number
+  so_nguoi_lon?: Prisma.IntFieldUpdateOperationsInput | number
+  so_tre_em?: Prisma.IntFieldUpdateOperationsInput | number
+  so_thu_cung?: Prisma.IntFieldUpdateOperationsInput | number
+  gia_don_vi?: Prisma.NullableDecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tong_tien?: Prisma.NullableDecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  tien_phong?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_tre_em?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  phu_thu_thu_cung?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tam_tinh?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  hang_vip_id?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  ten_hang_vip_snapshot?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  ty_le_giam_vip?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tien_giam_vip?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  voucher_id?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  ma_voucher_snapshot?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  tien_giam_voucher?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  tong_giam_gia?: Prisma.DecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string
+  trang_thai?: Prisma.EnumDatPhong_trang_thaiFieldUpdateOperationsInput | $Enums.DatPhong_trang_thai
+  het_han_giu_cho?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  ten_nguoi_dat?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  sdt_nguoi_dat?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  email_nguoi_dat?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  yeu_cau_dac_biet?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  check_in_thuc_te?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  check_out_thuc_te?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  ngay_huy?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  ly_do_huy?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  nguoi_huy_id?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  deletedBy?: Prisma.IntFieldUpdateOperationsInput | number
+  isDeleted?: Prisma.BoolFieldUpdateOperationsInput | boolean
+  deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+}
+
+
+/**
+ * Count Type DatPhongCountOutputType
+ */
+
+export type DatPhongCountOutputType = {
+  LichSuHangVip: number
+  ThanhToan: number
+  TreEmDatPhong: number
+}
+
+export type DatPhongCountOutputTypeSelect<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
+  LichSuHangVip?: boolean | DatPhongCountOutputTypeCountLichSuHangVipArgs
+  ThanhToan?: boolean | DatPhongCountOutputTypeCountThanhToanArgs
+  TreEmDatPhong?: boolean | DatPhongCountOutputTypeCountTreEmDatPhongArgs
+}
+
+/**
+ * DatPhongCountOutputType without action
+ */
+export type DatPhongCountOutputTypeDefaultArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
+  /**
+   * Select specific fields to fetch from the DatPhongCountOutputType
+   */
+  select?: Prisma.DatPhongCountOutputTypeSelect<ExtArgs> | null
+}
+
+/**
+ * DatPhongCountOutputType without action
+ */
+export type DatPhongCountOutputTypeCountLichSuHangVipArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
+  where?: Prisma.LichSuHangVipWhereInput
+}
+
+/**
+ * DatPhongCountOutputType without action
+ */
+export type DatPhongCountOutputTypeCountThanhToanArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
+  where?: Prisma.ThanhToanWhereInput
+}
+
+/**
+ * DatPhongCountOutputType without action
+ */
+export type DatPhongCountOutputTypeCountTreEmDatPhongArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
+  where?: Prisma.TreEmDatPhongWhereInput
+}
 
 
 export type DatPhongSelect<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = runtime.Types.Extensions.GetSelect<{
   id?: boolean
   ma_phong?: boolean
+  loai_phong_id?: boolean
+  ten_loai_phong_snapshot?: boolean
+  so_luong_phong_dat?: boolean
   ma_nguoi_dat?: boolean
   ngay_den?: boolean
   ngay_di?: boolean
   so_luong_khach?: boolean
+  so_nguoi_lon?: boolean
+  so_tre_em?: boolean
+  so_thu_cung?: boolean
+  gia_don_vi?: boolean
+  tong_tien?: boolean
+  tien_phong?: boolean
+  phu_thu_tre_em?: boolean
+  phu_thu_thu_cung?: boolean
+  tam_tinh?: boolean
+  hang_vip_id?: boolean
+  ten_hang_vip_snapshot?: boolean
+  ty_le_giam_vip?: boolean
+  tien_giam_vip?: boolean
+  voucher_id?: boolean
+  ma_voucher_snapshot?: boolean
+  tien_giam_voucher?: boolean
+  tong_giam_gia?: boolean
   trang_thai?: boolean
+  het_han_giu_cho?: boolean
+  ten_nguoi_dat?: boolean
+  sdt_nguoi_dat?: boolean
+  email_nguoi_dat?: boolean
+  yeu_cau_dac_biet?: boolean
+  check_in_thuc_te?: boolean
+  check_out_thuc_te?: boolean
+  ngay_huy?: boolean
+  ly_do_huy?: boolean
+  nguoi_huy_id?: boolean
   deletedBy?: boolean
   isDeleted?: boolean
   deletedAt?: boolean
   createdAt?: boolean
   updatedAt?: boolean
+  BinhLuan?: boolean | Prisma.DatPhong$BinhLuanArgs<ExtArgs>
   Phong?: boolean | Prisma.PhongDefaultArgs<ExtArgs>
   NguoiDung?: boolean | Prisma.NguoiDungDefaultArgs<ExtArgs>
+  HangVip?: boolean | Prisma.DatPhong$HangVipArgs<ExtArgs>
+  LoaiPhong?: boolean | Prisma.DatPhong$LoaiPhongArgs<ExtArgs>
+  NguoiDung_DatPhong_nguoi_huy_idToNguoiDung?: boolean | Prisma.DatPhong$NguoiDung_DatPhong_nguoi_huy_idToNguoiDungArgs<ExtArgs>
+  Voucher?: boolean | Prisma.DatPhong$VoucherArgs<ExtArgs>
+  HoanTien?: boolean | Prisma.DatPhong$HoanTienArgs<ExtArgs>
+  LichSuHangVip?: boolean | Prisma.DatPhong$LichSuHangVipArgs<ExtArgs>
+  ThanhToan?: boolean | Prisma.DatPhong$ThanhToanArgs<ExtArgs>
+  TreEmDatPhong?: boolean | Prisma.DatPhong$TreEmDatPhongArgs<ExtArgs>
+  VoucherKhachHang?: boolean | Prisma.DatPhong$VoucherKhachHangArgs<ExtArgs>
+  _count?: boolean | Prisma.DatPhongCountOutputTypeDefaultArgs<ExtArgs>
 }, ExtArgs["result"]["datPhong"]>
 
 
@@ -884,11 +5051,41 @@ export type DatPhongSelect<ExtArgs extends runtime.Types.Extensions.InternalArgs
 export type DatPhongSelectScalar = {
   id?: boolean
   ma_phong?: boolean
+  loai_phong_id?: boolean
+  ten_loai_phong_snapshot?: boolean
+  so_luong_phong_dat?: boolean
   ma_nguoi_dat?: boolean
   ngay_den?: boolean
   ngay_di?: boolean
   so_luong_khach?: boolean
+  so_nguoi_lon?: boolean
+  so_tre_em?: boolean
+  so_thu_cung?: boolean
+  gia_don_vi?: boolean
+  tong_tien?: boolean
+  tien_phong?: boolean
+  phu_thu_tre_em?: boolean
+  phu_thu_thu_cung?: boolean
+  tam_tinh?: boolean
+  hang_vip_id?: boolean
+  ten_hang_vip_snapshot?: boolean
+  ty_le_giam_vip?: boolean
+  tien_giam_vip?: boolean
+  voucher_id?: boolean
+  ma_voucher_snapshot?: boolean
+  tien_giam_voucher?: boolean
+  tong_giam_gia?: boolean
   trang_thai?: boolean
+  het_han_giu_cho?: boolean
+  ten_nguoi_dat?: boolean
+  sdt_nguoi_dat?: boolean
+  email_nguoi_dat?: boolean
+  yeu_cau_dac_biet?: boolean
+  check_in_thuc_te?: boolean
+  check_out_thuc_te?: boolean
+  ngay_huy?: boolean
+  ly_do_huy?: boolean
+  nguoi_huy_id?: boolean
   deletedBy?: boolean
   isDeleted?: boolean
   deletedAt?: boolean
@@ -896,26 +5093,77 @@ export type DatPhongSelectScalar = {
   updatedAt?: boolean
 }
 
-export type DatPhongOmit<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = runtime.Types.Extensions.GetOmit<"id" | "ma_phong" | "ma_nguoi_dat" | "ngay_den" | "ngay_di" | "so_luong_khach" | "trang_thai" | "deletedBy" | "isDeleted" | "deletedAt" | "createdAt" | "updatedAt", ExtArgs["result"]["datPhong"]>
+export type DatPhongOmit<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = runtime.Types.Extensions.GetOmit<"id" | "ma_phong" | "loai_phong_id" | "ten_loai_phong_snapshot" | "so_luong_phong_dat" | "ma_nguoi_dat" | "ngay_den" | "ngay_di" | "so_luong_khach" | "so_nguoi_lon" | "so_tre_em" | "so_thu_cung" | "gia_don_vi" | "tong_tien" | "tien_phong" | "phu_thu_tre_em" | "phu_thu_thu_cung" | "tam_tinh" | "hang_vip_id" | "ten_hang_vip_snapshot" | "ty_le_giam_vip" | "tien_giam_vip" | "voucher_id" | "ma_voucher_snapshot" | "tien_giam_voucher" | "tong_giam_gia" | "trang_thai" | "het_han_giu_cho" | "ten_nguoi_dat" | "sdt_nguoi_dat" | "email_nguoi_dat" | "yeu_cau_dac_biet" | "check_in_thuc_te" | "check_out_thuc_te" | "ngay_huy" | "ly_do_huy" | "nguoi_huy_id" | "deletedBy" | "isDeleted" | "deletedAt" | "createdAt" | "updatedAt", ExtArgs["result"]["datPhong"]>
 export type DatPhongInclude<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
+  BinhLuan?: boolean | Prisma.DatPhong$BinhLuanArgs<ExtArgs>
   Phong?: boolean | Prisma.PhongDefaultArgs<ExtArgs>
   NguoiDung?: boolean | Prisma.NguoiDungDefaultArgs<ExtArgs>
+  HangVip?: boolean | Prisma.DatPhong$HangVipArgs<ExtArgs>
+  LoaiPhong?: boolean | Prisma.DatPhong$LoaiPhongArgs<ExtArgs>
+  NguoiDung_DatPhong_nguoi_huy_idToNguoiDung?: boolean | Prisma.DatPhong$NguoiDung_DatPhong_nguoi_huy_idToNguoiDungArgs<ExtArgs>
+  Voucher?: boolean | Prisma.DatPhong$VoucherArgs<ExtArgs>
+  HoanTien?: boolean | Prisma.DatPhong$HoanTienArgs<ExtArgs>
+  LichSuHangVip?: boolean | Prisma.DatPhong$LichSuHangVipArgs<ExtArgs>
+  ThanhToan?: boolean | Prisma.DatPhong$ThanhToanArgs<ExtArgs>
+  TreEmDatPhong?: boolean | Prisma.DatPhong$TreEmDatPhongArgs<ExtArgs>
+  VoucherKhachHang?: boolean | Prisma.DatPhong$VoucherKhachHangArgs<ExtArgs>
+  _count?: boolean | Prisma.DatPhongCountOutputTypeDefaultArgs<ExtArgs>
 }
 
 export type $DatPhongPayload<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
   name: "DatPhong"
   objects: {
+    BinhLuan: Prisma.$BinhLuanPayload<ExtArgs> | null
     Phong: Prisma.$PhongPayload<ExtArgs>
     NguoiDung: Prisma.$NguoiDungPayload<ExtArgs>
+    HangVip: Prisma.$HangVipPayload<ExtArgs> | null
+    LoaiPhong: Prisma.$LoaiPhongPayload<ExtArgs> | null
+    NguoiDung_DatPhong_nguoi_huy_idToNguoiDung: Prisma.$NguoiDungPayload<ExtArgs> | null
+    Voucher: Prisma.$VoucherPayload<ExtArgs> | null
+    HoanTien: Prisma.$HoanTienPayload<ExtArgs> | null
+    LichSuHangVip: Prisma.$LichSuHangVipPayload<ExtArgs>[]
+    ThanhToan: Prisma.$ThanhToanPayload<ExtArgs>[]
+    TreEmDatPhong: Prisma.$TreEmDatPhongPayload<ExtArgs>[]
+    VoucherKhachHang: Prisma.$VoucherKhachHangPayload<ExtArgs> | null
   }
   scalars: runtime.Types.Extensions.GetPayloadResult<{
     id: number
     ma_phong: number
+    loai_phong_id: number | null
+    ten_loai_phong_snapshot: string | null
+    so_luong_phong_dat: number
     ma_nguoi_dat: number
     ngay_den: Date
     ngay_di: Date
     so_luong_khach: number
-    trang_thai: $Enums.DatPhong_trang_thai | null
+    so_nguoi_lon: number
+    so_tre_em: number
+    so_thu_cung: number
+    gia_don_vi: runtime.Decimal | null
+    tong_tien: runtime.Decimal | null
+    tien_phong: runtime.Decimal
+    phu_thu_tre_em: runtime.Decimal
+    phu_thu_thu_cung: runtime.Decimal
+    tam_tinh: runtime.Decimal
+    hang_vip_id: number | null
+    ten_hang_vip_snapshot: string | null
+    ty_le_giam_vip: runtime.Decimal
+    tien_giam_vip: runtime.Decimal
+    voucher_id: number | null
+    ma_voucher_snapshot: string | null
+    tien_giam_voucher: runtime.Decimal
+    tong_giam_gia: runtime.Decimal
+    trang_thai: $Enums.DatPhong_trang_thai
+    het_han_giu_cho: Date | null
+    ten_nguoi_dat: string | null
+    sdt_nguoi_dat: string | null
+    email_nguoi_dat: string | null
+    yeu_cau_dac_biet: string | null
+    check_in_thuc_te: Date | null
+    check_out_thuc_te: Date | null
+    ngay_huy: Date | null
+    ly_do_huy: string | null
+    nguoi_huy_id: number | null
     deletedBy: number
     isDeleted: boolean
     deletedAt: Date | null
@@ -1261,8 +5509,18 @@ readonly fields: DatPhongFieldRefs;
  */
 export interface Prisma__DatPhongClient<T, Null = never, ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs, GlobalOmitOptions = {}> extends Prisma.PrismaPromise<T> {
   readonly [Symbol.toStringTag]: "PrismaPromise"
+  BinhLuan<T extends Prisma.DatPhong$BinhLuanArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.DatPhong$BinhLuanArgs<ExtArgs>>): Prisma.Prisma__BinhLuanClient<runtime.Types.Result.GetResult<Prisma.$BinhLuanPayload<ExtArgs>, T, "findUniqueOrThrow", GlobalOmitOptions> | null, null, ExtArgs, GlobalOmitOptions>
   Phong<T extends Prisma.PhongDefaultArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.PhongDefaultArgs<ExtArgs>>): Prisma.Prisma__PhongClient<runtime.Types.Result.GetResult<Prisma.$PhongPayload<ExtArgs>, T, "findUniqueOrThrow", GlobalOmitOptions> | Null, Null, ExtArgs, GlobalOmitOptions>
   NguoiDung<T extends Prisma.NguoiDungDefaultArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.NguoiDungDefaultArgs<ExtArgs>>): Prisma.Prisma__NguoiDungClient<runtime.Types.Result.GetResult<Prisma.$NguoiDungPayload<ExtArgs>, T, "findUniqueOrThrow", GlobalOmitOptions> | Null, Null, ExtArgs, GlobalOmitOptions>
+  HangVip<T extends Prisma.DatPhong$HangVipArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.DatPhong$HangVipArgs<ExtArgs>>): Prisma.Prisma__HangVipClient<runtime.Types.Result.GetResult<Prisma.$HangVipPayload<ExtArgs>, T, "findUniqueOrThrow", GlobalOmitOptions> | null, null, ExtArgs, GlobalOmitOptions>
+  LoaiPhong<T extends Prisma.DatPhong$LoaiPhongArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.DatPhong$LoaiPhongArgs<ExtArgs>>): Prisma.Prisma__LoaiPhongClient<runtime.Types.Result.GetResult<Prisma.$LoaiPhongPayload<ExtArgs>, T, "findUniqueOrThrow", GlobalOmitOptions> | null, null, ExtArgs, GlobalOmitOptions>
+  NguoiDung_DatPhong_nguoi_huy_idToNguoiDung<T extends Prisma.DatPhong$NguoiDung_DatPhong_nguoi_huy_idToNguoiDungArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.DatPhong$NguoiDung_DatPhong_nguoi_huy_idToNguoiDungArgs<ExtArgs>>): Prisma.Prisma__NguoiDungClient<runtime.Types.Result.GetResult<Prisma.$NguoiDungPayload<ExtArgs>, T, "findUniqueOrThrow", GlobalOmitOptions> | null, null, ExtArgs, GlobalOmitOptions>
+  Voucher<T extends Prisma.DatPhong$VoucherArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.DatPhong$VoucherArgs<ExtArgs>>): Prisma.Prisma__VoucherClient<runtime.Types.Result.GetResult<Prisma.$VoucherPayload<ExtArgs>, T, "findUniqueOrThrow", GlobalOmitOptions> | null, null, ExtArgs, GlobalOmitOptions>
+  HoanTien<T extends Prisma.DatPhong$HoanTienArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.DatPhong$HoanTienArgs<ExtArgs>>): Prisma.Prisma__HoanTienClient<runtime.Types.Result.GetResult<Prisma.$HoanTienPayload<ExtArgs>, T, "findUniqueOrThrow", GlobalOmitOptions> | null, null, ExtArgs, GlobalOmitOptions>
+  LichSuHangVip<T extends Prisma.DatPhong$LichSuHangVipArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.DatPhong$LichSuHangVipArgs<ExtArgs>>): Prisma.PrismaPromise<runtime.Types.Result.GetResult<Prisma.$LichSuHangVipPayload<ExtArgs>, T, "findMany", GlobalOmitOptions> | Null>
+  ThanhToan<T extends Prisma.DatPhong$ThanhToanArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.DatPhong$ThanhToanArgs<ExtArgs>>): Prisma.PrismaPromise<runtime.Types.Result.GetResult<Prisma.$ThanhToanPayload<ExtArgs>, T, "findMany", GlobalOmitOptions> | Null>
+  TreEmDatPhong<T extends Prisma.DatPhong$TreEmDatPhongArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.DatPhong$TreEmDatPhongArgs<ExtArgs>>): Prisma.PrismaPromise<runtime.Types.Result.GetResult<Prisma.$TreEmDatPhongPayload<ExtArgs>, T, "findMany", GlobalOmitOptions> | Null>
+  VoucherKhachHang<T extends Prisma.DatPhong$VoucherKhachHangArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.DatPhong$VoucherKhachHangArgs<ExtArgs>>): Prisma.Prisma__VoucherKhachHangClient<runtime.Types.Result.GetResult<Prisma.$VoucherKhachHangPayload<ExtArgs>, T, "findUniqueOrThrow", GlobalOmitOptions> | null, null, ExtArgs, GlobalOmitOptions>
   /**
    * Attaches callbacks for the resolution and/or rejection of the Promise.
    * @param onfulfilled The callback to execute when the Promise is resolved.
@@ -1294,11 +5552,41 @@ export interface Prisma__DatPhongClient<T, Null = never, ExtArgs extends runtime
 export interface DatPhongFieldRefs {
   readonly id: Prisma.FieldRef<"DatPhong", 'Int'>
   readonly ma_phong: Prisma.FieldRef<"DatPhong", 'Int'>
+  readonly loai_phong_id: Prisma.FieldRef<"DatPhong", 'Int'>
+  readonly ten_loai_phong_snapshot: Prisma.FieldRef<"DatPhong", 'String'>
+  readonly so_luong_phong_dat: Prisma.FieldRef<"DatPhong", 'Int'>
   readonly ma_nguoi_dat: Prisma.FieldRef<"DatPhong", 'Int'>
   readonly ngay_den: Prisma.FieldRef<"DatPhong", 'DateTime'>
   readonly ngay_di: Prisma.FieldRef<"DatPhong", 'DateTime'>
   readonly so_luong_khach: Prisma.FieldRef<"DatPhong", 'Int'>
+  readonly so_nguoi_lon: Prisma.FieldRef<"DatPhong", 'Int'>
+  readonly so_tre_em: Prisma.FieldRef<"DatPhong", 'Int'>
+  readonly so_thu_cung: Prisma.FieldRef<"DatPhong", 'Int'>
+  readonly gia_don_vi: Prisma.FieldRef<"DatPhong", 'Decimal'>
+  readonly tong_tien: Prisma.FieldRef<"DatPhong", 'Decimal'>
+  readonly tien_phong: Prisma.FieldRef<"DatPhong", 'Decimal'>
+  readonly phu_thu_tre_em: Prisma.FieldRef<"DatPhong", 'Decimal'>
+  readonly phu_thu_thu_cung: Prisma.FieldRef<"DatPhong", 'Decimal'>
+  readonly tam_tinh: Prisma.FieldRef<"DatPhong", 'Decimal'>
+  readonly hang_vip_id: Prisma.FieldRef<"DatPhong", 'Int'>
+  readonly ten_hang_vip_snapshot: Prisma.FieldRef<"DatPhong", 'String'>
+  readonly ty_le_giam_vip: Prisma.FieldRef<"DatPhong", 'Decimal'>
+  readonly tien_giam_vip: Prisma.FieldRef<"DatPhong", 'Decimal'>
+  readonly voucher_id: Prisma.FieldRef<"DatPhong", 'Int'>
+  readonly ma_voucher_snapshot: Prisma.FieldRef<"DatPhong", 'String'>
+  readonly tien_giam_voucher: Prisma.FieldRef<"DatPhong", 'Decimal'>
+  readonly tong_giam_gia: Prisma.FieldRef<"DatPhong", 'Decimal'>
   readonly trang_thai: Prisma.FieldRef<"DatPhong", 'DatPhong_trang_thai'>
+  readonly het_han_giu_cho: Prisma.FieldRef<"DatPhong", 'DateTime'>
+  readonly ten_nguoi_dat: Prisma.FieldRef<"DatPhong", 'String'>
+  readonly sdt_nguoi_dat: Prisma.FieldRef<"DatPhong", 'String'>
+  readonly email_nguoi_dat: Prisma.FieldRef<"DatPhong", 'String'>
+  readonly yeu_cau_dac_biet: Prisma.FieldRef<"DatPhong", 'String'>
+  readonly check_in_thuc_te: Prisma.FieldRef<"DatPhong", 'DateTime'>
+  readonly check_out_thuc_te: Prisma.FieldRef<"DatPhong", 'DateTime'>
+  readonly ngay_huy: Prisma.FieldRef<"DatPhong", 'DateTime'>
+  readonly ly_do_huy: Prisma.FieldRef<"DatPhong", 'String'>
+  readonly nguoi_huy_id: Prisma.FieldRef<"DatPhong", 'Int'>
   readonly deletedBy: Prisma.FieldRef<"DatPhong", 'Int'>
   readonly isDeleted: Prisma.FieldRef<"DatPhong", 'Boolean'>
   readonly deletedAt: Prisma.FieldRef<"DatPhong", 'DateTime'>
@@ -1649,6 +5937,211 @@ export type DatPhongDeleteManyArgs<ExtArgs extends runtime.Types.Extensions.Inte
    * Limit how many DatPhongs to delete.
    */
   limit?: number
+}
+
+/**
+ * DatPhong.BinhLuan
+ */
+export type DatPhong$BinhLuanArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
+  /**
+   * Select specific fields to fetch from the BinhLuan
+   */
+  select?: Prisma.BinhLuanSelect<ExtArgs> | null
+  /**
+   * Omit specific fields from the BinhLuan
+   */
+  omit?: Prisma.BinhLuanOmit<ExtArgs> | null
+  /**
+   * Choose, which related nodes to fetch as well
+   */
+  include?: Prisma.BinhLuanInclude<ExtArgs> | null
+  where?: Prisma.BinhLuanWhereInput
+}
+
+/**
+ * DatPhong.HangVip
+ */
+export type DatPhong$HangVipArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
+  /**
+   * Select specific fields to fetch from the HangVip
+   */
+  select?: Prisma.HangVipSelect<ExtArgs> | null
+  /**
+   * Omit specific fields from the HangVip
+   */
+  omit?: Prisma.HangVipOmit<ExtArgs> | null
+  /**
+   * Choose, which related nodes to fetch as well
+   */
+  include?: Prisma.HangVipInclude<ExtArgs> | null
+  where?: Prisma.HangVipWhereInput
+}
+
+/**
+ * DatPhong.LoaiPhong
+ */
+export type DatPhong$LoaiPhongArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
+  /**
+   * Select specific fields to fetch from the LoaiPhong
+   */
+  select?: Prisma.LoaiPhongSelect<ExtArgs> | null
+  /**
+   * Omit specific fields from the LoaiPhong
+   */
+  omit?: Prisma.LoaiPhongOmit<ExtArgs> | null
+  /**
+   * Choose, which related nodes to fetch as well
+   */
+  include?: Prisma.LoaiPhongInclude<ExtArgs> | null
+  where?: Prisma.LoaiPhongWhereInput
+}
+
+/**
+ * DatPhong.NguoiDung_DatPhong_nguoi_huy_idToNguoiDung
+ */
+export type DatPhong$NguoiDung_DatPhong_nguoi_huy_idToNguoiDungArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
+  /**
+   * Select specific fields to fetch from the NguoiDung
+   */
+  select?: Prisma.NguoiDungSelect<ExtArgs> | null
+  /**
+   * Omit specific fields from the NguoiDung
+   */
+  omit?: Prisma.NguoiDungOmit<ExtArgs> | null
+  /**
+   * Choose, which related nodes to fetch as well
+   */
+  include?: Prisma.NguoiDungInclude<ExtArgs> | null
+  where?: Prisma.NguoiDungWhereInput
+}
+
+/**
+ * DatPhong.Voucher
+ */
+export type DatPhong$VoucherArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
+  /**
+   * Select specific fields to fetch from the Voucher
+   */
+  select?: Prisma.VoucherSelect<ExtArgs> | null
+  /**
+   * Omit specific fields from the Voucher
+   */
+  omit?: Prisma.VoucherOmit<ExtArgs> | null
+  /**
+   * Choose, which related nodes to fetch as well
+   */
+  include?: Prisma.VoucherInclude<ExtArgs> | null
+  where?: Prisma.VoucherWhereInput
+}
+
+/**
+ * DatPhong.HoanTien
+ */
+export type DatPhong$HoanTienArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
+  /**
+   * Select specific fields to fetch from the HoanTien
+   */
+  select?: Prisma.HoanTienSelect<ExtArgs> | null
+  /**
+   * Omit specific fields from the HoanTien
+   */
+  omit?: Prisma.HoanTienOmit<ExtArgs> | null
+  /**
+   * Choose, which related nodes to fetch as well
+   */
+  include?: Prisma.HoanTienInclude<ExtArgs> | null
+  where?: Prisma.HoanTienWhereInput
+}
+
+/**
+ * DatPhong.LichSuHangVip
+ */
+export type DatPhong$LichSuHangVipArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
+  /**
+   * Select specific fields to fetch from the LichSuHangVip
+   */
+  select?: Prisma.LichSuHangVipSelect<ExtArgs> | null
+  /**
+   * Omit specific fields from the LichSuHangVip
+   */
+  omit?: Prisma.LichSuHangVipOmit<ExtArgs> | null
+  /**
+   * Choose, which related nodes to fetch as well
+   */
+  include?: Prisma.LichSuHangVipInclude<ExtArgs> | null
+  where?: Prisma.LichSuHangVipWhereInput
+  orderBy?: Prisma.LichSuHangVipOrderByWithRelationInput | Prisma.LichSuHangVipOrderByWithRelationInput[]
+  cursor?: Prisma.LichSuHangVipWhereUniqueInput
+  take?: number
+  skip?: number
+  distinct?: Prisma.LichSuHangVipScalarFieldEnum | Prisma.LichSuHangVipScalarFieldEnum[]
+}
+
+/**
+ * DatPhong.ThanhToan
+ */
+export type DatPhong$ThanhToanArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
+  /**
+   * Select specific fields to fetch from the ThanhToan
+   */
+  select?: Prisma.ThanhToanSelect<ExtArgs> | null
+  /**
+   * Omit specific fields from the ThanhToan
+   */
+  omit?: Prisma.ThanhToanOmit<ExtArgs> | null
+  /**
+   * Choose, which related nodes to fetch as well
+   */
+  include?: Prisma.ThanhToanInclude<ExtArgs> | null
+  where?: Prisma.ThanhToanWhereInput
+  orderBy?: Prisma.ThanhToanOrderByWithRelationInput | Prisma.ThanhToanOrderByWithRelationInput[]
+  cursor?: Prisma.ThanhToanWhereUniqueInput
+  take?: number
+  skip?: number
+  distinct?: Prisma.ThanhToanScalarFieldEnum | Prisma.ThanhToanScalarFieldEnum[]
+}
+
+/**
+ * DatPhong.TreEmDatPhong
+ */
+export type DatPhong$TreEmDatPhongArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
+  /**
+   * Select specific fields to fetch from the TreEmDatPhong
+   */
+  select?: Prisma.TreEmDatPhongSelect<ExtArgs> | null
+  /**
+   * Omit specific fields from the TreEmDatPhong
+   */
+  omit?: Prisma.TreEmDatPhongOmit<ExtArgs> | null
+  /**
+   * Choose, which related nodes to fetch as well
+   */
+  include?: Prisma.TreEmDatPhongInclude<ExtArgs> | null
+  where?: Prisma.TreEmDatPhongWhereInput
+  orderBy?: Prisma.TreEmDatPhongOrderByWithRelationInput | Prisma.TreEmDatPhongOrderByWithRelationInput[]
+  cursor?: Prisma.TreEmDatPhongWhereUniqueInput
+  take?: number
+  skip?: number
+  distinct?: Prisma.TreEmDatPhongScalarFieldEnum | Prisma.TreEmDatPhongScalarFieldEnum[]
+}
+
+/**
+ * DatPhong.VoucherKhachHang
+ */
+export type DatPhong$VoucherKhachHangArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
+  /**
+   * Select specific fields to fetch from the VoucherKhachHang
+   */
+  select?: Prisma.VoucherKhachHangSelect<ExtArgs> | null
+  /**
+   * Omit specific fields from the VoucherKhachHang
+   */
+  omit?: Prisma.VoucherKhachHangOmit<ExtArgs> | null
+  /**
+   * Choose, which related nodes to fetch as well
+   */
+  include?: Prisma.VoucherKhachHangInclude<ExtArgs> | null
+  where?: Prisma.VoucherKhachHangWhereInput
 }
 
 /**

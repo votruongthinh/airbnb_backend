@@ -32,6 +32,7 @@ export type BinhLuanAvgAggregateOutputType = {
   ma_nguoi_binh_luan: number | null
   sao_binh_luan: number | null
   deletedBy: number | null
+  dat_phong_id: number | null
 }
 
 export type BinhLuanSumAggregateOutputType = {
@@ -40,6 +41,7 @@ export type BinhLuanSumAggregateOutputType = {
   ma_nguoi_binh_luan: number | null
   sao_binh_luan: number | null
   deletedBy: number | null
+  dat_phong_id: number | null
 }
 
 export type BinhLuanMinAggregateOutputType = {
@@ -54,6 +56,7 @@ export type BinhLuanMinAggregateOutputType = {
   deletedAt: Date | null
   createdAt: Date | null
   updatedAt: Date | null
+  dat_phong_id: number | null
 }
 
 export type BinhLuanMaxAggregateOutputType = {
@@ -68,6 +71,7 @@ export type BinhLuanMaxAggregateOutputType = {
   deletedAt: Date | null
   createdAt: Date | null
   updatedAt: Date | null
+  dat_phong_id: number | null
 }
 
 export type BinhLuanCountAggregateOutputType = {
@@ -82,6 +86,7 @@ export type BinhLuanCountAggregateOutputType = {
   deletedAt: number
   createdAt: number
   updatedAt: number
+  dat_phong_id: number
   _all: number
 }
 
@@ -92,6 +97,7 @@ export type BinhLuanAvgAggregateInputType = {
   ma_nguoi_binh_luan?: true
   sao_binh_luan?: true
   deletedBy?: true
+  dat_phong_id?: true
 }
 
 export type BinhLuanSumAggregateInputType = {
@@ -100,6 +106,7 @@ export type BinhLuanSumAggregateInputType = {
   ma_nguoi_binh_luan?: true
   sao_binh_luan?: true
   deletedBy?: true
+  dat_phong_id?: true
 }
 
 export type BinhLuanMinAggregateInputType = {
@@ -114,6 +121,7 @@ export type BinhLuanMinAggregateInputType = {
   deletedAt?: true
   createdAt?: true
   updatedAt?: true
+  dat_phong_id?: true
 }
 
 export type BinhLuanMaxAggregateInputType = {
@@ -128,6 +136,7 @@ export type BinhLuanMaxAggregateInputType = {
   deletedAt?: true
   createdAt?: true
   updatedAt?: true
+  dat_phong_id?: true
 }
 
 export type BinhLuanCountAggregateInputType = {
@@ -142,6 +151,7 @@ export type BinhLuanCountAggregateInputType = {
   deletedAt?: true
   createdAt?: true
   updatedAt?: true
+  dat_phong_id?: true
   _all?: true
 }
 
@@ -243,6 +253,7 @@ export type BinhLuanGroupByOutputType = {
   deletedAt: Date | null
   createdAt: Date
   updatedAt: Date
+  dat_phong_id: number | null
   _count: BinhLuanCountAggregateOutputType | null
   _avg: BinhLuanAvgAggregateOutputType | null
   _sum: BinhLuanSumAggregateOutputType | null
@@ -280,8 +291,10 @@ export type BinhLuanWhereInput = {
   deletedAt?: Prisma.DateTimeNullableFilter<"BinhLuan"> | Date | string | null
   createdAt?: Prisma.DateTimeFilter<"BinhLuan"> | Date | string
   updatedAt?: Prisma.DateTimeFilter<"BinhLuan"> | Date | string
+  dat_phong_id?: Prisma.IntNullableFilter<"BinhLuan"> | number | null
   Phong?: Prisma.XOR<Prisma.PhongScalarRelationFilter, Prisma.PhongWhereInput>
   NguoiDung?: Prisma.XOR<Prisma.NguoiDungScalarRelationFilter, Prisma.NguoiDungWhereInput>
+  DatPhong?: Prisma.XOR<Prisma.DatPhongNullableScalarRelationFilter, Prisma.DatPhongWhereInput> | null
 }
 
 export type BinhLuanOrderByWithRelationInput = {
@@ -296,13 +309,16 @@ export type BinhLuanOrderByWithRelationInput = {
   deletedAt?: Prisma.SortOrderInput | Prisma.SortOrder
   createdAt?: Prisma.SortOrder
   updatedAt?: Prisma.SortOrder
+  dat_phong_id?: Prisma.SortOrderInput | Prisma.SortOrder
   Phong?: Prisma.PhongOrderByWithRelationInput
   NguoiDung?: Prisma.NguoiDungOrderByWithRelationInput
+  DatPhong?: Prisma.DatPhongOrderByWithRelationInput
   _relevance?: Prisma.BinhLuanOrderByRelevanceInput
 }
 
 export type BinhLuanWhereUniqueInput = Prisma.AtLeast<{
   id?: number
+  dat_phong_id?: number
   AND?: Prisma.BinhLuanWhereInput | Prisma.BinhLuanWhereInput[]
   OR?: Prisma.BinhLuanWhereInput[]
   NOT?: Prisma.BinhLuanWhereInput | Prisma.BinhLuanWhereInput[]
@@ -318,7 +334,8 @@ export type BinhLuanWhereUniqueInput = Prisma.AtLeast<{
   updatedAt?: Prisma.DateTimeFilter<"BinhLuan"> | Date | string
   Phong?: Prisma.XOR<Prisma.PhongScalarRelationFilter, Prisma.PhongWhereInput>
   NguoiDung?: Prisma.XOR<Prisma.NguoiDungScalarRelationFilter, Prisma.NguoiDungWhereInput>
-}, "id">
+  DatPhong?: Prisma.XOR<Prisma.DatPhongNullableScalarRelationFilter, Prisma.DatPhongWhereInput> | null
+}, "id" | "dat_phong_id">
 
 export type BinhLuanOrderByWithAggregationInput = {
   id?: Prisma.SortOrder
@@ -332,6 +349,7 @@ export type BinhLuanOrderByWithAggregationInput = {
   deletedAt?: Prisma.SortOrderInput | Prisma.SortOrder
   createdAt?: Prisma.SortOrder
   updatedAt?: Prisma.SortOrder
+  dat_phong_id?: Prisma.SortOrderInput | Prisma.SortOrder
   _count?: Prisma.BinhLuanCountOrderByAggregateInput
   _avg?: Prisma.BinhLuanAvgOrderByAggregateInput
   _max?: Prisma.BinhLuanMaxOrderByAggregateInput
@@ -354,6 +372,7 @@ export type BinhLuanScalarWhereWithAggregatesInput = {
   deletedAt?: Prisma.DateTimeNullableWithAggregatesFilter<"BinhLuan"> | Date | string | null
   createdAt?: Prisma.DateTimeWithAggregatesFilter<"BinhLuan"> | Date | string
   updatedAt?: Prisma.DateTimeWithAggregatesFilter<"BinhLuan"> | Date | string
+  dat_phong_id?: Prisma.IntNullableWithAggregatesFilter<"BinhLuan"> | number | null
 }
 
 export type BinhLuanCreateInput = {
@@ -367,6 +386,7 @@ export type BinhLuanCreateInput = {
   updatedAt?: Date | string
   Phong: Prisma.PhongCreateNestedOneWithoutBinhLuanInput
   NguoiDung: Prisma.NguoiDungCreateNestedOneWithoutBinhLuanInput
+  DatPhong?: Prisma.DatPhongCreateNestedOneWithoutBinhLuanInput
 }
 
 export type BinhLuanUncheckedCreateInput = {
@@ -381,6 +401,7 @@ export type BinhLuanUncheckedCreateInput = {
   deletedAt?: Date | string | null
   createdAt?: Date | string
   updatedAt?: Date | string
+  dat_phong_id?: number | null
 }
 
 export type BinhLuanUpdateInput = {
@@ -394,6 +415,7 @@ export type BinhLuanUpdateInput = {
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   Phong?: Prisma.PhongUpdateOneRequiredWithoutBinhLuanNestedInput
   NguoiDung?: Prisma.NguoiDungUpdateOneRequiredWithoutBinhLuanNestedInput
+  DatPhong?: Prisma.DatPhongUpdateOneWithoutBinhLuanNestedInput
 }
 
 export type BinhLuanUncheckedUpdateInput = {
@@ -408,6 +430,7 @@ export type BinhLuanUncheckedUpdateInput = {
   deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  dat_phong_id?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
 }
 
 export type BinhLuanCreateManyInput = {
@@ -422,6 +445,7 @@ export type BinhLuanCreateManyInput = {
   deletedAt?: Date | string | null
   createdAt?: Date | string
   updatedAt?: Date | string
+  dat_phong_id?: number | null
 }
 
 export type BinhLuanUpdateManyMutationInput = {
@@ -447,6 +471,7 @@ export type BinhLuanUncheckedUpdateManyInput = {
   deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  dat_phong_id?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
 }
 
 export type BinhLuanOrderByRelevanceInput = {
@@ -467,6 +492,7 @@ export type BinhLuanCountOrderByAggregateInput = {
   deletedAt?: Prisma.SortOrder
   createdAt?: Prisma.SortOrder
   updatedAt?: Prisma.SortOrder
+  dat_phong_id?: Prisma.SortOrder
 }
 
 export type BinhLuanAvgOrderByAggregateInput = {
@@ -475,6 +501,7 @@ export type BinhLuanAvgOrderByAggregateInput = {
   ma_nguoi_binh_luan?: Prisma.SortOrder
   sao_binh_luan?: Prisma.SortOrder
   deletedBy?: Prisma.SortOrder
+  dat_phong_id?: Prisma.SortOrder
 }
 
 export type BinhLuanMaxOrderByAggregateInput = {
@@ -489,6 +516,7 @@ export type BinhLuanMaxOrderByAggregateInput = {
   deletedAt?: Prisma.SortOrder
   createdAt?: Prisma.SortOrder
   updatedAt?: Prisma.SortOrder
+  dat_phong_id?: Prisma.SortOrder
 }
 
 export type BinhLuanMinOrderByAggregateInput = {
@@ -503,6 +531,7 @@ export type BinhLuanMinOrderByAggregateInput = {
   deletedAt?: Prisma.SortOrder
   createdAt?: Prisma.SortOrder
   updatedAt?: Prisma.SortOrder
+  dat_phong_id?: Prisma.SortOrder
 }
 
 export type BinhLuanSumOrderByAggregateInput = {
@@ -511,6 +540,12 @@ export type BinhLuanSumOrderByAggregateInput = {
   ma_nguoi_binh_luan?: Prisma.SortOrder
   sao_binh_luan?: Prisma.SortOrder
   deletedBy?: Prisma.SortOrder
+  dat_phong_id?: Prisma.SortOrder
+}
+
+export type BinhLuanNullableScalarRelationFilter = {
+  is?: Prisma.BinhLuanWhereInput | null
+  isNot?: Prisma.BinhLuanWhereInput | null
 }
 
 export type BinhLuanListRelationFilter = {
@@ -553,6 +588,38 @@ export type BoolFieldUpdateOperationsInput = {
 
 export type DateTimeFieldUpdateOperationsInput = {
   set?: Date | string
+}
+
+export type BinhLuanCreateNestedOneWithoutDatPhongInput = {
+  create?: Prisma.XOR<Prisma.BinhLuanCreateWithoutDatPhongInput, Prisma.BinhLuanUncheckedCreateWithoutDatPhongInput>
+  connectOrCreate?: Prisma.BinhLuanCreateOrConnectWithoutDatPhongInput
+  connect?: Prisma.BinhLuanWhereUniqueInput
+}
+
+export type BinhLuanUncheckedCreateNestedOneWithoutDatPhongInput = {
+  create?: Prisma.XOR<Prisma.BinhLuanCreateWithoutDatPhongInput, Prisma.BinhLuanUncheckedCreateWithoutDatPhongInput>
+  connectOrCreate?: Prisma.BinhLuanCreateOrConnectWithoutDatPhongInput
+  connect?: Prisma.BinhLuanWhereUniqueInput
+}
+
+export type BinhLuanUpdateOneWithoutDatPhongNestedInput = {
+  create?: Prisma.XOR<Prisma.BinhLuanCreateWithoutDatPhongInput, Prisma.BinhLuanUncheckedCreateWithoutDatPhongInput>
+  connectOrCreate?: Prisma.BinhLuanCreateOrConnectWithoutDatPhongInput
+  upsert?: Prisma.BinhLuanUpsertWithoutDatPhongInput
+  disconnect?: Prisma.BinhLuanWhereInput | boolean
+  delete?: Prisma.BinhLuanWhereInput | boolean
+  connect?: Prisma.BinhLuanWhereUniqueInput
+  update?: Prisma.XOR<Prisma.XOR<Prisma.BinhLuanUpdateToOneWithWhereWithoutDatPhongInput, Prisma.BinhLuanUpdateWithoutDatPhongInput>, Prisma.BinhLuanUncheckedUpdateWithoutDatPhongInput>
+}
+
+export type BinhLuanUncheckedUpdateOneWithoutDatPhongNestedInput = {
+  create?: Prisma.XOR<Prisma.BinhLuanCreateWithoutDatPhongInput, Prisma.BinhLuanUncheckedCreateWithoutDatPhongInput>
+  connectOrCreate?: Prisma.BinhLuanCreateOrConnectWithoutDatPhongInput
+  upsert?: Prisma.BinhLuanUpsertWithoutDatPhongInput
+  disconnect?: Prisma.BinhLuanWhereInput | boolean
+  delete?: Prisma.BinhLuanWhereInput | boolean
+  connect?: Prisma.BinhLuanWhereUniqueInput
+  update?: Prisma.XOR<Prisma.XOR<Prisma.BinhLuanUpdateToOneWithWhereWithoutDatPhongInput, Prisma.BinhLuanUpdateWithoutDatPhongInput>, Prisma.BinhLuanUncheckedUpdateWithoutDatPhongInput>
 }
 
 export type BinhLuanCreateNestedManyWithoutNguoiDungInput = {
@@ -639,6 +706,76 @@ export type BinhLuanUncheckedUpdateManyWithoutPhongNestedInput = {
   deleteMany?: Prisma.BinhLuanScalarWhereInput | Prisma.BinhLuanScalarWhereInput[]
 }
 
+export type BinhLuanCreateWithoutDatPhongInput = {
+  ngay_binh_luan?: Date | string | null
+  noi_dung?: string | null
+  sao_binh_luan?: number | null
+  deletedBy?: number
+  isDeleted?: boolean
+  deletedAt?: Date | string | null
+  createdAt?: Date | string
+  updatedAt?: Date | string
+  Phong: Prisma.PhongCreateNestedOneWithoutBinhLuanInput
+  NguoiDung: Prisma.NguoiDungCreateNestedOneWithoutBinhLuanInput
+}
+
+export type BinhLuanUncheckedCreateWithoutDatPhongInput = {
+  id?: number
+  ma_phong: number
+  ma_nguoi_binh_luan: number
+  ngay_binh_luan?: Date | string | null
+  noi_dung?: string | null
+  sao_binh_luan?: number | null
+  deletedBy?: number
+  isDeleted?: boolean
+  deletedAt?: Date | string | null
+  createdAt?: Date | string
+  updatedAt?: Date | string
+}
+
+export type BinhLuanCreateOrConnectWithoutDatPhongInput = {
+  where: Prisma.BinhLuanWhereUniqueInput
+  create: Prisma.XOR<Prisma.BinhLuanCreateWithoutDatPhongInput, Prisma.BinhLuanUncheckedCreateWithoutDatPhongInput>
+}
+
+export type BinhLuanUpsertWithoutDatPhongInput = {
+  update: Prisma.XOR<Prisma.BinhLuanUpdateWithoutDatPhongInput, Prisma.BinhLuanUncheckedUpdateWithoutDatPhongInput>
+  create: Prisma.XOR<Prisma.BinhLuanCreateWithoutDatPhongInput, Prisma.BinhLuanUncheckedCreateWithoutDatPhongInput>
+  where?: Prisma.BinhLuanWhereInput
+}
+
+export type BinhLuanUpdateToOneWithWhereWithoutDatPhongInput = {
+  where?: Prisma.BinhLuanWhereInput
+  data: Prisma.XOR<Prisma.BinhLuanUpdateWithoutDatPhongInput, Prisma.BinhLuanUncheckedUpdateWithoutDatPhongInput>
+}
+
+export type BinhLuanUpdateWithoutDatPhongInput = {
+  ngay_binh_luan?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  noi_dung?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  sao_binh_luan?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  deletedBy?: Prisma.IntFieldUpdateOperationsInput | number
+  isDeleted?: Prisma.BoolFieldUpdateOperationsInput | boolean
+  deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  Phong?: Prisma.PhongUpdateOneRequiredWithoutBinhLuanNestedInput
+  NguoiDung?: Prisma.NguoiDungUpdateOneRequiredWithoutBinhLuanNestedInput
+}
+
+export type BinhLuanUncheckedUpdateWithoutDatPhongInput = {
+  id?: Prisma.IntFieldUpdateOperationsInput | number
+  ma_phong?: Prisma.IntFieldUpdateOperationsInput | number
+  ma_nguoi_binh_luan?: Prisma.IntFieldUpdateOperationsInput | number
+  ngay_binh_luan?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  noi_dung?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  sao_binh_luan?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
+  deletedBy?: Prisma.IntFieldUpdateOperationsInput | number
+  isDeleted?: Prisma.BoolFieldUpdateOperationsInput | boolean
+  deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+}
+
 export type BinhLuanCreateWithoutNguoiDungInput = {
   ngay_binh_luan?: Date | string | null
   noi_dung?: string | null
@@ -649,6 +786,7 @@ export type BinhLuanCreateWithoutNguoiDungInput = {
   createdAt?: Date | string
   updatedAt?: Date | string
   Phong: Prisma.PhongCreateNestedOneWithoutBinhLuanInput
+  DatPhong?: Prisma.DatPhongCreateNestedOneWithoutBinhLuanInput
 }
 
 export type BinhLuanUncheckedCreateWithoutNguoiDungInput = {
@@ -662,6 +800,7 @@ export type BinhLuanUncheckedCreateWithoutNguoiDungInput = {
   deletedAt?: Date | string | null
   createdAt?: Date | string
   updatedAt?: Date | string
+  dat_phong_id?: number | null
 }
 
 export type BinhLuanCreateOrConnectWithoutNguoiDungInput = {
@@ -705,6 +844,7 @@ export type BinhLuanScalarWhereInput = {
   deletedAt?: Prisma.DateTimeNullableFilter<"BinhLuan"> | Date | string | null
   createdAt?: Prisma.DateTimeFilter<"BinhLuan"> | Date | string
   updatedAt?: Prisma.DateTimeFilter<"BinhLuan"> | Date | string
+  dat_phong_id?: Prisma.IntNullableFilter<"BinhLuan"> | number | null
 }
 
 export type BinhLuanCreateWithoutPhongInput = {
@@ -717,6 +857,7 @@ export type BinhLuanCreateWithoutPhongInput = {
   createdAt?: Date | string
   updatedAt?: Date | string
   NguoiDung: Prisma.NguoiDungCreateNestedOneWithoutBinhLuanInput
+  DatPhong?: Prisma.DatPhongCreateNestedOneWithoutBinhLuanInput
 }
 
 export type BinhLuanUncheckedCreateWithoutPhongInput = {
@@ -730,6 +871,7 @@ export type BinhLuanUncheckedCreateWithoutPhongInput = {
   deletedAt?: Date | string | null
   createdAt?: Date | string
   updatedAt?: Date | string
+  dat_phong_id?: number | null
 }
 
 export type BinhLuanCreateOrConnectWithoutPhongInput = {
@@ -769,6 +911,7 @@ export type BinhLuanCreateManyNguoiDungInput = {
   deletedAt?: Date | string | null
   createdAt?: Date | string
   updatedAt?: Date | string
+  dat_phong_id?: number | null
 }
 
 export type BinhLuanUpdateWithoutNguoiDungInput = {
@@ -781,6 +924,7 @@ export type BinhLuanUpdateWithoutNguoiDungInput = {
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   Phong?: Prisma.PhongUpdateOneRequiredWithoutBinhLuanNestedInput
+  DatPhong?: Prisma.DatPhongUpdateOneWithoutBinhLuanNestedInput
 }
 
 export type BinhLuanUncheckedUpdateWithoutNguoiDungInput = {
@@ -794,6 +938,7 @@ export type BinhLuanUncheckedUpdateWithoutNguoiDungInput = {
   deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  dat_phong_id?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
 }
 
 export type BinhLuanUncheckedUpdateManyWithoutNguoiDungInput = {
@@ -807,6 +952,7 @@ export type BinhLuanUncheckedUpdateManyWithoutNguoiDungInput = {
   deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  dat_phong_id?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
 }
 
 export type BinhLuanCreateManyPhongInput = {
@@ -820,6 +966,7 @@ export type BinhLuanCreateManyPhongInput = {
   deletedAt?: Date | string | null
   createdAt?: Date | string
   updatedAt?: Date | string
+  dat_phong_id?: number | null
 }
 
 export type BinhLuanUpdateWithoutPhongInput = {
@@ -832,6 +979,7 @@ export type BinhLuanUpdateWithoutPhongInput = {
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   NguoiDung?: Prisma.NguoiDungUpdateOneRequiredWithoutBinhLuanNestedInput
+  DatPhong?: Prisma.DatPhongUpdateOneWithoutBinhLuanNestedInput
 }
 
 export type BinhLuanUncheckedUpdateWithoutPhongInput = {
@@ -845,6 +993,7 @@ export type BinhLuanUncheckedUpdateWithoutPhongInput = {
   deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  dat_phong_id?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
 }
 
 export type BinhLuanUncheckedUpdateManyWithoutPhongInput = {
@@ -858,6 +1007,7 @@ export type BinhLuanUncheckedUpdateManyWithoutPhongInput = {
   deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  dat_phong_id?: Prisma.NullableIntFieldUpdateOperationsInput | number | null
 }
 
 
@@ -874,8 +1024,10 @@ export type BinhLuanSelect<ExtArgs extends runtime.Types.Extensions.InternalArgs
   deletedAt?: boolean
   createdAt?: boolean
   updatedAt?: boolean
+  dat_phong_id?: boolean
   Phong?: boolean | Prisma.PhongDefaultArgs<ExtArgs>
   NguoiDung?: boolean | Prisma.NguoiDungDefaultArgs<ExtArgs>
+  DatPhong?: boolean | Prisma.BinhLuan$DatPhongArgs<ExtArgs>
 }, ExtArgs["result"]["binhLuan"]>
 
 
@@ -892,12 +1044,14 @@ export type BinhLuanSelectScalar = {
   deletedAt?: boolean
   createdAt?: boolean
   updatedAt?: boolean
+  dat_phong_id?: boolean
 }
 
-export type BinhLuanOmit<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = runtime.Types.Extensions.GetOmit<"id" | "ma_phong" | "ma_nguoi_binh_luan" | "ngay_binh_luan" | "noi_dung" | "sao_binh_luan" | "deletedBy" | "isDeleted" | "deletedAt" | "createdAt" | "updatedAt", ExtArgs["result"]["binhLuan"]>
+export type BinhLuanOmit<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = runtime.Types.Extensions.GetOmit<"id" | "ma_phong" | "ma_nguoi_binh_luan" | "ngay_binh_luan" | "noi_dung" | "sao_binh_luan" | "deletedBy" | "isDeleted" | "deletedAt" | "createdAt" | "updatedAt" | "dat_phong_id", ExtArgs["result"]["binhLuan"]>
 export type BinhLuanInclude<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
   Phong?: boolean | Prisma.PhongDefaultArgs<ExtArgs>
   NguoiDung?: boolean | Prisma.NguoiDungDefaultArgs<ExtArgs>
+  DatPhong?: boolean | Prisma.BinhLuan$DatPhongArgs<ExtArgs>
 }
 
 export type $BinhLuanPayload<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
@@ -905,6 +1059,7 @@ export type $BinhLuanPayload<ExtArgs extends runtime.Types.Extensions.InternalAr
   objects: {
     Phong: Prisma.$PhongPayload<ExtArgs>
     NguoiDung: Prisma.$NguoiDungPayload<ExtArgs>
+    DatPhong: Prisma.$DatPhongPayload<ExtArgs> | null
   }
   scalars: runtime.Types.Extensions.GetPayloadResult<{
     id: number
@@ -918,6 +1073,7 @@ export type $BinhLuanPayload<ExtArgs extends runtime.Types.Extensions.InternalAr
     deletedAt: Date | null
     createdAt: Date
     updatedAt: Date
+    dat_phong_id: number | null
   }, ExtArgs["result"]["binhLuan"]>
   composites: {}
 }
@@ -1260,6 +1416,7 @@ export interface Prisma__BinhLuanClient<T, Null = never, ExtArgs extends runtime
   readonly [Symbol.toStringTag]: "PrismaPromise"
   Phong<T extends Prisma.PhongDefaultArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.PhongDefaultArgs<ExtArgs>>): Prisma.Prisma__PhongClient<runtime.Types.Result.GetResult<Prisma.$PhongPayload<ExtArgs>, T, "findUniqueOrThrow", GlobalOmitOptions> | Null, Null, ExtArgs, GlobalOmitOptions>
   NguoiDung<T extends Prisma.NguoiDungDefaultArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.NguoiDungDefaultArgs<ExtArgs>>): Prisma.Prisma__NguoiDungClient<runtime.Types.Result.GetResult<Prisma.$NguoiDungPayload<ExtArgs>, T, "findUniqueOrThrow", GlobalOmitOptions> | Null, Null, ExtArgs, GlobalOmitOptions>
+  DatPhong<T extends Prisma.BinhLuan$DatPhongArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.BinhLuan$DatPhongArgs<ExtArgs>>): Prisma.Prisma__DatPhongClient<runtime.Types.Result.GetResult<Prisma.$DatPhongPayload<ExtArgs>, T, "findUniqueOrThrow", GlobalOmitOptions> | null, null, ExtArgs, GlobalOmitOptions>
   /**
    * Attaches callbacks for the resolution and/or rejection of the Promise.
    * @param onfulfilled The callback to execute when the Promise is resolved.
@@ -1300,6 +1457,7 @@ export interface BinhLuanFieldRefs {
   readonly deletedAt: Prisma.FieldRef<"BinhLuan", 'DateTime'>
   readonly createdAt: Prisma.FieldRef<"BinhLuan", 'DateTime'>
   readonly updatedAt: Prisma.FieldRef<"BinhLuan", 'DateTime'>
+  readonly dat_phong_id: Prisma.FieldRef<"BinhLuan", 'Int'>
 }
     
 
@@ -1645,6 +1803,25 @@ export type BinhLuanDeleteManyArgs<ExtArgs extends runtime.Types.Extensions.Inte
    * Limit how many BinhLuans to delete.
    */
   limit?: number
+}
+
+/**
+ * BinhLuan.DatPhong
+ */
+export type BinhLuan$DatPhongArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
+  /**
+   * Select specific fields to fetch from the DatPhong
+   */
+  select?: Prisma.DatPhongSelect<ExtArgs> | null
+  /**
+   * Omit specific fields from the DatPhong
+   */
+  omit?: Prisma.DatPhongOmit<ExtArgs> | null
+  /**
+   * Choose, which related nodes to fetch as well
+   */
+  include?: Prisma.DatPhongInclude<ExtArgs> | null
+  where?: Prisma.DatPhongWhereInput
 }
 
 /**

@@ -29,11 +29,15 @@ export type AggregateViTri = {
 export type ViTriAvgAggregateOutputType = {
   id: number | null
   deletedBy: number | null
+  vi_do_trung_tam: runtime.Decimal | null
+  kinh_do_trung_tam: runtime.Decimal | null
 }
 
 export type ViTriSumAggregateOutputType = {
   id: number | null
   deletedBy: number | null
+  vi_do_trung_tam: runtime.Decimal | null
+  kinh_do_trung_tam: runtime.Decimal | null
 }
 
 export type ViTriMinAggregateOutputType = {
@@ -47,6 +51,8 @@ export type ViTriMinAggregateOutputType = {
   deletedAt: Date | null
   createdAt: Date | null
   updatedAt: Date | null
+  vi_do_trung_tam: runtime.Decimal | null
+  kinh_do_trung_tam: runtime.Decimal | null
 }
 
 export type ViTriMaxAggregateOutputType = {
@@ -60,6 +66,8 @@ export type ViTriMaxAggregateOutputType = {
   deletedAt: Date | null
   createdAt: Date | null
   updatedAt: Date | null
+  vi_do_trung_tam: runtime.Decimal | null
+  kinh_do_trung_tam: runtime.Decimal | null
 }
 
 export type ViTriCountAggregateOutputType = {
@@ -73,6 +81,8 @@ export type ViTriCountAggregateOutputType = {
   deletedAt: number
   createdAt: number
   updatedAt: number
+  vi_do_trung_tam: number
+  kinh_do_trung_tam: number
   _all: number
 }
 
@@ -80,11 +90,15 @@ export type ViTriCountAggregateOutputType = {
 export type ViTriAvgAggregateInputType = {
   id?: true
   deletedBy?: true
+  vi_do_trung_tam?: true
+  kinh_do_trung_tam?: true
 }
 
 export type ViTriSumAggregateInputType = {
   id?: true
   deletedBy?: true
+  vi_do_trung_tam?: true
+  kinh_do_trung_tam?: true
 }
 
 export type ViTriMinAggregateInputType = {
@@ -98,6 +112,8 @@ export type ViTriMinAggregateInputType = {
   deletedAt?: true
   createdAt?: true
   updatedAt?: true
+  vi_do_trung_tam?: true
+  kinh_do_trung_tam?: true
 }
 
 export type ViTriMaxAggregateInputType = {
@@ -111,6 +127,8 @@ export type ViTriMaxAggregateInputType = {
   deletedAt?: true
   createdAt?: true
   updatedAt?: true
+  vi_do_trung_tam?: true
+  kinh_do_trung_tam?: true
 }
 
 export type ViTriCountAggregateInputType = {
@@ -124,6 +142,8 @@ export type ViTriCountAggregateInputType = {
   deletedAt?: true
   createdAt?: true
   updatedAt?: true
+  vi_do_trung_tam?: true
+  kinh_do_trung_tam?: true
   _all?: true
 }
 
@@ -224,6 +244,8 @@ export type ViTriGroupByOutputType = {
   deletedAt: Date | null
   createdAt: Date
   updatedAt: Date
+  vi_do_trung_tam: runtime.Decimal | null
+  kinh_do_trung_tam: runtime.Decimal | null
   _count: ViTriCountAggregateOutputType | null
   _avg: ViTriAvgAggregateOutputType | null
   _sum: ViTriSumAggregateOutputType | null
@@ -260,7 +282,10 @@ export type ViTriWhereInput = {
   deletedAt?: Prisma.DateTimeNullableFilter<"ViTri"> | Date | string | null
   createdAt?: Prisma.DateTimeFilter<"ViTri"> | Date | string
   updatedAt?: Prisma.DateTimeFilter<"ViTri"> | Date | string
+  vi_do_trung_tam?: Prisma.DecimalNullableFilter<"ViTri"> | runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  kinh_do_trung_tam?: Prisma.DecimalNullableFilter<"ViTri"> | runtime.Decimal | runtime.DecimalJsLike | number | string | null
   Phong?: Prisma.PhongListRelationFilter
+  Voucher?: Prisma.VoucherListRelationFilter
 }
 
 export type ViTriOrderByWithRelationInput = {
@@ -274,7 +299,10 @@ export type ViTriOrderByWithRelationInput = {
   deletedAt?: Prisma.SortOrderInput | Prisma.SortOrder
   createdAt?: Prisma.SortOrder
   updatedAt?: Prisma.SortOrder
+  vi_do_trung_tam?: Prisma.SortOrderInput | Prisma.SortOrder
+  kinh_do_trung_tam?: Prisma.SortOrderInput | Prisma.SortOrder
   Phong?: Prisma.PhongOrderByRelationAggregateInput
+  Voucher?: Prisma.VoucherOrderByRelationAggregateInput
   _relevance?: Prisma.ViTriOrderByRelevanceInput
 }
 
@@ -292,7 +320,10 @@ export type ViTriWhereUniqueInput = Prisma.AtLeast<{
   deletedAt?: Prisma.DateTimeNullableFilter<"ViTri"> | Date | string | null
   createdAt?: Prisma.DateTimeFilter<"ViTri"> | Date | string
   updatedAt?: Prisma.DateTimeFilter<"ViTri"> | Date | string
+  vi_do_trung_tam?: Prisma.DecimalNullableFilter<"ViTri"> | runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  kinh_do_trung_tam?: Prisma.DecimalNullableFilter<"ViTri"> | runtime.Decimal | runtime.DecimalJsLike | number | string | null
   Phong?: Prisma.PhongListRelationFilter
+  Voucher?: Prisma.VoucherListRelationFilter
 }, "id">
 
 export type ViTriOrderByWithAggregationInput = {
@@ -306,6 +337,8 @@ export type ViTriOrderByWithAggregationInput = {
   deletedAt?: Prisma.SortOrderInput | Prisma.SortOrder
   createdAt?: Prisma.SortOrder
   updatedAt?: Prisma.SortOrder
+  vi_do_trung_tam?: Prisma.SortOrderInput | Prisma.SortOrder
+  kinh_do_trung_tam?: Prisma.SortOrderInput | Prisma.SortOrder
   _count?: Prisma.ViTriCountOrderByAggregateInput
   _avg?: Prisma.ViTriAvgOrderByAggregateInput
   _max?: Prisma.ViTriMaxOrderByAggregateInput
@@ -327,6 +360,8 @@ export type ViTriScalarWhereWithAggregatesInput = {
   deletedAt?: Prisma.DateTimeNullableWithAggregatesFilter<"ViTri"> | Date | string | null
   createdAt?: Prisma.DateTimeWithAggregatesFilter<"ViTri"> | Date | string
   updatedAt?: Prisma.DateTimeWithAggregatesFilter<"ViTri"> | Date | string
+  vi_do_trung_tam?: Prisma.DecimalNullableWithAggregatesFilter<"ViTri"> | runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  kinh_do_trung_tam?: Prisma.DecimalNullableWithAggregatesFilter<"ViTri"> | runtime.Decimal | runtime.DecimalJsLike | number | string | null
 }
 
 export type ViTriCreateInput = {
@@ -339,7 +374,10 @@ export type ViTriCreateInput = {
   deletedAt?: Date | string | null
   createdAt?: Date | string
   updatedAt?: Date | string
+  vi_do_trung_tam?: runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  kinh_do_trung_tam?: runtime.Decimal | runtime.DecimalJsLike | number | string | null
   Phong?: Prisma.PhongCreateNestedManyWithoutViTriInput
+  Voucher?: Prisma.VoucherCreateNestedManyWithoutViTriInput
 }
 
 export type ViTriUncheckedCreateInput = {
@@ -353,7 +391,10 @@ export type ViTriUncheckedCreateInput = {
   deletedAt?: Date | string | null
   createdAt?: Date | string
   updatedAt?: Date | string
+  vi_do_trung_tam?: runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  kinh_do_trung_tam?: runtime.Decimal | runtime.DecimalJsLike | number | string | null
   Phong?: Prisma.PhongUncheckedCreateNestedManyWithoutViTriInput
+  Voucher?: Prisma.VoucherUncheckedCreateNestedManyWithoutViTriInput
 }
 
 export type ViTriUpdateInput = {
@@ -366,7 +407,10 @@ export type ViTriUpdateInput = {
   deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  vi_do_trung_tam?: Prisma.NullableDecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  kinh_do_trung_tam?: Prisma.NullableDecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string | null
   Phong?: Prisma.PhongUpdateManyWithoutViTriNestedInput
+  Voucher?: Prisma.VoucherUpdateManyWithoutViTriNestedInput
 }
 
 export type ViTriUncheckedUpdateInput = {
@@ -380,7 +424,10 @@ export type ViTriUncheckedUpdateInput = {
   deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  vi_do_trung_tam?: Prisma.NullableDecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  kinh_do_trung_tam?: Prisma.NullableDecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string | null
   Phong?: Prisma.PhongUncheckedUpdateManyWithoutViTriNestedInput
+  Voucher?: Prisma.VoucherUncheckedUpdateManyWithoutViTriNestedInput
 }
 
 export type ViTriCreateManyInput = {
@@ -394,6 +441,8 @@ export type ViTriCreateManyInput = {
   deletedAt?: Date | string | null
   createdAt?: Date | string
   updatedAt?: Date | string
+  vi_do_trung_tam?: runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  kinh_do_trung_tam?: runtime.Decimal | runtime.DecimalJsLike | number | string | null
 }
 
 export type ViTriUpdateManyMutationInput = {
@@ -406,6 +455,8 @@ export type ViTriUpdateManyMutationInput = {
   deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  vi_do_trung_tam?: Prisma.NullableDecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  kinh_do_trung_tam?: Prisma.NullableDecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string | null
 }
 
 export type ViTriUncheckedUpdateManyInput = {
@@ -419,6 +470,8 @@ export type ViTriUncheckedUpdateManyInput = {
   deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  vi_do_trung_tam?: Prisma.NullableDecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  kinh_do_trung_tam?: Prisma.NullableDecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string | null
 }
 
 export type ViTriScalarRelationFilter = {
@@ -443,11 +496,15 @@ export type ViTriCountOrderByAggregateInput = {
   deletedAt?: Prisma.SortOrder
   createdAt?: Prisma.SortOrder
   updatedAt?: Prisma.SortOrder
+  vi_do_trung_tam?: Prisma.SortOrder
+  kinh_do_trung_tam?: Prisma.SortOrder
 }
 
 export type ViTriAvgOrderByAggregateInput = {
   id?: Prisma.SortOrder
   deletedBy?: Prisma.SortOrder
+  vi_do_trung_tam?: Prisma.SortOrder
+  kinh_do_trung_tam?: Prisma.SortOrder
 }
 
 export type ViTriMaxOrderByAggregateInput = {
@@ -461,6 +518,8 @@ export type ViTriMaxOrderByAggregateInput = {
   deletedAt?: Prisma.SortOrder
   createdAt?: Prisma.SortOrder
   updatedAt?: Prisma.SortOrder
+  vi_do_trung_tam?: Prisma.SortOrder
+  kinh_do_trung_tam?: Prisma.SortOrder
 }
 
 export type ViTriMinOrderByAggregateInput = {
@@ -474,11 +533,20 @@ export type ViTriMinOrderByAggregateInput = {
   deletedAt?: Prisma.SortOrder
   createdAt?: Prisma.SortOrder
   updatedAt?: Prisma.SortOrder
+  vi_do_trung_tam?: Prisma.SortOrder
+  kinh_do_trung_tam?: Prisma.SortOrder
 }
 
 export type ViTriSumOrderByAggregateInput = {
   id?: Prisma.SortOrder
   deletedBy?: Prisma.SortOrder
+  vi_do_trung_tam?: Prisma.SortOrder
+  kinh_do_trung_tam?: Prisma.SortOrder
+}
+
+export type ViTriNullableScalarRelationFilter = {
+  is?: Prisma.ViTriWhereInput | null
+  isNot?: Prisma.ViTriWhereInput | null
 }
 
 export type ViTriCreateNestedOneWithoutPhongInput = {
@@ -495,6 +563,22 @@ export type ViTriUpdateOneRequiredWithoutPhongNestedInput = {
   update?: Prisma.XOR<Prisma.XOR<Prisma.ViTriUpdateToOneWithWhereWithoutPhongInput, Prisma.ViTriUpdateWithoutPhongInput>, Prisma.ViTriUncheckedUpdateWithoutPhongInput>
 }
 
+export type ViTriCreateNestedOneWithoutVoucherInput = {
+  create?: Prisma.XOR<Prisma.ViTriCreateWithoutVoucherInput, Prisma.ViTriUncheckedCreateWithoutVoucherInput>
+  connectOrCreate?: Prisma.ViTriCreateOrConnectWithoutVoucherInput
+  connect?: Prisma.ViTriWhereUniqueInput
+}
+
+export type ViTriUpdateOneWithoutVoucherNestedInput = {
+  create?: Prisma.XOR<Prisma.ViTriCreateWithoutVoucherInput, Prisma.ViTriUncheckedCreateWithoutVoucherInput>
+  connectOrCreate?: Prisma.ViTriCreateOrConnectWithoutVoucherInput
+  upsert?: Prisma.ViTriUpsertWithoutVoucherInput
+  disconnect?: Prisma.ViTriWhereInput | boolean
+  delete?: Prisma.ViTriWhereInput | boolean
+  connect?: Prisma.ViTriWhereUniqueInput
+  update?: Prisma.XOR<Prisma.XOR<Prisma.ViTriUpdateToOneWithWhereWithoutVoucherInput, Prisma.ViTriUpdateWithoutVoucherInput>, Prisma.ViTriUncheckedUpdateWithoutVoucherInput>
+}
+
 export type ViTriCreateWithoutPhongInput = {
   ten_vi_tri: string
   tinh_thanh: string
@@ -505,6 +589,9 @@ export type ViTriCreateWithoutPhongInput = {
   deletedAt?: Date | string | null
   createdAt?: Date | string
   updatedAt?: Date | string
+  vi_do_trung_tam?: runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  kinh_do_trung_tam?: runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  Voucher?: Prisma.VoucherCreateNestedManyWithoutViTriInput
 }
 
 export type ViTriUncheckedCreateWithoutPhongInput = {
@@ -518,6 +605,9 @@ export type ViTriUncheckedCreateWithoutPhongInput = {
   deletedAt?: Date | string | null
   createdAt?: Date | string
   updatedAt?: Date | string
+  vi_do_trung_tam?: runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  kinh_do_trung_tam?: runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  Voucher?: Prisma.VoucherUncheckedCreateNestedManyWithoutViTriInput
 }
 
 export type ViTriCreateOrConnectWithoutPhongInput = {
@@ -546,6 +636,9 @@ export type ViTriUpdateWithoutPhongInput = {
   deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  vi_do_trung_tam?: Prisma.NullableDecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  kinh_do_trung_tam?: Prisma.NullableDecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  Voucher?: Prisma.VoucherUpdateManyWithoutViTriNestedInput
 }
 
 export type ViTriUncheckedUpdateWithoutPhongInput = {
@@ -559,6 +652,87 @@ export type ViTriUncheckedUpdateWithoutPhongInput = {
   deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  vi_do_trung_tam?: Prisma.NullableDecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  kinh_do_trung_tam?: Prisma.NullableDecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  Voucher?: Prisma.VoucherUncheckedUpdateManyWithoutViTriNestedInput
+}
+
+export type ViTriCreateWithoutVoucherInput = {
+  ten_vi_tri: string
+  tinh_thanh: string
+  quoc_gia: string
+  hinh_anh?: string | null
+  deletedBy?: number
+  isDeleted?: boolean
+  deletedAt?: Date | string | null
+  createdAt?: Date | string
+  updatedAt?: Date | string
+  vi_do_trung_tam?: runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  kinh_do_trung_tam?: runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  Phong?: Prisma.PhongCreateNestedManyWithoutViTriInput
+}
+
+export type ViTriUncheckedCreateWithoutVoucherInput = {
+  id?: number
+  ten_vi_tri: string
+  tinh_thanh: string
+  quoc_gia: string
+  hinh_anh?: string | null
+  deletedBy?: number
+  isDeleted?: boolean
+  deletedAt?: Date | string | null
+  createdAt?: Date | string
+  updatedAt?: Date | string
+  vi_do_trung_tam?: runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  kinh_do_trung_tam?: runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  Phong?: Prisma.PhongUncheckedCreateNestedManyWithoutViTriInput
+}
+
+export type ViTriCreateOrConnectWithoutVoucherInput = {
+  where: Prisma.ViTriWhereUniqueInput
+  create: Prisma.XOR<Prisma.ViTriCreateWithoutVoucherInput, Prisma.ViTriUncheckedCreateWithoutVoucherInput>
+}
+
+export type ViTriUpsertWithoutVoucherInput = {
+  update: Prisma.XOR<Prisma.ViTriUpdateWithoutVoucherInput, Prisma.ViTriUncheckedUpdateWithoutVoucherInput>
+  create: Prisma.XOR<Prisma.ViTriCreateWithoutVoucherInput, Prisma.ViTriUncheckedCreateWithoutVoucherInput>
+  where?: Prisma.ViTriWhereInput
+}
+
+export type ViTriUpdateToOneWithWhereWithoutVoucherInput = {
+  where?: Prisma.ViTriWhereInput
+  data: Prisma.XOR<Prisma.ViTriUpdateWithoutVoucherInput, Prisma.ViTriUncheckedUpdateWithoutVoucherInput>
+}
+
+export type ViTriUpdateWithoutVoucherInput = {
+  ten_vi_tri?: Prisma.StringFieldUpdateOperationsInput | string
+  tinh_thanh?: Prisma.StringFieldUpdateOperationsInput | string
+  quoc_gia?: Prisma.StringFieldUpdateOperationsInput | string
+  hinh_anh?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  deletedBy?: Prisma.IntFieldUpdateOperationsInput | number
+  isDeleted?: Prisma.BoolFieldUpdateOperationsInput | boolean
+  deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  vi_do_trung_tam?: Prisma.NullableDecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  kinh_do_trung_tam?: Prisma.NullableDecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  Phong?: Prisma.PhongUpdateManyWithoutViTriNestedInput
+}
+
+export type ViTriUncheckedUpdateWithoutVoucherInput = {
+  id?: Prisma.IntFieldUpdateOperationsInput | number
+  ten_vi_tri?: Prisma.StringFieldUpdateOperationsInput | string
+  tinh_thanh?: Prisma.StringFieldUpdateOperationsInput | string
+  quoc_gia?: Prisma.StringFieldUpdateOperationsInput | string
+  hinh_anh?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  deletedBy?: Prisma.IntFieldUpdateOperationsInput | number
+  isDeleted?: Prisma.BoolFieldUpdateOperationsInput | boolean
+  deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  vi_do_trung_tam?: Prisma.NullableDecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  kinh_do_trung_tam?: Prisma.NullableDecimalFieldUpdateOperationsInput | runtime.Decimal | runtime.DecimalJsLike | number | string | null
+  Phong?: Prisma.PhongUncheckedUpdateManyWithoutViTriNestedInput
 }
 
 
@@ -568,10 +742,12 @@ export type ViTriUncheckedUpdateWithoutPhongInput = {
 
 export type ViTriCountOutputType = {
   Phong: number
+  Voucher: number
 }
 
 export type ViTriCountOutputTypeSelect<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
   Phong?: boolean | ViTriCountOutputTypeCountPhongArgs
+  Voucher?: boolean | ViTriCountOutputTypeCountVoucherArgs
 }
 
 /**
@@ -591,6 +767,13 @@ export type ViTriCountOutputTypeCountPhongArgs<ExtArgs extends runtime.Types.Ext
   where?: Prisma.PhongWhereInput
 }
 
+/**
+ * ViTriCountOutputType without action
+ */
+export type ViTriCountOutputTypeCountVoucherArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
+  where?: Prisma.VoucherWhereInput
+}
+
 
 export type ViTriSelect<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = runtime.Types.Extensions.GetSelect<{
   id?: boolean
@@ -603,7 +786,10 @@ export type ViTriSelect<ExtArgs extends runtime.Types.Extensions.InternalArgs = 
   deletedAt?: boolean
   createdAt?: boolean
   updatedAt?: boolean
+  vi_do_trung_tam?: boolean
+  kinh_do_trung_tam?: boolean
   Phong?: boolean | Prisma.ViTri$PhongArgs<ExtArgs>
+  Voucher?: boolean | Prisma.ViTri$VoucherArgs<ExtArgs>
   _count?: boolean | Prisma.ViTriCountOutputTypeDefaultArgs<ExtArgs>
 }, ExtArgs["result"]["viTri"]>
 
@@ -620,11 +806,14 @@ export type ViTriSelectScalar = {
   deletedAt?: boolean
   createdAt?: boolean
   updatedAt?: boolean
+  vi_do_trung_tam?: boolean
+  kinh_do_trung_tam?: boolean
 }
 
-export type ViTriOmit<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = runtime.Types.Extensions.GetOmit<"id" | "ten_vi_tri" | "tinh_thanh" | "quoc_gia" | "hinh_anh" | "deletedBy" | "isDeleted" | "deletedAt" | "createdAt" | "updatedAt", ExtArgs["result"]["viTri"]>
+export type ViTriOmit<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = runtime.Types.Extensions.GetOmit<"id" | "ten_vi_tri" | "tinh_thanh" | "quoc_gia" | "hinh_anh" | "deletedBy" | "isDeleted" | "deletedAt" | "createdAt" | "updatedAt" | "vi_do_trung_tam" | "kinh_do_trung_tam", ExtArgs["result"]["viTri"]>
 export type ViTriInclude<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
   Phong?: boolean | Prisma.ViTri$PhongArgs<ExtArgs>
+  Voucher?: boolean | Prisma.ViTri$VoucherArgs<ExtArgs>
   _count?: boolean | Prisma.ViTriCountOutputTypeDefaultArgs<ExtArgs>
 }
 
@@ -632,6 +821,7 @@ export type $ViTriPayload<ExtArgs extends runtime.Types.Extensions.InternalArgs 
   name: "ViTri"
   objects: {
     Phong: Prisma.$PhongPayload<ExtArgs>[]
+    Voucher: Prisma.$VoucherPayload<ExtArgs>[]
   }
   scalars: runtime.Types.Extensions.GetPayloadResult<{
     id: number
@@ -644,6 +834,8 @@ export type $ViTriPayload<ExtArgs extends runtime.Types.Extensions.InternalArgs 
     deletedAt: Date | null
     createdAt: Date
     updatedAt: Date
+    vi_do_trung_tam: runtime.Decimal | null
+    kinh_do_trung_tam: runtime.Decimal | null
   }, ExtArgs["result"]["viTri"]>
   composites: {}
 }
@@ -985,6 +1177,7 @@ readonly fields: ViTriFieldRefs;
 export interface Prisma__ViTriClient<T, Null = never, ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs, GlobalOmitOptions = {}> extends Prisma.PrismaPromise<T> {
   readonly [Symbol.toStringTag]: "PrismaPromise"
   Phong<T extends Prisma.ViTri$PhongArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.ViTri$PhongArgs<ExtArgs>>): Prisma.PrismaPromise<runtime.Types.Result.GetResult<Prisma.$PhongPayload<ExtArgs>, T, "findMany", GlobalOmitOptions> | Null>
+  Voucher<T extends Prisma.ViTri$VoucherArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.ViTri$VoucherArgs<ExtArgs>>): Prisma.PrismaPromise<runtime.Types.Result.GetResult<Prisma.$VoucherPayload<ExtArgs>, T, "findMany", GlobalOmitOptions> | Null>
   /**
    * Attaches callbacks for the resolution and/or rejection of the Promise.
    * @param onfulfilled The callback to execute when the Promise is resolved.
@@ -1024,6 +1217,8 @@ export interface ViTriFieldRefs {
   readonly deletedAt: Prisma.FieldRef<"ViTri", 'DateTime'>
   readonly createdAt: Prisma.FieldRef<"ViTri", 'DateTime'>
   readonly updatedAt: Prisma.FieldRef<"ViTri", 'DateTime'>
+  readonly vi_do_trung_tam: Prisma.FieldRef<"ViTri", 'Decimal'>
+  readonly kinh_do_trung_tam: Prisma.FieldRef<"ViTri", 'Decimal'>
 }
     
 
@@ -1393,6 +1588,30 @@ export type ViTri$PhongArgs<ExtArgs extends runtime.Types.Extensions.InternalArg
   take?: number
   skip?: number
   distinct?: Prisma.PhongScalarFieldEnum | Prisma.PhongScalarFieldEnum[]
+}
+
+/**
+ * ViTri.Voucher
+ */
+export type ViTri$VoucherArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
+  /**
+   * Select specific fields to fetch from the Voucher
+   */
+  select?: Prisma.VoucherSelect<ExtArgs> | null
+  /**
+   * Omit specific fields from the Voucher
+   */
+  omit?: Prisma.VoucherOmit<ExtArgs> | null
+  /**
+   * Choose, which related nodes to fetch as well
+   */
+  include?: Prisma.VoucherInclude<ExtArgs> | null
+  where?: Prisma.VoucherWhereInput
+  orderBy?: Prisma.VoucherOrderByWithRelationInput | Prisma.VoucherOrderByWithRelationInput[]
+  cursor?: Prisma.VoucherWhereUniqueInput
+  take?: number
+  skip?: number
+  distinct?: Prisma.VoucherScalarFieldEnum | Prisma.VoucherScalarFieldEnum[]
 }
 
 /**

@@ -1,17 +1,29 @@
-import { BadRequestException, Injectable } from '@nestjs/common';
+import { BadRequestException, Injectable, Logger } from '@nestjs/common';
 import { PrismaService } from 'src/modules-system/prisma/prisma.service';
 import {
   deleteImageFromCloudinary,
   uploadImageToCloudinary,
 } from 'src/common/multer/cloud.config';
 import { buildQueryPrismaLocation } from 'src/common/helpers/location-query';
+import { scoreLocationSearchMatch } from 'src/common/helpers/room-query';
 import { LocationDto } from './dto/location.dto';
 import { UpdateLocationDto } from './dto/update-location.dto';
 import { QueryLocationDto } from './dto/query-location.dto';
 
+const publicLocationRoomWhere = {
+  isDeleted: false,
+  trang_thai: 'approved' as const,
+  NguoiDung: {
+    isDeleted: false,
+    roleId: 3,
+  },
+};
+
 @Injectable()
 export class LocationService {
-  constructor(private readonly prisma: PrismaService) { }
+  private readonly logger = new Logger(LocationService.name);
+
+  constructor(private readonly prisma: PrismaService) {}
 
   async createLocation(body: LocationDto, file?: Express.Multer.File) {
     const { ten_vi_tri, tinh_thanh, quoc_gia } = body;
@@ -47,6 +59,8 @@ export class LocationService {
         tinh_thanh: tinh_thanh,
         quoc_gia: quoc_gia,
         hinh_anh: hinhAnh,
+        vi_do_trung_tam: body.vi_do_trung_tam,
+        kinh_do_trung_tam: body.kinh_do_trung_tam,
       },
     });
   }
@@ -54,6 +68,56 @@ export class LocationService {
   async findAllLocation(query: QueryLocationDto) {
     const { skip, page, pageSize, where, hasPagination, take } =
       buildQueryPrismaLocation(query);
+    const searchQuery = query.q?.trim();
+
+    if (searchQuery) {
+      const candidates = await this.prisma.viTri.findMany({
+        where,
+        orderBy: { createdAt: 'desc' },
+        include: {
+          Phong: {
+            where: publicLocationRoomWhere,
+          },
+        },
+      });
+      const ranked = candidates
+        .map((location) => ({
+          location,
+          score: scoreLocationSearchMatch(location, searchQuery),
+        }))
+        .filter((entry) => entry.score > 0)
+        .sort(
+          (a, b) =>
+            b.score - a.score ||
+            b.location.Phong.length - a.location.Phong.length ||
+            b.location.createdAt.getTime() - a.location.createdAt.getTime(),
+        )
+        .map((entry) => entry.location);
+
+      const totalItem = ranked.length;
+      const items = hasPagination ? ranked.slice(skip, skip + take) : ranked;
+      const totalPage = hasPagination ? Math.ceil(totalItem / pageSize) : 1;
+
+      return {
+        message: 'Lấy danh sách vị trí thành công',
+        totalItem,
+        totalPage,
+        page: hasPagination ? page : 1,
+        pageSize: hasPagination ? pageSize : totalItem,
+        items,
+      };
+    }
+
+    if (query.sort === 'popular') {
+      return this.findPopularLocations({
+        where,
+        skip,
+        take,
+        page,
+        pageSize,
+        hasPagination,
+      });
+    }
 
     const queryOptions: any = {
       where,
@@ -61,7 +125,9 @@ export class LocationService {
         createdAt: 'desc',
       },
       include: {
-        Phong: true,
+        Phong: {
+          where: publicLocationRoomWhere,
+        },
       },
     };
 
@@ -87,6 +153,78 @@ export class LocationService {
     };
   }
 
+  private async findPopularLocations({
+    where,
+    skip,
+    take,
+    page,
+    pageSize,
+    hasPagination,
+  }: {
+    where: Record<string, unknown>;
+    skip: number;
+    take: number;
+    page: number;
+    pageSize: number;
+    hasPagination: boolean;
+  }) {
+    const locations = await this.prisma.viTri.findMany({
+      where,
+      include: {
+        Phong: {
+          where: publicLocationRoomWhere,
+        },
+      },
+    });
+
+    const activeRoomIds = locations.flatMap((location) =>
+      location.Phong.filter((room) => !room.isDeleted).map((room) => room.id),
+    );
+
+    const bookingCountsByRoom = activeRoomIds.length
+      ? await this.prisma.datPhong.groupBy({
+          by: ['ma_phong'],
+          where: {
+            ma_phong: { in: activeRoomIds },
+            isDeleted: false,
+            trang_thai: { in: ['confirmed', 'checked_in', 'completed'] },
+          },
+          _count: { _all: true },
+        })
+      : [];
+    const bookingCountByRoomId = new Map(
+      bookingCountsByRoom.map((item) => [item.ma_phong, item._count._all]),
+    );
+
+    const rankedLocations = locations
+      .map((location) => ({
+        ...location,
+        bookingCount: location.Phong.reduce(
+          (total, room) => total + (bookingCountByRoomId.get(room.id) ?? 0),
+          0,
+        ),
+      }))
+      .sort(
+        (first, second) =>
+          second.bookingCount - first.bookingCount ||
+          second.createdAt.getTime() - first.createdAt.getTime(),
+      );
+
+    const totalItem = rankedLocations.length;
+    const items = hasPagination
+      ? rankedLocations.slice(skip, skip + take)
+      : rankedLocations;
+
+    return {
+      message: 'Lấy danh sách vị trí thịnh hành thành công',
+      totalItem,
+      totalPage: hasPagination ? Math.ceil(totalItem / pageSize) : 1,
+      page: hasPagination ? page : 1,
+      pageSize: hasPagination ? pageSize : totalItem,
+      items,
+    };
+  }
+
   async findByIdLocation(id: number) {
     const item = await this.prisma.viTri.findFirst({
       where: {
@@ -94,7 +232,9 @@ export class LocationService {
         isDeleted: false,
       },
       include: {
-        Phong: true,
+        Phong: {
+          where: publicLocationRoomWhere,
+        },
       },
     });
 
@@ -133,8 +273,19 @@ export class LocationService {
         ten_vi_tri: body.ten_vi_tri,
         tinh_thanh: body.tinh_thanh,
         quoc_gia: body.quoc_gia,
+        vi_do_trung_tam: body.vi_do_trung_tam,
+        kinh_do_trung_tam: body.kinh_do_trung_tam,
       }).filter(([, value]) => value !== undefined),
-    ) as Partial<Pick<UpdateLocationDto, 'ten_vi_tri' | 'tinh_thanh' | 'quoc_gia'>>;
+    ) as Partial<
+      Pick<
+        UpdateLocationDto,
+        | 'ten_vi_tri'
+        | 'tinh_thanh'
+        | 'quoc_gia'
+        | 'vi_do_trung_tam'
+        | 'kinh_do_trung_tam'
+      >
+    >;
 
     if (!Object.keys(updateData).length && !file) {
       throw new BadRequestException(
@@ -177,7 +328,7 @@ export class LocationService {
       try {
         await deleteImageFromCloudinary(oldImageUrl);
       } catch (error) {
-        console.error('Delete old location image failed:', error);
+        this.logger.error('Delete old location image failed:', error);
       }
     }
 
@@ -217,32 +368,46 @@ export class LocationService {
     });
   }
 
-  async deleteLocation(id: number) {
+  async deleteLocation(id: number, userId = 0) {
     const existingLocation = await this.prisma.viTri.findFirst({
       where: {
         id: id,
+        isDeleted: false,
       },
     });
 
     if (!existingLocation) {
       throw new BadRequestException('không tìm thấy id vị trí');
     }
-    const imgUrl = await existingLocation.hinh_anh
-    const deleteLocations = await this.prisma.viTri.delete({
+
+    const activeRoomInLocation = await this.prisma.phong.findFirst({
+      where: {
+        vi_tri_Id: id,
+        isDeleted: false,
+      },
+      select: { id: true },
+    });
+
+    if (activeRoomInLocation) {
+      throw new BadRequestException(
+        'Vị trí đang có phòng sử dụng, không thể xóa',
+      );
+    }
+
+    const deletedLocation = await this.prisma.viTri.update({
       where: {
         id: id,
       },
+      data: {
+        isDeleted: true,
+        deletedBy: userId,
+        deletedAt: new Date(),
+      },
     });
-    if (imgUrl) {
-      try {
-        await deleteImageFromCloudinary(imgUrl)
-      } catch (error) {
-        console.error('xóa ảnh phòng thất bại', error);
-      }
-    }
+
     return {
       message: 'Xóa vị trí thành công',
-      item: deleteLocations,
+      item: deletedLocation,
     };
   }
 }

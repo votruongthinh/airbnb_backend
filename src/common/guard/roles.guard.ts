@@ -22,11 +22,6 @@ export class RolesGuard implements CanActivate {
     const req = context.switchToHttp().getRequest();
     const user = req.user;
 
-    console.log('RolesGuard check:', {
-      requiredRoles,
-      userRole: user?.roleId,
-    });
-
     if (!user) {
       throw new ForbiddenException(`không có quyền truy cập`);
     }

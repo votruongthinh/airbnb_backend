@@ -169,21 +169,75 @@ export type DateTimeWithAggregatesFilter<$PrismaModel = never> = {
   _max?: Prisma.NestedDateTimeFilter<$PrismaModel>
 }
 
-export type EnumDatPhong_trang_thaiNullableFilter<$PrismaModel = never> = {
-  equals?: $Enums.DatPhong_trang_thai | Prisma.EnumDatPhong_trang_thaiFieldRefInput<$PrismaModel> | null
-  in?: $Enums.DatPhong_trang_thai[] | null
-  notIn?: $Enums.DatPhong_trang_thai[] | null
-  not?: Prisma.NestedEnumDatPhong_trang_thaiNullableFilter<$PrismaModel> | $Enums.DatPhong_trang_thai | null
+export type DecimalNullableFilter<$PrismaModel = never> = {
+  equals?: runtime.Decimal | runtime.DecimalJsLike | number | string | Prisma.DecimalFieldRefInput<$PrismaModel> | null
+  in?: runtime.Decimal[] | runtime.DecimalJsLike[] | number[] | string[] | null
+  notIn?: runtime.Decimal[] | runtime.DecimalJsLike[] | number[] | string[] | null
+  lt?: runtime.Decimal | runtime.DecimalJsLike | number | string | Prisma.DecimalFieldRefInput<$PrismaModel>
+  lte?: runtime.Decimal | runtime.DecimalJsLike | number | string | Prisma.DecimalFieldRefInput<$PrismaModel>
+  gt?: runtime.Decimal | runtime.DecimalJsLike | number | string | Prisma.DecimalFieldRefInput<$PrismaModel>
+  gte?: runtime.Decimal | runtime.DecimalJsLike | number | string | Prisma.DecimalFieldRefInput<$PrismaModel>
+  not?: Prisma.NestedDecimalNullableFilter<$PrismaModel> | runtime.Decimal | runtime.DecimalJsLike | number | string | null
 }
 
-export type EnumDatPhong_trang_thaiNullableWithAggregatesFilter<$PrismaModel = never> = {
-  equals?: $Enums.DatPhong_trang_thai | Prisma.EnumDatPhong_trang_thaiFieldRefInput<$PrismaModel> | null
-  in?: $Enums.DatPhong_trang_thai[] | null
-  notIn?: $Enums.DatPhong_trang_thai[] | null
-  not?: Prisma.NestedEnumDatPhong_trang_thaiNullableWithAggregatesFilter<$PrismaModel> | $Enums.DatPhong_trang_thai | null
+export type DecimalFilter<$PrismaModel = never> = {
+  equals?: runtime.Decimal | runtime.DecimalJsLike | number | string | Prisma.DecimalFieldRefInput<$PrismaModel>
+  in?: runtime.Decimal[] | runtime.DecimalJsLike[] | number[] | string[]
+  notIn?: runtime.Decimal[] | runtime.DecimalJsLike[] | number[] | string[]
+  lt?: runtime.Decimal | runtime.DecimalJsLike | number | string | Prisma.DecimalFieldRefInput<$PrismaModel>
+  lte?: runtime.Decimal | runtime.DecimalJsLike | number | string | Prisma.DecimalFieldRefInput<$PrismaModel>
+  gt?: runtime.Decimal | runtime.DecimalJsLike | number | string | Prisma.DecimalFieldRefInput<$PrismaModel>
+  gte?: runtime.Decimal | runtime.DecimalJsLike | number | string | Prisma.DecimalFieldRefInput<$PrismaModel>
+  not?: Prisma.NestedDecimalFilter<$PrismaModel> | runtime.Decimal | runtime.DecimalJsLike | number | string
+}
+
+export type EnumDatPhong_trang_thaiFilter<$PrismaModel = never> = {
+  equals?: $Enums.DatPhong_trang_thai | Prisma.EnumDatPhong_trang_thaiFieldRefInput<$PrismaModel>
+  in?: $Enums.DatPhong_trang_thai[]
+  notIn?: $Enums.DatPhong_trang_thai[]
+  not?: Prisma.NestedEnumDatPhong_trang_thaiFilter<$PrismaModel> | $Enums.DatPhong_trang_thai
+}
+
+export type DecimalNullableWithAggregatesFilter<$PrismaModel = never> = {
+  equals?: runtime.Decimal | runtime.DecimalJsLike | number | string | Prisma.DecimalFieldRefInput<$PrismaModel> | null
+  in?: runtime.Decimal[] | runtime.DecimalJsLike[] | number[] | string[] | null
+  notIn?: runtime.Decimal[] | runtime.DecimalJsLike[] | number[] | string[] | null
+  lt?: runtime.Decimal | runtime.DecimalJsLike | number | string | Prisma.DecimalFieldRefInput<$PrismaModel>
+  lte?: runtime.Decimal | runtime.DecimalJsLike | number | string | Prisma.DecimalFieldRefInput<$PrismaModel>
+  gt?: runtime.Decimal | runtime.DecimalJsLike | number | string | Prisma.DecimalFieldRefInput<$PrismaModel>
+  gte?: runtime.Decimal | runtime.DecimalJsLike | number | string | Prisma.DecimalFieldRefInput<$PrismaModel>
+  not?: Prisma.NestedDecimalNullableWithAggregatesFilter<$PrismaModel> | runtime.Decimal | runtime.DecimalJsLike | number | string | null
   _count?: Prisma.NestedIntNullableFilter<$PrismaModel>
-  _min?: Prisma.NestedEnumDatPhong_trang_thaiNullableFilter<$PrismaModel>
-  _max?: Prisma.NestedEnumDatPhong_trang_thaiNullableFilter<$PrismaModel>
+  _avg?: Prisma.NestedDecimalNullableFilter<$PrismaModel>
+  _sum?: Prisma.NestedDecimalNullableFilter<$PrismaModel>
+  _min?: Prisma.NestedDecimalNullableFilter<$PrismaModel>
+  _max?: Prisma.NestedDecimalNullableFilter<$PrismaModel>
+}
+
+export type DecimalWithAggregatesFilter<$PrismaModel = never> = {
+  equals?: runtime.Decimal | runtime.DecimalJsLike | number | string | Prisma.DecimalFieldRefInput<$PrismaModel>
+  in?: runtime.Decimal[] | runtime.DecimalJsLike[] | number[] | string[]
+  notIn?: runtime.Decimal[] | runtime.DecimalJsLike[] | number[] | string[]
+  lt?: runtime.Decimal | runtime.DecimalJsLike | number | string | Prisma.DecimalFieldRefInput<$PrismaModel>
+  lte?: runtime.Decimal | runtime.DecimalJsLike | number | string | Prisma.DecimalFieldRefInput<$PrismaModel>
+  gt?: runtime.Decimal | runtime.DecimalJsLike | number | string | Prisma.DecimalFieldRefInput<$PrismaModel>
+  gte?: runtime.Decimal | runtime.DecimalJsLike | number | string | Prisma.DecimalFieldRefInput<$PrismaModel>
+  not?: Prisma.NestedDecimalWithAggregatesFilter<$PrismaModel> | runtime.Decimal | runtime.DecimalJsLike | number | string
+  _count?: Prisma.NestedIntFilter<$PrismaModel>
+  _avg?: Prisma.NestedDecimalFilter<$PrismaModel>
+  _sum?: Prisma.NestedDecimalFilter<$PrismaModel>
+  _min?: Prisma.NestedDecimalFilter<$PrismaModel>
+  _max?: Prisma.NestedDecimalFilter<$PrismaModel>
+}
+
+export type EnumDatPhong_trang_thaiWithAggregatesFilter<$PrismaModel = never> = {
+  equals?: $Enums.DatPhong_trang_thai | Prisma.EnumDatPhong_trang_thaiFieldRefInput<$PrismaModel>
+  in?: $Enums.DatPhong_trang_thai[]
+  notIn?: $Enums.DatPhong_trang_thai[]
+  not?: Prisma.NestedEnumDatPhong_trang_thaiWithAggregatesFilter<$PrismaModel> | $Enums.DatPhong_trang_thai
+  _count?: Prisma.NestedIntFilter<$PrismaModel>
+  _min?: Prisma.NestedEnumDatPhong_trang_thaiFilter<$PrismaModel>
+  _max?: Prisma.NestedEnumDatPhong_trang_thaiFilter<$PrismaModel>
 }
 
 export type StringFilter<$PrismaModel = never> = {
@@ -232,31 +286,395 @@ export type BoolNullableWithAggregatesFilter<$PrismaModel = never> = {
   _max?: Prisma.NestedBoolNullableFilter<$PrismaModel>
 }
 
-export type DecimalFilter<$PrismaModel = never> = {
-  equals?: runtime.Decimal | runtime.DecimalJsLike | number | string | Prisma.DecimalFieldRefInput<$PrismaModel>
-  in?: runtime.Decimal[] | runtime.DecimalJsLike[] | number[] | string[]
-  notIn?: runtime.Decimal[] | runtime.DecimalJsLike[] | number[] | string[]
-  lt?: runtime.Decimal | runtime.DecimalJsLike | number | string | Prisma.DecimalFieldRefInput<$PrismaModel>
-  lte?: runtime.Decimal | runtime.DecimalJsLike | number | string | Prisma.DecimalFieldRefInput<$PrismaModel>
-  gt?: runtime.Decimal | runtime.DecimalJsLike | number | string | Prisma.DecimalFieldRefInput<$PrismaModel>
-  gte?: runtime.Decimal | runtime.DecimalJsLike | number | string | Prisma.DecimalFieldRefInput<$PrismaModel>
-  not?: Prisma.NestedDecimalFilter<$PrismaModel> | runtime.Decimal | runtime.DecimalJsLike | number | string
+export type EnumPhong_trang_thaiNullableFilter<$PrismaModel = never> = {
+  equals?: $Enums.Phong_trang_thai | Prisma.EnumPhong_trang_thaiFieldRefInput<$PrismaModel> | null
+  in?: $Enums.Phong_trang_thai[] | null
+  notIn?: $Enums.Phong_trang_thai[] | null
+  not?: Prisma.NestedEnumPhong_trang_thaiNullableFilter<$PrismaModel> | $Enums.Phong_trang_thai | null
 }
 
-export type DecimalWithAggregatesFilter<$PrismaModel = never> = {
-  equals?: runtime.Decimal | runtime.DecimalJsLike | number | string | Prisma.DecimalFieldRefInput<$PrismaModel>
-  in?: runtime.Decimal[] | runtime.DecimalJsLike[] | number[] | string[]
-  notIn?: runtime.Decimal[] | runtime.DecimalJsLike[] | number[] | string[]
-  lt?: runtime.Decimal | runtime.DecimalJsLike | number | string | Prisma.DecimalFieldRefInput<$PrismaModel>
-  lte?: runtime.Decimal | runtime.DecimalJsLike | number | string | Prisma.DecimalFieldRefInput<$PrismaModel>
-  gt?: runtime.Decimal | runtime.DecimalJsLike | number | string | Prisma.DecimalFieldRefInput<$PrismaModel>
-  gte?: runtime.Decimal | runtime.DecimalJsLike | number | string | Prisma.DecimalFieldRefInput<$PrismaModel>
-  not?: Prisma.NestedDecimalWithAggregatesFilter<$PrismaModel> | runtime.Decimal | runtime.DecimalJsLike | number | string
+export type EnumPhong_trang_thaiNullableWithAggregatesFilter<$PrismaModel = never> = {
+  equals?: $Enums.Phong_trang_thai | Prisma.EnumPhong_trang_thaiFieldRefInput<$PrismaModel> | null
+  in?: $Enums.Phong_trang_thai[] | null
+  notIn?: $Enums.Phong_trang_thai[] | null
+  not?: Prisma.NestedEnumPhong_trang_thaiNullableWithAggregatesFilter<$PrismaModel> | $Enums.Phong_trang_thai | null
+  _count?: Prisma.NestedIntNullableFilter<$PrismaModel>
+  _min?: Prisma.NestedEnumPhong_trang_thaiNullableFilter<$PrismaModel>
+  _max?: Prisma.NestedEnumPhong_trang_thaiNullableFilter<$PrismaModel>
+}
+
+export type EnumThanhToan_phuong_thucFilter<$PrismaModel = never> = {
+  equals?: $Enums.ThanhToan_phuong_thuc | Prisma.EnumThanhToan_phuong_thucFieldRefInput<$PrismaModel>
+  in?: $Enums.ThanhToan_phuong_thuc[]
+  notIn?: $Enums.ThanhToan_phuong_thuc[]
+  not?: Prisma.NestedEnumThanhToan_phuong_thucFilter<$PrismaModel> | $Enums.ThanhToan_phuong_thuc
+}
+
+export type EnumThanhToan_trang_thaiFilter<$PrismaModel = never> = {
+  equals?: $Enums.ThanhToan_trang_thai | Prisma.EnumThanhToan_trang_thaiFieldRefInput<$PrismaModel>
+  in?: $Enums.ThanhToan_trang_thai[]
+  notIn?: $Enums.ThanhToan_trang_thai[]
+  not?: Prisma.NestedEnumThanhToan_trang_thaiFilter<$PrismaModel> | $Enums.ThanhToan_trang_thai
+}
+
+export type JsonNullableFilter<$PrismaModel = never> =
+| Prisma.PatchUndefined<
+    Prisma.Either<Required<JsonNullableFilterBase<$PrismaModel>>, Exclude<keyof Required<JsonNullableFilterBase<$PrismaModel>>, 'path'>>,
+    Required<JsonNullableFilterBase<$PrismaModel>>
+  >
+| Prisma.OptionalFlat<Omit<Required<JsonNullableFilterBase<$PrismaModel>>, 'path'>>
+
+export type JsonNullableFilterBase<$PrismaModel = never> = {
+  equals?: runtime.InputJsonValue | Prisma.JsonFieldRefInput<$PrismaModel> | Prisma.JsonNullValueFilter
+  path?: string
+  mode?: Prisma.QueryMode | Prisma.EnumQueryModeFieldRefInput<$PrismaModel>
+  string_contains?: string | Prisma.StringFieldRefInput<$PrismaModel>
+  string_starts_with?: string | Prisma.StringFieldRefInput<$PrismaModel>
+  string_ends_with?: string | Prisma.StringFieldRefInput<$PrismaModel>
+  array_starts_with?: runtime.InputJsonValue | Prisma.JsonFieldRefInput<$PrismaModel> | null
+  array_ends_with?: runtime.InputJsonValue | Prisma.JsonFieldRefInput<$PrismaModel> | null
+  array_contains?: runtime.InputJsonValue | Prisma.JsonFieldRefInput<$PrismaModel> | null
+  lt?: runtime.InputJsonValue
+  lte?: runtime.InputJsonValue
+  gt?: runtime.InputJsonValue
+  gte?: runtime.InputJsonValue
+  not?: runtime.InputJsonValue | Prisma.JsonFieldRefInput<$PrismaModel> | Prisma.JsonNullValueFilter
+}
+
+export type EnumThanhToan_phuong_thucWithAggregatesFilter<$PrismaModel = never> = {
+  equals?: $Enums.ThanhToan_phuong_thuc | Prisma.EnumThanhToan_phuong_thucFieldRefInput<$PrismaModel>
+  in?: $Enums.ThanhToan_phuong_thuc[]
+  notIn?: $Enums.ThanhToan_phuong_thuc[]
+  not?: Prisma.NestedEnumThanhToan_phuong_thucWithAggregatesFilter<$PrismaModel> | $Enums.ThanhToan_phuong_thuc
   _count?: Prisma.NestedIntFilter<$PrismaModel>
-  _avg?: Prisma.NestedDecimalFilter<$PrismaModel>
-  _sum?: Prisma.NestedDecimalFilter<$PrismaModel>
-  _min?: Prisma.NestedDecimalFilter<$PrismaModel>
-  _max?: Prisma.NestedDecimalFilter<$PrismaModel>
+  _min?: Prisma.NestedEnumThanhToan_phuong_thucFilter<$PrismaModel>
+  _max?: Prisma.NestedEnumThanhToan_phuong_thucFilter<$PrismaModel>
+}
+
+export type EnumThanhToan_trang_thaiWithAggregatesFilter<$PrismaModel = never> = {
+  equals?: $Enums.ThanhToan_trang_thai | Prisma.EnumThanhToan_trang_thaiFieldRefInput<$PrismaModel>
+  in?: $Enums.ThanhToan_trang_thai[]
+  notIn?: $Enums.ThanhToan_trang_thai[]
+  not?: Prisma.NestedEnumThanhToan_trang_thaiWithAggregatesFilter<$PrismaModel> | $Enums.ThanhToan_trang_thai
+  _count?: Prisma.NestedIntFilter<$PrismaModel>
+  _min?: Prisma.NestedEnumThanhToan_trang_thaiFilter<$PrismaModel>
+  _max?: Prisma.NestedEnumThanhToan_trang_thaiFilter<$PrismaModel>
+}
+
+export type JsonNullableWithAggregatesFilter<$PrismaModel = never> =
+| Prisma.PatchUndefined<
+    Prisma.Either<Required<JsonNullableWithAggregatesFilterBase<$PrismaModel>>, Exclude<keyof Required<JsonNullableWithAggregatesFilterBase<$PrismaModel>>, 'path'>>,
+    Required<JsonNullableWithAggregatesFilterBase<$PrismaModel>>
+  >
+| Prisma.OptionalFlat<Omit<Required<JsonNullableWithAggregatesFilterBase<$PrismaModel>>, 'path'>>
+
+export type JsonNullableWithAggregatesFilterBase<$PrismaModel = never> = {
+  equals?: runtime.InputJsonValue | Prisma.JsonFieldRefInput<$PrismaModel> | Prisma.JsonNullValueFilter
+  path?: string
+  mode?: Prisma.QueryMode | Prisma.EnumQueryModeFieldRefInput<$PrismaModel>
+  string_contains?: string | Prisma.StringFieldRefInput<$PrismaModel>
+  string_starts_with?: string | Prisma.StringFieldRefInput<$PrismaModel>
+  string_ends_with?: string | Prisma.StringFieldRefInput<$PrismaModel>
+  array_starts_with?: runtime.InputJsonValue | Prisma.JsonFieldRefInput<$PrismaModel> | null
+  array_ends_with?: runtime.InputJsonValue | Prisma.JsonFieldRefInput<$PrismaModel> | null
+  array_contains?: runtime.InputJsonValue | Prisma.JsonFieldRefInput<$PrismaModel> | null
+  lt?: runtime.InputJsonValue
+  lte?: runtime.InputJsonValue
+  gt?: runtime.InputJsonValue
+  gte?: runtime.InputJsonValue
+  not?: runtime.InputJsonValue | Prisma.JsonFieldRefInput<$PrismaModel> | Prisma.JsonNullValueFilter
+  _count?: Prisma.NestedIntNullableFilter<$PrismaModel>
+  _min?: Prisma.NestedJsonNullableFilter<$PrismaModel>
+  _max?: Prisma.NestedJsonNullableFilter<$PrismaModel>
+}
+
+export type EnumDangKyChuPhong_trang_thaiFilter<$PrismaModel = never> = {
+  equals?: $Enums.DangKyChuPhong_trang_thai | Prisma.EnumDangKyChuPhong_trang_thaiFieldRefInput<$PrismaModel>
+  in?: $Enums.DangKyChuPhong_trang_thai[]
+  notIn?: $Enums.DangKyChuPhong_trang_thai[]
+  not?: Prisma.NestedEnumDangKyChuPhong_trang_thaiFilter<$PrismaModel> | $Enums.DangKyChuPhong_trang_thai
+}
+
+export type EnumDangKyChuPhong_trang_thaiWithAggregatesFilter<$PrismaModel = never> = {
+  equals?: $Enums.DangKyChuPhong_trang_thai | Prisma.EnumDangKyChuPhong_trang_thaiFieldRefInput<$PrismaModel>
+  in?: $Enums.DangKyChuPhong_trang_thai[]
+  notIn?: $Enums.DangKyChuPhong_trang_thai[]
+  not?: Prisma.NestedEnumDangKyChuPhong_trang_thaiWithAggregatesFilter<$PrismaModel> | $Enums.DangKyChuPhong_trang_thai
+  _count?: Prisma.NestedIntFilter<$PrismaModel>
+  _min?: Prisma.NestedEnumDangKyChuPhong_trang_thaiFilter<$PrismaModel>
+  _max?: Prisma.NestedEnumDangKyChuPhong_trang_thaiFilter<$PrismaModel>
+}
+
+export type EnumHoanTien_trang_thaiFilter<$PrismaModel = never> = {
+  equals?: $Enums.HoanTien_trang_thai | Prisma.EnumHoanTien_trang_thaiFieldRefInput<$PrismaModel>
+  in?: $Enums.HoanTien_trang_thai[]
+  notIn?: $Enums.HoanTien_trang_thai[]
+  not?: Prisma.NestedEnumHoanTien_trang_thaiFilter<$PrismaModel> | $Enums.HoanTien_trang_thai
+}
+
+export type EnumHoanTien_trang_thaiWithAggregatesFilter<$PrismaModel = never> = {
+  equals?: $Enums.HoanTien_trang_thai | Prisma.EnumHoanTien_trang_thaiFieldRefInput<$PrismaModel>
+  in?: $Enums.HoanTien_trang_thai[]
+  notIn?: $Enums.HoanTien_trang_thai[]
+  not?: Prisma.NestedEnumHoanTien_trang_thaiWithAggregatesFilter<$PrismaModel> | $Enums.HoanTien_trang_thai
+  _count?: Prisma.NestedIntFilter<$PrismaModel>
+  _min?: Prisma.NestedEnumHoanTien_trang_thaiFilter<$PrismaModel>
+  _max?: Prisma.NestedEnumHoanTien_trang_thaiFilter<$PrismaModel>
+}
+
+export type EnumHangVip_trang_thaiFilter<$PrismaModel = never> = {
+  equals?: $Enums.HangVip_trang_thai | Prisma.EnumHangVip_trang_thaiFieldRefInput<$PrismaModel>
+  in?: $Enums.HangVip_trang_thai[]
+  notIn?: $Enums.HangVip_trang_thai[]
+  not?: Prisma.NestedEnumHangVip_trang_thaiFilter<$PrismaModel> | $Enums.HangVip_trang_thai
+}
+
+export type EnumHangVip_trang_thaiWithAggregatesFilter<$PrismaModel = never> = {
+  equals?: $Enums.HangVip_trang_thai | Prisma.EnumHangVip_trang_thaiFieldRefInput<$PrismaModel>
+  in?: $Enums.HangVip_trang_thai[]
+  notIn?: $Enums.HangVip_trang_thai[]
+  not?: Prisma.NestedEnumHangVip_trang_thaiWithAggregatesFilter<$PrismaModel> | $Enums.HangVip_trang_thai
+  _count?: Prisma.NestedIntFilter<$PrismaModel>
+  _min?: Prisma.NestedEnumHangVip_trang_thaiFilter<$PrismaModel>
+  _max?: Prisma.NestedEnumHangVip_trang_thaiFilter<$PrismaModel>
+}
+
+export type EnumLichSuHangVip_loai_thay_doiFilter<$PrismaModel = never> = {
+  equals?: $Enums.LichSuHangVip_loai_thay_doi | Prisma.EnumLichSuHangVip_loai_thay_doiFieldRefInput<$PrismaModel>
+  in?: $Enums.LichSuHangVip_loai_thay_doi[]
+  notIn?: $Enums.LichSuHangVip_loai_thay_doi[]
+  not?: Prisma.NestedEnumLichSuHangVip_loai_thay_doiFilter<$PrismaModel> | $Enums.LichSuHangVip_loai_thay_doi
+}
+
+export type EnumLichSuHangVip_trang_thai_cuNullableFilter<$PrismaModel = never> = {
+  equals?: $Enums.LichSuHangVip_trang_thai_cu | Prisma.EnumLichSuHangVip_trang_thai_cuFieldRefInput<$PrismaModel> | null
+  in?: $Enums.LichSuHangVip_trang_thai_cu[] | null
+  notIn?: $Enums.LichSuHangVip_trang_thai_cu[] | null
+  not?: Prisma.NestedEnumLichSuHangVip_trang_thai_cuNullableFilter<$PrismaModel> | $Enums.LichSuHangVip_trang_thai_cu | null
+}
+
+export type EnumLichSuHangVip_trang_thai_moiFilter<$PrismaModel = never> = {
+  equals?: $Enums.LichSuHangVip_trang_thai_moi | Prisma.EnumLichSuHangVip_trang_thai_moiFieldRefInput<$PrismaModel>
+  in?: $Enums.LichSuHangVip_trang_thai_moi[]
+  notIn?: $Enums.LichSuHangVip_trang_thai_moi[]
+  not?: Prisma.NestedEnumLichSuHangVip_trang_thai_moiFilter<$PrismaModel> | $Enums.LichSuHangVip_trang_thai_moi
+}
+
+export type EnumLichSuHangVip_loai_thay_doiWithAggregatesFilter<$PrismaModel = never> = {
+  equals?: $Enums.LichSuHangVip_loai_thay_doi | Prisma.EnumLichSuHangVip_loai_thay_doiFieldRefInput<$PrismaModel>
+  in?: $Enums.LichSuHangVip_loai_thay_doi[]
+  notIn?: $Enums.LichSuHangVip_loai_thay_doi[]
+  not?: Prisma.NestedEnumLichSuHangVip_loai_thay_doiWithAggregatesFilter<$PrismaModel> | $Enums.LichSuHangVip_loai_thay_doi
+  _count?: Prisma.NestedIntFilter<$PrismaModel>
+  _min?: Prisma.NestedEnumLichSuHangVip_loai_thay_doiFilter<$PrismaModel>
+  _max?: Prisma.NestedEnumLichSuHangVip_loai_thay_doiFilter<$PrismaModel>
+}
+
+export type EnumLichSuHangVip_trang_thai_cuNullableWithAggregatesFilter<$PrismaModel = never> = {
+  equals?: $Enums.LichSuHangVip_trang_thai_cu | Prisma.EnumLichSuHangVip_trang_thai_cuFieldRefInput<$PrismaModel> | null
+  in?: $Enums.LichSuHangVip_trang_thai_cu[] | null
+  notIn?: $Enums.LichSuHangVip_trang_thai_cu[] | null
+  not?: Prisma.NestedEnumLichSuHangVip_trang_thai_cuNullableWithAggregatesFilter<$PrismaModel> | $Enums.LichSuHangVip_trang_thai_cu | null
+  _count?: Prisma.NestedIntNullableFilter<$PrismaModel>
+  _min?: Prisma.NestedEnumLichSuHangVip_trang_thai_cuNullableFilter<$PrismaModel>
+  _max?: Prisma.NestedEnumLichSuHangVip_trang_thai_cuNullableFilter<$PrismaModel>
+}
+
+export type EnumLichSuHangVip_trang_thai_moiWithAggregatesFilter<$PrismaModel = never> = {
+  equals?: $Enums.LichSuHangVip_trang_thai_moi | Prisma.EnumLichSuHangVip_trang_thai_moiFieldRefInput<$PrismaModel>
+  in?: $Enums.LichSuHangVip_trang_thai_moi[]
+  notIn?: $Enums.LichSuHangVip_trang_thai_moi[]
+  not?: Prisma.NestedEnumLichSuHangVip_trang_thai_moiWithAggregatesFilter<$PrismaModel> | $Enums.LichSuHangVip_trang_thai_moi
+  _count?: Prisma.NestedIntFilter<$PrismaModel>
+  _min?: Prisma.NestedEnumLichSuHangVip_trang_thai_moiFilter<$PrismaModel>
+  _max?: Prisma.NestedEnumLichSuHangVip_trang_thai_moiFilter<$PrismaModel>
+}
+
+export type EnumThanhVienVip_trang_thaiFilter<$PrismaModel = never> = {
+  equals?: $Enums.ThanhVienVip_trang_thai | Prisma.EnumThanhVienVip_trang_thaiFieldRefInput<$PrismaModel>
+  in?: $Enums.ThanhVienVip_trang_thai[]
+  notIn?: $Enums.ThanhVienVip_trang_thai[]
+  not?: Prisma.NestedEnumThanhVienVip_trang_thaiFilter<$PrismaModel> | $Enums.ThanhVienVip_trang_thai
+}
+
+export type EnumThanhVienVip_trang_thaiWithAggregatesFilter<$PrismaModel = never> = {
+  equals?: $Enums.ThanhVienVip_trang_thai | Prisma.EnumThanhVienVip_trang_thaiFieldRefInput<$PrismaModel>
+  in?: $Enums.ThanhVienVip_trang_thai[]
+  notIn?: $Enums.ThanhVienVip_trang_thai[]
+  not?: Prisma.NestedEnumThanhVienVip_trang_thaiWithAggregatesFilter<$PrismaModel> | $Enums.ThanhVienVip_trang_thai
+  _count?: Prisma.NestedIntFilter<$PrismaModel>
+  _min?: Prisma.NestedEnumThanhVienVip_trang_thaiFilter<$PrismaModel>
+  _max?: Prisma.NestedEnumThanhVienVip_trang_thaiFilter<$PrismaModel>
+}
+
+export type EnumVoucher_loai_giam_giaFilter<$PrismaModel = never> = {
+  equals?: $Enums.Voucher_loai_giam_gia | Prisma.EnumVoucher_loai_giam_giaFieldRefInput<$PrismaModel>
+  in?: $Enums.Voucher_loai_giam_gia[]
+  notIn?: $Enums.Voucher_loai_giam_gia[]
+  not?: Prisma.NestedEnumVoucher_loai_giam_giaFilter<$PrismaModel> | $Enums.Voucher_loai_giam_gia
+}
+
+export type EnumVoucher_kieu_phan_phoiFilter<$PrismaModel = never> = {
+  equals?: $Enums.Voucher_kieu_phan_phoi | Prisma.EnumVoucher_kieu_phan_phoiFieldRefInput<$PrismaModel>
+  in?: $Enums.Voucher_kieu_phan_phoi[]
+  notIn?: $Enums.Voucher_kieu_phan_phoi[]
+  not?: Prisma.NestedEnumVoucher_kieu_phan_phoiFilter<$PrismaModel> | $Enums.Voucher_kieu_phan_phoi
+}
+
+export type EnumVoucher_doi_tuong_ap_dungFilter<$PrismaModel = never> = {
+  equals?: $Enums.Voucher_doi_tuong_ap_dung | Prisma.EnumVoucher_doi_tuong_ap_dungFieldRefInput<$PrismaModel>
+  in?: $Enums.Voucher_doi_tuong_ap_dung[]
+  notIn?: $Enums.Voucher_doi_tuong_ap_dung[]
+  not?: Prisma.NestedEnumVoucher_doi_tuong_ap_dungFilter<$PrismaModel> | $Enums.Voucher_doi_tuong_ap_dung
+}
+
+export type EnumVoucher_pham_vi_ap_dungFilter<$PrismaModel = never> = {
+  equals?: $Enums.Voucher_pham_vi_ap_dung | Prisma.EnumVoucher_pham_vi_ap_dungFieldRefInput<$PrismaModel>
+  in?: $Enums.Voucher_pham_vi_ap_dung[]
+  notIn?: $Enums.Voucher_pham_vi_ap_dung[]
+  not?: Prisma.NestedEnumVoucher_pham_vi_ap_dungFilter<$PrismaModel> | $Enums.Voucher_pham_vi_ap_dung
+}
+
+export type EnumVoucher_trang_thaiFilter<$PrismaModel = never> = {
+  equals?: $Enums.Voucher_trang_thai | Prisma.EnumVoucher_trang_thaiFieldRefInput<$PrismaModel>
+  in?: $Enums.Voucher_trang_thai[]
+  notIn?: $Enums.Voucher_trang_thai[]
+  not?: Prisma.NestedEnumVoucher_trang_thaiFilter<$PrismaModel> | $Enums.Voucher_trang_thai
+}
+
+export type EnumVoucher_loai_giam_giaWithAggregatesFilter<$PrismaModel = never> = {
+  equals?: $Enums.Voucher_loai_giam_gia | Prisma.EnumVoucher_loai_giam_giaFieldRefInput<$PrismaModel>
+  in?: $Enums.Voucher_loai_giam_gia[]
+  notIn?: $Enums.Voucher_loai_giam_gia[]
+  not?: Prisma.NestedEnumVoucher_loai_giam_giaWithAggregatesFilter<$PrismaModel> | $Enums.Voucher_loai_giam_gia
+  _count?: Prisma.NestedIntFilter<$PrismaModel>
+  _min?: Prisma.NestedEnumVoucher_loai_giam_giaFilter<$PrismaModel>
+  _max?: Prisma.NestedEnumVoucher_loai_giam_giaFilter<$PrismaModel>
+}
+
+export type EnumVoucher_kieu_phan_phoiWithAggregatesFilter<$PrismaModel = never> = {
+  equals?: $Enums.Voucher_kieu_phan_phoi | Prisma.EnumVoucher_kieu_phan_phoiFieldRefInput<$PrismaModel>
+  in?: $Enums.Voucher_kieu_phan_phoi[]
+  notIn?: $Enums.Voucher_kieu_phan_phoi[]
+  not?: Prisma.NestedEnumVoucher_kieu_phan_phoiWithAggregatesFilter<$PrismaModel> | $Enums.Voucher_kieu_phan_phoi
+  _count?: Prisma.NestedIntFilter<$PrismaModel>
+  _min?: Prisma.NestedEnumVoucher_kieu_phan_phoiFilter<$PrismaModel>
+  _max?: Prisma.NestedEnumVoucher_kieu_phan_phoiFilter<$PrismaModel>
+}
+
+export type EnumVoucher_doi_tuong_ap_dungWithAggregatesFilter<$PrismaModel = never> = {
+  equals?: $Enums.Voucher_doi_tuong_ap_dung | Prisma.EnumVoucher_doi_tuong_ap_dungFieldRefInput<$PrismaModel>
+  in?: $Enums.Voucher_doi_tuong_ap_dung[]
+  notIn?: $Enums.Voucher_doi_tuong_ap_dung[]
+  not?: Prisma.NestedEnumVoucher_doi_tuong_ap_dungWithAggregatesFilter<$PrismaModel> | $Enums.Voucher_doi_tuong_ap_dung
+  _count?: Prisma.NestedIntFilter<$PrismaModel>
+  _min?: Prisma.NestedEnumVoucher_doi_tuong_ap_dungFilter<$PrismaModel>
+  _max?: Prisma.NestedEnumVoucher_doi_tuong_ap_dungFilter<$PrismaModel>
+}
+
+export type EnumVoucher_pham_vi_ap_dungWithAggregatesFilter<$PrismaModel = never> = {
+  equals?: $Enums.Voucher_pham_vi_ap_dung | Prisma.EnumVoucher_pham_vi_ap_dungFieldRefInput<$PrismaModel>
+  in?: $Enums.Voucher_pham_vi_ap_dung[]
+  notIn?: $Enums.Voucher_pham_vi_ap_dung[]
+  not?: Prisma.NestedEnumVoucher_pham_vi_ap_dungWithAggregatesFilter<$PrismaModel> | $Enums.Voucher_pham_vi_ap_dung
+  _count?: Prisma.NestedIntFilter<$PrismaModel>
+  _min?: Prisma.NestedEnumVoucher_pham_vi_ap_dungFilter<$PrismaModel>
+  _max?: Prisma.NestedEnumVoucher_pham_vi_ap_dungFilter<$PrismaModel>
+}
+
+export type EnumVoucher_trang_thaiWithAggregatesFilter<$PrismaModel = never> = {
+  equals?: $Enums.Voucher_trang_thai | Prisma.EnumVoucher_trang_thaiFieldRefInput<$PrismaModel>
+  in?: $Enums.Voucher_trang_thai[]
+  notIn?: $Enums.Voucher_trang_thai[]
+  not?: Prisma.NestedEnumVoucher_trang_thaiWithAggregatesFilter<$PrismaModel> | $Enums.Voucher_trang_thai
+  _count?: Prisma.NestedIntFilter<$PrismaModel>
+  _min?: Prisma.NestedEnumVoucher_trang_thaiFilter<$PrismaModel>
+  _max?: Prisma.NestedEnumVoucher_trang_thaiFilter<$PrismaModel>
+}
+
+export type EnumVoucherKhachHang_nguon_nhanFilter<$PrismaModel = never> = {
+  equals?: $Enums.VoucherKhachHang_nguon_nhan | Prisma.EnumVoucherKhachHang_nguon_nhanFieldRefInput<$PrismaModel>
+  in?: $Enums.VoucherKhachHang_nguon_nhan[]
+  notIn?: $Enums.VoucherKhachHang_nguon_nhan[]
+  not?: Prisma.NestedEnumVoucherKhachHang_nguon_nhanFilter<$PrismaModel> | $Enums.VoucherKhachHang_nguon_nhan
+}
+
+export type EnumVoucherKhachHang_trang_thaiFilter<$PrismaModel = never> = {
+  equals?: $Enums.VoucherKhachHang_trang_thai | Prisma.EnumVoucherKhachHang_trang_thaiFieldRefInput<$PrismaModel>
+  in?: $Enums.VoucherKhachHang_trang_thai[]
+  notIn?: $Enums.VoucherKhachHang_trang_thai[]
+  not?: Prisma.NestedEnumVoucherKhachHang_trang_thaiFilter<$PrismaModel> | $Enums.VoucherKhachHang_trang_thai
+}
+
+export type EnumVoucherKhachHang_nguon_nhanWithAggregatesFilter<$PrismaModel = never> = {
+  equals?: $Enums.VoucherKhachHang_nguon_nhan | Prisma.EnumVoucherKhachHang_nguon_nhanFieldRefInput<$PrismaModel>
+  in?: $Enums.VoucherKhachHang_nguon_nhan[]
+  notIn?: $Enums.VoucherKhachHang_nguon_nhan[]
+  not?: Prisma.NestedEnumVoucherKhachHang_nguon_nhanWithAggregatesFilter<$PrismaModel> | $Enums.VoucherKhachHang_nguon_nhan
+  _count?: Prisma.NestedIntFilter<$PrismaModel>
+  _min?: Prisma.NestedEnumVoucherKhachHang_nguon_nhanFilter<$PrismaModel>
+  _max?: Prisma.NestedEnumVoucherKhachHang_nguon_nhanFilter<$PrismaModel>
+}
+
+export type EnumVoucherKhachHang_trang_thaiWithAggregatesFilter<$PrismaModel = never> = {
+  equals?: $Enums.VoucherKhachHang_trang_thai | Prisma.EnumVoucherKhachHang_trang_thaiFieldRefInput<$PrismaModel>
+  in?: $Enums.VoucherKhachHang_trang_thai[]
+  notIn?: $Enums.VoucherKhachHang_trang_thai[]
+  not?: Prisma.NestedEnumVoucherKhachHang_trang_thaiWithAggregatesFilter<$PrismaModel> | $Enums.VoucherKhachHang_trang_thai
+  _count?: Prisma.NestedIntFilter<$PrismaModel>
+  _min?: Prisma.NestedEnumVoucherKhachHang_trang_thaiFilter<$PrismaModel>
+  _max?: Prisma.NestedEnumVoucherKhachHang_trang_thaiFilter<$PrismaModel>
+}
+
+export type EnumLoaiPhong_trang_thaiFilter<$PrismaModel = never> = {
+  equals?: $Enums.LoaiPhong_trang_thai | Prisma.EnumLoaiPhong_trang_thaiFieldRefInput<$PrismaModel>
+  in?: $Enums.LoaiPhong_trang_thai[]
+  notIn?: $Enums.LoaiPhong_trang_thai[]
+  not?: Prisma.NestedEnumLoaiPhong_trang_thaiFilter<$PrismaModel> | $Enums.LoaiPhong_trang_thai
+}
+
+export type EnumLoaiPhong_trang_thaiWithAggregatesFilter<$PrismaModel = never> = {
+  equals?: $Enums.LoaiPhong_trang_thai | Prisma.EnumLoaiPhong_trang_thaiFieldRefInput<$PrismaModel>
+  in?: $Enums.LoaiPhong_trang_thai[]
+  notIn?: $Enums.LoaiPhong_trang_thai[]
+  not?: Prisma.NestedEnumLoaiPhong_trang_thaiWithAggregatesFilter<$PrismaModel> | $Enums.LoaiPhong_trang_thai
+  _count?: Prisma.NestedIntFilter<$PrismaModel>
+  _min?: Prisma.NestedEnumLoaiPhong_trang_thaiFilter<$PrismaModel>
+  _max?: Prisma.NestedEnumLoaiPhong_trang_thaiFilter<$PrismaModel>
+}
+
+export type EnumGiuongKhuVuc_loai_giuongFilter<$PrismaModel = never> = {
+  equals?: $Enums.GiuongKhuVuc_loai_giuong | Prisma.EnumGiuongKhuVuc_loai_giuongFieldRefInput<$PrismaModel>
+  in?: $Enums.GiuongKhuVuc_loai_giuong[]
+  notIn?: $Enums.GiuongKhuVuc_loai_giuong[]
+  not?: Prisma.NestedEnumGiuongKhuVuc_loai_giuongFilter<$PrismaModel> | $Enums.GiuongKhuVuc_loai_giuong
+}
+
+export type EnumGiuongKhuVuc_loai_giuongWithAggregatesFilter<$PrismaModel = never> = {
+  equals?: $Enums.GiuongKhuVuc_loai_giuong | Prisma.EnumGiuongKhuVuc_loai_giuongFieldRefInput<$PrismaModel>
+  in?: $Enums.GiuongKhuVuc_loai_giuong[]
+  notIn?: $Enums.GiuongKhuVuc_loai_giuong[]
+  not?: Prisma.NestedEnumGiuongKhuVuc_loai_giuongWithAggregatesFilter<$PrismaModel> | $Enums.GiuongKhuVuc_loai_giuong
+  _count?: Prisma.NestedIntFilter<$PrismaModel>
+  _min?: Prisma.NestedEnumGiuongKhuVuc_loai_giuongFilter<$PrismaModel>
+  _max?: Prisma.NestedEnumGiuongKhuVuc_loai_giuongFilter<$PrismaModel>
+}
+
+export type EnumKhuVucNgu_loai_khu_vucFilter<$PrismaModel = never> = {
+  equals?: $Enums.KhuVucNgu_loai_khu_vuc | Prisma.EnumKhuVucNgu_loai_khu_vucFieldRefInput<$PrismaModel>
+  in?: $Enums.KhuVucNgu_loai_khu_vuc[]
+  notIn?: $Enums.KhuVucNgu_loai_khu_vuc[]
+  not?: Prisma.NestedEnumKhuVucNgu_loai_khu_vucFilter<$PrismaModel> | $Enums.KhuVucNgu_loai_khu_vuc
+}
+
+export type EnumKhuVucNgu_loai_khu_vucWithAggregatesFilter<$PrismaModel = never> = {
+  equals?: $Enums.KhuVucNgu_loai_khu_vuc | Prisma.EnumKhuVucNgu_loai_khu_vucFieldRefInput<$PrismaModel>
+  in?: $Enums.KhuVucNgu_loai_khu_vuc[]
+  notIn?: $Enums.KhuVucNgu_loai_khu_vuc[]
+  not?: Prisma.NestedEnumKhuVucNgu_loai_khu_vucWithAggregatesFilter<$PrismaModel> | $Enums.KhuVucNgu_loai_khu_vuc
+  _count?: Prisma.NestedIntFilter<$PrismaModel>
+  _min?: Prisma.NestedEnumKhuVucNgu_loai_khu_vucFilter<$PrismaModel>
+  _max?: Prisma.NestedEnumKhuVucNgu_loai_khu_vucFilter<$PrismaModel>
 }
 
 export type NestedIntFilter<$PrismaModel = never> = {
@@ -431,21 +849,75 @@ export type NestedDateTimeWithAggregatesFilter<$PrismaModel = never> = {
   _max?: Prisma.NestedDateTimeFilter<$PrismaModel>
 }
 
-export type NestedEnumDatPhong_trang_thaiNullableFilter<$PrismaModel = never> = {
-  equals?: $Enums.DatPhong_trang_thai | Prisma.EnumDatPhong_trang_thaiFieldRefInput<$PrismaModel> | null
-  in?: $Enums.DatPhong_trang_thai[] | null
-  notIn?: $Enums.DatPhong_trang_thai[] | null
-  not?: Prisma.NestedEnumDatPhong_trang_thaiNullableFilter<$PrismaModel> | $Enums.DatPhong_trang_thai | null
+export type NestedDecimalNullableFilter<$PrismaModel = never> = {
+  equals?: runtime.Decimal | runtime.DecimalJsLike | number | string | Prisma.DecimalFieldRefInput<$PrismaModel> | null
+  in?: runtime.Decimal[] | runtime.DecimalJsLike[] | number[] | string[] | null
+  notIn?: runtime.Decimal[] | runtime.DecimalJsLike[] | number[] | string[] | null
+  lt?: runtime.Decimal | runtime.DecimalJsLike | number | string | Prisma.DecimalFieldRefInput<$PrismaModel>
+  lte?: runtime.Decimal | runtime.DecimalJsLike | number | string | Prisma.DecimalFieldRefInput<$PrismaModel>
+  gt?: runtime.Decimal | runtime.DecimalJsLike | number | string | Prisma.DecimalFieldRefInput<$PrismaModel>
+  gte?: runtime.Decimal | runtime.DecimalJsLike | number | string | Prisma.DecimalFieldRefInput<$PrismaModel>
+  not?: Prisma.NestedDecimalNullableFilter<$PrismaModel> | runtime.Decimal | runtime.DecimalJsLike | number | string | null
 }
 
-export type NestedEnumDatPhong_trang_thaiNullableWithAggregatesFilter<$PrismaModel = never> = {
-  equals?: $Enums.DatPhong_trang_thai | Prisma.EnumDatPhong_trang_thaiFieldRefInput<$PrismaModel> | null
-  in?: $Enums.DatPhong_trang_thai[] | null
-  notIn?: $Enums.DatPhong_trang_thai[] | null
-  not?: Prisma.NestedEnumDatPhong_trang_thaiNullableWithAggregatesFilter<$PrismaModel> | $Enums.DatPhong_trang_thai | null
+export type NestedDecimalFilter<$PrismaModel = never> = {
+  equals?: runtime.Decimal | runtime.DecimalJsLike | number | string | Prisma.DecimalFieldRefInput<$PrismaModel>
+  in?: runtime.Decimal[] | runtime.DecimalJsLike[] | number[] | string[]
+  notIn?: runtime.Decimal[] | runtime.DecimalJsLike[] | number[] | string[]
+  lt?: runtime.Decimal | runtime.DecimalJsLike | number | string | Prisma.DecimalFieldRefInput<$PrismaModel>
+  lte?: runtime.Decimal | runtime.DecimalJsLike | number | string | Prisma.DecimalFieldRefInput<$PrismaModel>
+  gt?: runtime.Decimal | runtime.DecimalJsLike | number | string | Prisma.DecimalFieldRefInput<$PrismaModel>
+  gte?: runtime.Decimal | runtime.DecimalJsLike | number | string | Prisma.DecimalFieldRefInput<$PrismaModel>
+  not?: Prisma.NestedDecimalFilter<$PrismaModel> | runtime.Decimal | runtime.DecimalJsLike | number | string
+}
+
+export type NestedEnumDatPhong_trang_thaiFilter<$PrismaModel = never> = {
+  equals?: $Enums.DatPhong_trang_thai | Prisma.EnumDatPhong_trang_thaiFieldRefInput<$PrismaModel>
+  in?: $Enums.DatPhong_trang_thai[]
+  notIn?: $Enums.DatPhong_trang_thai[]
+  not?: Prisma.NestedEnumDatPhong_trang_thaiFilter<$PrismaModel> | $Enums.DatPhong_trang_thai
+}
+
+export type NestedDecimalNullableWithAggregatesFilter<$PrismaModel = never> = {
+  equals?: runtime.Decimal | runtime.DecimalJsLike | number | string | Prisma.DecimalFieldRefInput<$PrismaModel> | null
+  in?: runtime.Decimal[] | runtime.DecimalJsLike[] | number[] | string[] | null
+  notIn?: runtime.Decimal[] | runtime.DecimalJsLike[] | number[] | string[] | null
+  lt?: runtime.Decimal | runtime.DecimalJsLike | number | string | Prisma.DecimalFieldRefInput<$PrismaModel>
+  lte?: runtime.Decimal | runtime.DecimalJsLike | number | string | Prisma.DecimalFieldRefInput<$PrismaModel>
+  gt?: runtime.Decimal | runtime.DecimalJsLike | number | string | Prisma.DecimalFieldRefInput<$PrismaModel>
+  gte?: runtime.Decimal | runtime.DecimalJsLike | number | string | Prisma.DecimalFieldRefInput<$PrismaModel>
+  not?: Prisma.NestedDecimalNullableWithAggregatesFilter<$PrismaModel> | runtime.Decimal | runtime.DecimalJsLike | number | string | null
   _count?: Prisma.NestedIntNullableFilter<$PrismaModel>
-  _min?: Prisma.NestedEnumDatPhong_trang_thaiNullableFilter<$PrismaModel>
-  _max?: Prisma.NestedEnumDatPhong_trang_thaiNullableFilter<$PrismaModel>
+  _avg?: Prisma.NestedDecimalNullableFilter<$PrismaModel>
+  _sum?: Prisma.NestedDecimalNullableFilter<$PrismaModel>
+  _min?: Prisma.NestedDecimalNullableFilter<$PrismaModel>
+  _max?: Prisma.NestedDecimalNullableFilter<$PrismaModel>
+}
+
+export type NestedDecimalWithAggregatesFilter<$PrismaModel = never> = {
+  equals?: runtime.Decimal | runtime.DecimalJsLike | number | string | Prisma.DecimalFieldRefInput<$PrismaModel>
+  in?: runtime.Decimal[] | runtime.DecimalJsLike[] | number[] | string[]
+  notIn?: runtime.Decimal[] | runtime.DecimalJsLike[] | number[] | string[]
+  lt?: runtime.Decimal | runtime.DecimalJsLike | number | string | Prisma.DecimalFieldRefInput<$PrismaModel>
+  lte?: runtime.Decimal | runtime.DecimalJsLike | number | string | Prisma.DecimalFieldRefInput<$PrismaModel>
+  gt?: runtime.Decimal | runtime.DecimalJsLike | number | string | Prisma.DecimalFieldRefInput<$PrismaModel>
+  gte?: runtime.Decimal | runtime.DecimalJsLike | number | string | Prisma.DecimalFieldRefInput<$PrismaModel>
+  not?: Prisma.NestedDecimalWithAggregatesFilter<$PrismaModel> | runtime.Decimal | runtime.DecimalJsLike | number | string
+  _count?: Prisma.NestedIntFilter<$PrismaModel>
+  _avg?: Prisma.NestedDecimalFilter<$PrismaModel>
+  _sum?: Prisma.NestedDecimalFilter<$PrismaModel>
+  _min?: Prisma.NestedDecimalFilter<$PrismaModel>
+  _max?: Prisma.NestedDecimalFilter<$PrismaModel>
+}
+
+export type NestedEnumDatPhong_trang_thaiWithAggregatesFilter<$PrismaModel = never> = {
+  equals?: $Enums.DatPhong_trang_thai | Prisma.EnumDatPhong_trang_thaiFieldRefInput<$PrismaModel>
+  in?: $Enums.DatPhong_trang_thai[]
+  notIn?: $Enums.DatPhong_trang_thai[]
+  not?: Prisma.NestedEnumDatPhong_trang_thaiWithAggregatesFilter<$PrismaModel> | $Enums.DatPhong_trang_thai
+  _count?: Prisma.NestedIntFilter<$PrismaModel>
+  _min?: Prisma.NestedEnumDatPhong_trang_thaiFilter<$PrismaModel>
+  _max?: Prisma.NestedEnumDatPhong_trang_thaiFilter<$PrismaModel>
 }
 
 export type NestedStringFilter<$PrismaModel = never> = {
@@ -494,31 +966,368 @@ export type NestedBoolNullableWithAggregatesFilter<$PrismaModel = never> = {
   _max?: Prisma.NestedBoolNullableFilter<$PrismaModel>
 }
 
-export type NestedDecimalFilter<$PrismaModel = never> = {
-  equals?: runtime.Decimal | runtime.DecimalJsLike | number | string | Prisma.DecimalFieldRefInput<$PrismaModel>
-  in?: runtime.Decimal[] | runtime.DecimalJsLike[] | number[] | string[]
-  notIn?: runtime.Decimal[] | runtime.DecimalJsLike[] | number[] | string[]
-  lt?: runtime.Decimal | runtime.DecimalJsLike | number | string | Prisma.DecimalFieldRefInput<$PrismaModel>
-  lte?: runtime.Decimal | runtime.DecimalJsLike | number | string | Prisma.DecimalFieldRefInput<$PrismaModel>
-  gt?: runtime.Decimal | runtime.DecimalJsLike | number | string | Prisma.DecimalFieldRefInput<$PrismaModel>
-  gte?: runtime.Decimal | runtime.DecimalJsLike | number | string | Prisma.DecimalFieldRefInput<$PrismaModel>
-  not?: Prisma.NestedDecimalFilter<$PrismaModel> | runtime.Decimal | runtime.DecimalJsLike | number | string
+export type NestedEnumPhong_trang_thaiNullableFilter<$PrismaModel = never> = {
+  equals?: $Enums.Phong_trang_thai | Prisma.EnumPhong_trang_thaiFieldRefInput<$PrismaModel> | null
+  in?: $Enums.Phong_trang_thai[] | null
+  notIn?: $Enums.Phong_trang_thai[] | null
+  not?: Prisma.NestedEnumPhong_trang_thaiNullableFilter<$PrismaModel> | $Enums.Phong_trang_thai | null
 }
 
-export type NestedDecimalWithAggregatesFilter<$PrismaModel = never> = {
-  equals?: runtime.Decimal | runtime.DecimalJsLike | number | string | Prisma.DecimalFieldRefInput<$PrismaModel>
-  in?: runtime.Decimal[] | runtime.DecimalJsLike[] | number[] | string[]
-  notIn?: runtime.Decimal[] | runtime.DecimalJsLike[] | number[] | string[]
-  lt?: runtime.Decimal | runtime.DecimalJsLike | number | string | Prisma.DecimalFieldRefInput<$PrismaModel>
-  lte?: runtime.Decimal | runtime.DecimalJsLike | number | string | Prisma.DecimalFieldRefInput<$PrismaModel>
-  gt?: runtime.Decimal | runtime.DecimalJsLike | number | string | Prisma.DecimalFieldRefInput<$PrismaModel>
-  gte?: runtime.Decimal | runtime.DecimalJsLike | number | string | Prisma.DecimalFieldRefInput<$PrismaModel>
-  not?: Prisma.NestedDecimalWithAggregatesFilter<$PrismaModel> | runtime.Decimal | runtime.DecimalJsLike | number | string
+export type NestedEnumPhong_trang_thaiNullableWithAggregatesFilter<$PrismaModel = never> = {
+  equals?: $Enums.Phong_trang_thai | Prisma.EnumPhong_trang_thaiFieldRefInput<$PrismaModel> | null
+  in?: $Enums.Phong_trang_thai[] | null
+  notIn?: $Enums.Phong_trang_thai[] | null
+  not?: Prisma.NestedEnumPhong_trang_thaiNullableWithAggregatesFilter<$PrismaModel> | $Enums.Phong_trang_thai | null
+  _count?: Prisma.NestedIntNullableFilter<$PrismaModel>
+  _min?: Prisma.NestedEnumPhong_trang_thaiNullableFilter<$PrismaModel>
+  _max?: Prisma.NestedEnumPhong_trang_thaiNullableFilter<$PrismaModel>
+}
+
+export type NestedEnumThanhToan_phuong_thucFilter<$PrismaModel = never> = {
+  equals?: $Enums.ThanhToan_phuong_thuc | Prisma.EnumThanhToan_phuong_thucFieldRefInput<$PrismaModel>
+  in?: $Enums.ThanhToan_phuong_thuc[]
+  notIn?: $Enums.ThanhToan_phuong_thuc[]
+  not?: Prisma.NestedEnumThanhToan_phuong_thucFilter<$PrismaModel> | $Enums.ThanhToan_phuong_thuc
+}
+
+export type NestedEnumThanhToan_trang_thaiFilter<$PrismaModel = never> = {
+  equals?: $Enums.ThanhToan_trang_thai | Prisma.EnumThanhToan_trang_thaiFieldRefInput<$PrismaModel>
+  in?: $Enums.ThanhToan_trang_thai[]
+  notIn?: $Enums.ThanhToan_trang_thai[]
+  not?: Prisma.NestedEnumThanhToan_trang_thaiFilter<$PrismaModel> | $Enums.ThanhToan_trang_thai
+}
+
+export type NestedEnumThanhToan_phuong_thucWithAggregatesFilter<$PrismaModel = never> = {
+  equals?: $Enums.ThanhToan_phuong_thuc | Prisma.EnumThanhToan_phuong_thucFieldRefInput<$PrismaModel>
+  in?: $Enums.ThanhToan_phuong_thuc[]
+  notIn?: $Enums.ThanhToan_phuong_thuc[]
+  not?: Prisma.NestedEnumThanhToan_phuong_thucWithAggregatesFilter<$PrismaModel> | $Enums.ThanhToan_phuong_thuc
   _count?: Prisma.NestedIntFilter<$PrismaModel>
-  _avg?: Prisma.NestedDecimalFilter<$PrismaModel>
-  _sum?: Prisma.NestedDecimalFilter<$PrismaModel>
-  _min?: Prisma.NestedDecimalFilter<$PrismaModel>
-  _max?: Prisma.NestedDecimalFilter<$PrismaModel>
+  _min?: Prisma.NestedEnumThanhToan_phuong_thucFilter<$PrismaModel>
+  _max?: Prisma.NestedEnumThanhToan_phuong_thucFilter<$PrismaModel>
+}
+
+export type NestedEnumThanhToan_trang_thaiWithAggregatesFilter<$PrismaModel = never> = {
+  equals?: $Enums.ThanhToan_trang_thai | Prisma.EnumThanhToan_trang_thaiFieldRefInput<$PrismaModel>
+  in?: $Enums.ThanhToan_trang_thai[]
+  notIn?: $Enums.ThanhToan_trang_thai[]
+  not?: Prisma.NestedEnumThanhToan_trang_thaiWithAggregatesFilter<$PrismaModel> | $Enums.ThanhToan_trang_thai
+  _count?: Prisma.NestedIntFilter<$PrismaModel>
+  _min?: Prisma.NestedEnumThanhToan_trang_thaiFilter<$PrismaModel>
+  _max?: Prisma.NestedEnumThanhToan_trang_thaiFilter<$PrismaModel>
+}
+
+export type NestedJsonNullableFilter<$PrismaModel = never> =
+| Prisma.PatchUndefined<
+    Prisma.Either<Required<NestedJsonNullableFilterBase<$PrismaModel>>, Exclude<keyof Required<NestedJsonNullableFilterBase<$PrismaModel>>, 'path'>>,
+    Required<NestedJsonNullableFilterBase<$PrismaModel>>
+  >
+| Prisma.OptionalFlat<Omit<Required<NestedJsonNullableFilterBase<$PrismaModel>>, 'path'>>
+
+export type NestedJsonNullableFilterBase<$PrismaModel = never> = {
+  equals?: runtime.InputJsonValue | Prisma.JsonFieldRefInput<$PrismaModel> | Prisma.JsonNullValueFilter
+  path?: string
+  mode?: Prisma.QueryMode | Prisma.EnumQueryModeFieldRefInput<$PrismaModel>
+  string_contains?: string | Prisma.StringFieldRefInput<$PrismaModel>
+  string_starts_with?: string | Prisma.StringFieldRefInput<$PrismaModel>
+  string_ends_with?: string | Prisma.StringFieldRefInput<$PrismaModel>
+  array_starts_with?: runtime.InputJsonValue | Prisma.JsonFieldRefInput<$PrismaModel> | null
+  array_ends_with?: runtime.InputJsonValue | Prisma.JsonFieldRefInput<$PrismaModel> | null
+  array_contains?: runtime.InputJsonValue | Prisma.JsonFieldRefInput<$PrismaModel> | null
+  lt?: runtime.InputJsonValue
+  lte?: runtime.InputJsonValue
+  gt?: runtime.InputJsonValue
+  gte?: runtime.InputJsonValue
+  not?: runtime.InputJsonValue | Prisma.JsonFieldRefInput<$PrismaModel> | Prisma.JsonNullValueFilter
+}
+
+export type NestedEnumDangKyChuPhong_trang_thaiFilter<$PrismaModel = never> = {
+  equals?: $Enums.DangKyChuPhong_trang_thai | Prisma.EnumDangKyChuPhong_trang_thaiFieldRefInput<$PrismaModel>
+  in?: $Enums.DangKyChuPhong_trang_thai[]
+  notIn?: $Enums.DangKyChuPhong_trang_thai[]
+  not?: Prisma.NestedEnumDangKyChuPhong_trang_thaiFilter<$PrismaModel> | $Enums.DangKyChuPhong_trang_thai
+}
+
+export type NestedEnumDangKyChuPhong_trang_thaiWithAggregatesFilter<$PrismaModel = never> = {
+  equals?: $Enums.DangKyChuPhong_trang_thai | Prisma.EnumDangKyChuPhong_trang_thaiFieldRefInput<$PrismaModel>
+  in?: $Enums.DangKyChuPhong_trang_thai[]
+  notIn?: $Enums.DangKyChuPhong_trang_thai[]
+  not?: Prisma.NestedEnumDangKyChuPhong_trang_thaiWithAggregatesFilter<$PrismaModel> | $Enums.DangKyChuPhong_trang_thai
+  _count?: Prisma.NestedIntFilter<$PrismaModel>
+  _min?: Prisma.NestedEnumDangKyChuPhong_trang_thaiFilter<$PrismaModel>
+  _max?: Prisma.NestedEnumDangKyChuPhong_trang_thaiFilter<$PrismaModel>
+}
+
+export type NestedEnumHoanTien_trang_thaiFilter<$PrismaModel = never> = {
+  equals?: $Enums.HoanTien_trang_thai | Prisma.EnumHoanTien_trang_thaiFieldRefInput<$PrismaModel>
+  in?: $Enums.HoanTien_trang_thai[]
+  notIn?: $Enums.HoanTien_trang_thai[]
+  not?: Prisma.NestedEnumHoanTien_trang_thaiFilter<$PrismaModel> | $Enums.HoanTien_trang_thai
+}
+
+export type NestedEnumHoanTien_trang_thaiWithAggregatesFilter<$PrismaModel = never> = {
+  equals?: $Enums.HoanTien_trang_thai | Prisma.EnumHoanTien_trang_thaiFieldRefInput<$PrismaModel>
+  in?: $Enums.HoanTien_trang_thai[]
+  notIn?: $Enums.HoanTien_trang_thai[]
+  not?: Prisma.NestedEnumHoanTien_trang_thaiWithAggregatesFilter<$PrismaModel> | $Enums.HoanTien_trang_thai
+  _count?: Prisma.NestedIntFilter<$PrismaModel>
+  _min?: Prisma.NestedEnumHoanTien_trang_thaiFilter<$PrismaModel>
+  _max?: Prisma.NestedEnumHoanTien_trang_thaiFilter<$PrismaModel>
+}
+
+export type NestedEnumHangVip_trang_thaiFilter<$PrismaModel = never> = {
+  equals?: $Enums.HangVip_trang_thai | Prisma.EnumHangVip_trang_thaiFieldRefInput<$PrismaModel>
+  in?: $Enums.HangVip_trang_thai[]
+  notIn?: $Enums.HangVip_trang_thai[]
+  not?: Prisma.NestedEnumHangVip_trang_thaiFilter<$PrismaModel> | $Enums.HangVip_trang_thai
+}
+
+export type NestedEnumHangVip_trang_thaiWithAggregatesFilter<$PrismaModel = never> = {
+  equals?: $Enums.HangVip_trang_thai | Prisma.EnumHangVip_trang_thaiFieldRefInput<$PrismaModel>
+  in?: $Enums.HangVip_trang_thai[]
+  notIn?: $Enums.HangVip_trang_thai[]
+  not?: Prisma.NestedEnumHangVip_trang_thaiWithAggregatesFilter<$PrismaModel> | $Enums.HangVip_trang_thai
+  _count?: Prisma.NestedIntFilter<$PrismaModel>
+  _min?: Prisma.NestedEnumHangVip_trang_thaiFilter<$PrismaModel>
+  _max?: Prisma.NestedEnumHangVip_trang_thaiFilter<$PrismaModel>
+}
+
+export type NestedEnumLichSuHangVip_loai_thay_doiFilter<$PrismaModel = never> = {
+  equals?: $Enums.LichSuHangVip_loai_thay_doi | Prisma.EnumLichSuHangVip_loai_thay_doiFieldRefInput<$PrismaModel>
+  in?: $Enums.LichSuHangVip_loai_thay_doi[]
+  notIn?: $Enums.LichSuHangVip_loai_thay_doi[]
+  not?: Prisma.NestedEnumLichSuHangVip_loai_thay_doiFilter<$PrismaModel> | $Enums.LichSuHangVip_loai_thay_doi
+}
+
+export type NestedEnumLichSuHangVip_trang_thai_cuNullableFilter<$PrismaModel = never> = {
+  equals?: $Enums.LichSuHangVip_trang_thai_cu | Prisma.EnumLichSuHangVip_trang_thai_cuFieldRefInput<$PrismaModel> | null
+  in?: $Enums.LichSuHangVip_trang_thai_cu[] | null
+  notIn?: $Enums.LichSuHangVip_trang_thai_cu[] | null
+  not?: Prisma.NestedEnumLichSuHangVip_trang_thai_cuNullableFilter<$PrismaModel> | $Enums.LichSuHangVip_trang_thai_cu | null
+}
+
+export type NestedEnumLichSuHangVip_trang_thai_moiFilter<$PrismaModel = never> = {
+  equals?: $Enums.LichSuHangVip_trang_thai_moi | Prisma.EnumLichSuHangVip_trang_thai_moiFieldRefInput<$PrismaModel>
+  in?: $Enums.LichSuHangVip_trang_thai_moi[]
+  notIn?: $Enums.LichSuHangVip_trang_thai_moi[]
+  not?: Prisma.NestedEnumLichSuHangVip_trang_thai_moiFilter<$PrismaModel> | $Enums.LichSuHangVip_trang_thai_moi
+}
+
+export type NestedEnumLichSuHangVip_loai_thay_doiWithAggregatesFilter<$PrismaModel = never> = {
+  equals?: $Enums.LichSuHangVip_loai_thay_doi | Prisma.EnumLichSuHangVip_loai_thay_doiFieldRefInput<$PrismaModel>
+  in?: $Enums.LichSuHangVip_loai_thay_doi[]
+  notIn?: $Enums.LichSuHangVip_loai_thay_doi[]
+  not?: Prisma.NestedEnumLichSuHangVip_loai_thay_doiWithAggregatesFilter<$PrismaModel> | $Enums.LichSuHangVip_loai_thay_doi
+  _count?: Prisma.NestedIntFilter<$PrismaModel>
+  _min?: Prisma.NestedEnumLichSuHangVip_loai_thay_doiFilter<$PrismaModel>
+  _max?: Prisma.NestedEnumLichSuHangVip_loai_thay_doiFilter<$PrismaModel>
+}
+
+export type NestedEnumLichSuHangVip_trang_thai_cuNullableWithAggregatesFilter<$PrismaModel = never> = {
+  equals?: $Enums.LichSuHangVip_trang_thai_cu | Prisma.EnumLichSuHangVip_trang_thai_cuFieldRefInput<$PrismaModel> | null
+  in?: $Enums.LichSuHangVip_trang_thai_cu[] | null
+  notIn?: $Enums.LichSuHangVip_trang_thai_cu[] | null
+  not?: Prisma.NestedEnumLichSuHangVip_trang_thai_cuNullableWithAggregatesFilter<$PrismaModel> | $Enums.LichSuHangVip_trang_thai_cu | null
+  _count?: Prisma.NestedIntNullableFilter<$PrismaModel>
+  _min?: Prisma.NestedEnumLichSuHangVip_trang_thai_cuNullableFilter<$PrismaModel>
+  _max?: Prisma.NestedEnumLichSuHangVip_trang_thai_cuNullableFilter<$PrismaModel>
+}
+
+export type NestedEnumLichSuHangVip_trang_thai_moiWithAggregatesFilter<$PrismaModel = never> = {
+  equals?: $Enums.LichSuHangVip_trang_thai_moi | Prisma.EnumLichSuHangVip_trang_thai_moiFieldRefInput<$PrismaModel>
+  in?: $Enums.LichSuHangVip_trang_thai_moi[]
+  notIn?: $Enums.LichSuHangVip_trang_thai_moi[]
+  not?: Prisma.NestedEnumLichSuHangVip_trang_thai_moiWithAggregatesFilter<$PrismaModel> | $Enums.LichSuHangVip_trang_thai_moi
+  _count?: Prisma.NestedIntFilter<$PrismaModel>
+  _min?: Prisma.NestedEnumLichSuHangVip_trang_thai_moiFilter<$PrismaModel>
+  _max?: Prisma.NestedEnumLichSuHangVip_trang_thai_moiFilter<$PrismaModel>
+}
+
+export type NestedEnumThanhVienVip_trang_thaiFilter<$PrismaModel = never> = {
+  equals?: $Enums.ThanhVienVip_trang_thai | Prisma.EnumThanhVienVip_trang_thaiFieldRefInput<$PrismaModel>
+  in?: $Enums.ThanhVienVip_trang_thai[]
+  notIn?: $Enums.ThanhVienVip_trang_thai[]
+  not?: Prisma.NestedEnumThanhVienVip_trang_thaiFilter<$PrismaModel> | $Enums.ThanhVienVip_trang_thai
+}
+
+export type NestedEnumThanhVienVip_trang_thaiWithAggregatesFilter<$PrismaModel = never> = {
+  equals?: $Enums.ThanhVienVip_trang_thai | Prisma.EnumThanhVienVip_trang_thaiFieldRefInput<$PrismaModel>
+  in?: $Enums.ThanhVienVip_trang_thai[]
+  notIn?: $Enums.ThanhVienVip_trang_thai[]
+  not?: Prisma.NestedEnumThanhVienVip_trang_thaiWithAggregatesFilter<$PrismaModel> | $Enums.ThanhVienVip_trang_thai
+  _count?: Prisma.NestedIntFilter<$PrismaModel>
+  _min?: Prisma.NestedEnumThanhVienVip_trang_thaiFilter<$PrismaModel>
+  _max?: Prisma.NestedEnumThanhVienVip_trang_thaiFilter<$PrismaModel>
+}
+
+export type NestedEnumVoucher_loai_giam_giaFilter<$PrismaModel = never> = {
+  equals?: $Enums.Voucher_loai_giam_gia | Prisma.EnumVoucher_loai_giam_giaFieldRefInput<$PrismaModel>
+  in?: $Enums.Voucher_loai_giam_gia[]
+  notIn?: $Enums.Voucher_loai_giam_gia[]
+  not?: Prisma.NestedEnumVoucher_loai_giam_giaFilter<$PrismaModel> | $Enums.Voucher_loai_giam_gia
+}
+
+export type NestedEnumVoucher_kieu_phan_phoiFilter<$PrismaModel = never> = {
+  equals?: $Enums.Voucher_kieu_phan_phoi | Prisma.EnumVoucher_kieu_phan_phoiFieldRefInput<$PrismaModel>
+  in?: $Enums.Voucher_kieu_phan_phoi[]
+  notIn?: $Enums.Voucher_kieu_phan_phoi[]
+  not?: Prisma.NestedEnumVoucher_kieu_phan_phoiFilter<$PrismaModel> | $Enums.Voucher_kieu_phan_phoi
+}
+
+export type NestedEnumVoucher_doi_tuong_ap_dungFilter<$PrismaModel = never> = {
+  equals?: $Enums.Voucher_doi_tuong_ap_dung | Prisma.EnumVoucher_doi_tuong_ap_dungFieldRefInput<$PrismaModel>
+  in?: $Enums.Voucher_doi_tuong_ap_dung[]
+  notIn?: $Enums.Voucher_doi_tuong_ap_dung[]
+  not?: Prisma.NestedEnumVoucher_doi_tuong_ap_dungFilter<$PrismaModel> | $Enums.Voucher_doi_tuong_ap_dung
+}
+
+export type NestedEnumVoucher_pham_vi_ap_dungFilter<$PrismaModel = never> = {
+  equals?: $Enums.Voucher_pham_vi_ap_dung | Prisma.EnumVoucher_pham_vi_ap_dungFieldRefInput<$PrismaModel>
+  in?: $Enums.Voucher_pham_vi_ap_dung[]
+  notIn?: $Enums.Voucher_pham_vi_ap_dung[]
+  not?: Prisma.NestedEnumVoucher_pham_vi_ap_dungFilter<$PrismaModel> | $Enums.Voucher_pham_vi_ap_dung
+}
+
+export type NestedEnumVoucher_trang_thaiFilter<$PrismaModel = never> = {
+  equals?: $Enums.Voucher_trang_thai | Prisma.EnumVoucher_trang_thaiFieldRefInput<$PrismaModel>
+  in?: $Enums.Voucher_trang_thai[]
+  notIn?: $Enums.Voucher_trang_thai[]
+  not?: Prisma.NestedEnumVoucher_trang_thaiFilter<$PrismaModel> | $Enums.Voucher_trang_thai
+}
+
+export type NestedEnumVoucher_loai_giam_giaWithAggregatesFilter<$PrismaModel = never> = {
+  equals?: $Enums.Voucher_loai_giam_gia | Prisma.EnumVoucher_loai_giam_giaFieldRefInput<$PrismaModel>
+  in?: $Enums.Voucher_loai_giam_gia[]
+  notIn?: $Enums.Voucher_loai_giam_gia[]
+  not?: Prisma.NestedEnumVoucher_loai_giam_giaWithAggregatesFilter<$PrismaModel> | $Enums.Voucher_loai_giam_gia
+  _count?: Prisma.NestedIntFilter<$PrismaModel>
+  _min?: Prisma.NestedEnumVoucher_loai_giam_giaFilter<$PrismaModel>
+  _max?: Prisma.NestedEnumVoucher_loai_giam_giaFilter<$PrismaModel>
+}
+
+export type NestedEnumVoucher_kieu_phan_phoiWithAggregatesFilter<$PrismaModel = never> = {
+  equals?: $Enums.Voucher_kieu_phan_phoi | Prisma.EnumVoucher_kieu_phan_phoiFieldRefInput<$PrismaModel>
+  in?: $Enums.Voucher_kieu_phan_phoi[]
+  notIn?: $Enums.Voucher_kieu_phan_phoi[]
+  not?: Prisma.NestedEnumVoucher_kieu_phan_phoiWithAggregatesFilter<$PrismaModel> | $Enums.Voucher_kieu_phan_phoi
+  _count?: Prisma.NestedIntFilter<$PrismaModel>
+  _min?: Prisma.NestedEnumVoucher_kieu_phan_phoiFilter<$PrismaModel>
+  _max?: Prisma.NestedEnumVoucher_kieu_phan_phoiFilter<$PrismaModel>
+}
+
+export type NestedEnumVoucher_doi_tuong_ap_dungWithAggregatesFilter<$PrismaModel = never> = {
+  equals?: $Enums.Voucher_doi_tuong_ap_dung | Prisma.EnumVoucher_doi_tuong_ap_dungFieldRefInput<$PrismaModel>
+  in?: $Enums.Voucher_doi_tuong_ap_dung[]
+  notIn?: $Enums.Voucher_doi_tuong_ap_dung[]
+  not?: Prisma.NestedEnumVoucher_doi_tuong_ap_dungWithAggregatesFilter<$PrismaModel> | $Enums.Voucher_doi_tuong_ap_dung
+  _count?: Prisma.NestedIntFilter<$PrismaModel>
+  _min?: Prisma.NestedEnumVoucher_doi_tuong_ap_dungFilter<$PrismaModel>
+  _max?: Prisma.NestedEnumVoucher_doi_tuong_ap_dungFilter<$PrismaModel>
+}
+
+export type NestedEnumVoucher_pham_vi_ap_dungWithAggregatesFilter<$PrismaModel = never> = {
+  equals?: $Enums.Voucher_pham_vi_ap_dung | Prisma.EnumVoucher_pham_vi_ap_dungFieldRefInput<$PrismaModel>
+  in?: $Enums.Voucher_pham_vi_ap_dung[]
+  notIn?: $Enums.Voucher_pham_vi_ap_dung[]
+  not?: Prisma.NestedEnumVoucher_pham_vi_ap_dungWithAggregatesFilter<$PrismaModel> | $Enums.Voucher_pham_vi_ap_dung
+  _count?: Prisma.NestedIntFilter<$PrismaModel>
+  _min?: Prisma.NestedEnumVoucher_pham_vi_ap_dungFilter<$PrismaModel>
+  _max?: Prisma.NestedEnumVoucher_pham_vi_ap_dungFilter<$PrismaModel>
+}
+
+export type NestedEnumVoucher_trang_thaiWithAggregatesFilter<$PrismaModel = never> = {
+  equals?: $Enums.Voucher_trang_thai | Prisma.EnumVoucher_trang_thaiFieldRefInput<$PrismaModel>
+  in?: $Enums.Voucher_trang_thai[]
+  notIn?: $Enums.Voucher_trang_thai[]
+  not?: Prisma.NestedEnumVoucher_trang_thaiWithAggregatesFilter<$PrismaModel> | $Enums.Voucher_trang_thai
+  _count?: Prisma.NestedIntFilter<$PrismaModel>
+  _min?: Prisma.NestedEnumVoucher_trang_thaiFilter<$PrismaModel>
+  _max?: Prisma.NestedEnumVoucher_trang_thaiFilter<$PrismaModel>
+}
+
+export type NestedEnumVoucherKhachHang_nguon_nhanFilter<$PrismaModel = never> = {
+  equals?: $Enums.VoucherKhachHang_nguon_nhan | Prisma.EnumVoucherKhachHang_nguon_nhanFieldRefInput<$PrismaModel>
+  in?: $Enums.VoucherKhachHang_nguon_nhan[]
+  notIn?: $Enums.VoucherKhachHang_nguon_nhan[]
+  not?: Prisma.NestedEnumVoucherKhachHang_nguon_nhanFilter<$PrismaModel> | $Enums.VoucherKhachHang_nguon_nhan
+}
+
+export type NestedEnumVoucherKhachHang_trang_thaiFilter<$PrismaModel = never> = {
+  equals?: $Enums.VoucherKhachHang_trang_thai | Prisma.EnumVoucherKhachHang_trang_thaiFieldRefInput<$PrismaModel>
+  in?: $Enums.VoucherKhachHang_trang_thai[]
+  notIn?: $Enums.VoucherKhachHang_trang_thai[]
+  not?: Prisma.NestedEnumVoucherKhachHang_trang_thaiFilter<$PrismaModel> | $Enums.VoucherKhachHang_trang_thai
+}
+
+export type NestedEnumVoucherKhachHang_nguon_nhanWithAggregatesFilter<$PrismaModel = never> = {
+  equals?: $Enums.VoucherKhachHang_nguon_nhan | Prisma.EnumVoucherKhachHang_nguon_nhanFieldRefInput<$PrismaModel>
+  in?: $Enums.VoucherKhachHang_nguon_nhan[]
+  notIn?: $Enums.VoucherKhachHang_nguon_nhan[]
+  not?: Prisma.NestedEnumVoucherKhachHang_nguon_nhanWithAggregatesFilter<$PrismaModel> | $Enums.VoucherKhachHang_nguon_nhan
+  _count?: Prisma.NestedIntFilter<$PrismaModel>
+  _min?: Prisma.NestedEnumVoucherKhachHang_nguon_nhanFilter<$PrismaModel>
+  _max?: Prisma.NestedEnumVoucherKhachHang_nguon_nhanFilter<$PrismaModel>
+}
+
+export type NestedEnumVoucherKhachHang_trang_thaiWithAggregatesFilter<$PrismaModel = never> = {
+  equals?: $Enums.VoucherKhachHang_trang_thai | Prisma.EnumVoucherKhachHang_trang_thaiFieldRefInput<$PrismaModel>
+  in?: $Enums.VoucherKhachHang_trang_thai[]
+  notIn?: $Enums.VoucherKhachHang_trang_thai[]
+  not?: Prisma.NestedEnumVoucherKhachHang_trang_thaiWithAggregatesFilter<$PrismaModel> | $Enums.VoucherKhachHang_trang_thai
+  _count?: Prisma.NestedIntFilter<$PrismaModel>
+  _min?: Prisma.NestedEnumVoucherKhachHang_trang_thaiFilter<$PrismaModel>
+  _max?: Prisma.NestedEnumVoucherKhachHang_trang_thaiFilter<$PrismaModel>
+}
+
+export type NestedEnumLoaiPhong_trang_thaiFilter<$PrismaModel = never> = {
+  equals?: $Enums.LoaiPhong_trang_thai | Prisma.EnumLoaiPhong_trang_thaiFieldRefInput<$PrismaModel>
+  in?: $Enums.LoaiPhong_trang_thai[]
+  notIn?: $Enums.LoaiPhong_trang_thai[]
+  not?: Prisma.NestedEnumLoaiPhong_trang_thaiFilter<$PrismaModel> | $Enums.LoaiPhong_trang_thai
+}
+
+export type NestedEnumLoaiPhong_trang_thaiWithAggregatesFilter<$PrismaModel = never> = {
+  equals?: $Enums.LoaiPhong_trang_thai | Prisma.EnumLoaiPhong_trang_thaiFieldRefInput<$PrismaModel>
+  in?: $Enums.LoaiPhong_trang_thai[]
+  notIn?: $Enums.LoaiPhong_trang_thai[]
+  not?: Prisma.NestedEnumLoaiPhong_trang_thaiWithAggregatesFilter<$PrismaModel> | $Enums.LoaiPhong_trang_thai
+  _count?: Prisma.NestedIntFilter<$PrismaModel>
+  _min?: Prisma.NestedEnumLoaiPhong_trang_thaiFilter<$PrismaModel>
+  _max?: Prisma.NestedEnumLoaiPhong_trang_thaiFilter<$PrismaModel>
+}
+
+export type NestedEnumGiuongKhuVuc_loai_giuongFilter<$PrismaModel = never> = {
+  equals?: $Enums.GiuongKhuVuc_loai_giuong | Prisma.EnumGiuongKhuVuc_loai_giuongFieldRefInput<$PrismaModel>
+  in?: $Enums.GiuongKhuVuc_loai_giuong[]
+  notIn?: $Enums.GiuongKhuVuc_loai_giuong[]
+  not?: Prisma.NestedEnumGiuongKhuVuc_loai_giuongFilter<$PrismaModel> | $Enums.GiuongKhuVuc_loai_giuong
+}
+
+export type NestedEnumGiuongKhuVuc_loai_giuongWithAggregatesFilter<$PrismaModel = never> = {
+  equals?: $Enums.GiuongKhuVuc_loai_giuong | Prisma.EnumGiuongKhuVuc_loai_giuongFieldRefInput<$PrismaModel>
+  in?: $Enums.GiuongKhuVuc_loai_giuong[]
+  notIn?: $Enums.GiuongKhuVuc_loai_giuong[]
+  not?: Prisma.NestedEnumGiuongKhuVuc_loai_giuongWithAggregatesFilter<$PrismaModel> | $Enums.GiuongKhuVuc_loai_giuong
+  _count?: Prisma.NestedIntFilter<$PrismaModel>
+  _min?: Prisma.NestedEnumGiuongKhuVuc_loai_giuongFilter<$PrismaModel>
+  _max?: Prisma.NestedEnumGiuongKhuVuc_loai_giuongFilter<$PrismaModel>
+}
+
+export type NestedEnumKhuVucNgu_loai_khu_vucFilter<$PrismaModel = never> = {
+  equals?: $Enums.KhuVucNgu_loai_khu_vuc | Prisma.EnumKhuVucNgu_loai_khu_vucFieldRefInput<$PrismaModel>
+  in?: $Enums.KhuVucNgu_loai_khu_vuc[]
+  notIn?: $Enums.KhuVucNgu_loai_khu_vuc[]
+  not?: Prisma.NestedEnumKhuVucNgu_loai_khu_vucFilter<$PrismaModel> | $Enums.KhuVucNgu_loai_khu_vuc
+}
+
+export type NestedEnumKhuVucNgu_loai_khu_vucWithAggregatesFilter<$PrismaModel = never> = {
+  equals?: $Enums.KhuVucNgu_loai_khu_vuc | Prisma.EnumKhuVucNgu_loai_khu_vucFieldRefInput<$PrismaModel>
+  in?: $Enums.KhuVucNgu_loai_khu_vuc[]
+  notIn?: $Enums.KhuVucNgu_loai_khu_vuc[]
+  not?: Prisma.NestedEnumKhuVucNgu_loai_khu_vucWithAggregatesFilter<$PrismaModel> | $Enums.KhuVucNgu_loai_khu_vuc
+  _count?: Prisma.NestedIntFilter<$PrismaModel>
+  _min?: Prisma.NestedEnumKhuVucNgu_loai_khu_vucFilter<$PrismaModel>
+  _max?: Prisma.NestedEnumKhuVucNgu_loai_khu_vucFilter<$PrismaModel>
 }
 
 

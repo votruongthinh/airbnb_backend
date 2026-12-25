@@ -18,34 +18,40 @@ export class ProtectGuard implements CanActivate {
     private tokenService: TokenService,
     private prisma: PrismaService,
     private reflector: Reflector,
-  ) {}
+  ) { }
   async canActivate(context: ExecutionContext): Promise<boolean> {
     try {
       const isPublic = this.reflector.getAllAndOverride<boolean>(
         IS_PUBLIC_KEY,
         [context.getHandler(), context.getClass()],
       );
-      console.log({ isPublic });
       if (isPublic) {
         return true;
       }
 
       const req = context.switchToHttp().getRequest();
 
-      const { accessToken } = req.cookies;
+      const authorization = req.headers.authorization;
+      const bearerToken = authorization?.startsWith('Bearer ')
+        ? authorization.substring('Bearer '.length).trim()
+        : undefined;
+      const accessToken = bearerToken ?? req.cookies?.accessToken;
       if (!accessToken) {
         throw new UnauthorizedException(`không có token`);
       }
 
       const decode: AccessTokenPayload =
         await this.tokenService.verifyAccessToken(accessToken);
-      const userExist = await this.prisma.nguoiDung.findUnique({
+      const userExist = await this.prisma.nguoiDung.findFirst({
         where: {
           id: decode.userId,
+          isDeleted: false,
         },
       });
       if (!userExist) {
-        throw new UnauthorizedException(`Người dùng không tồn tại`);
+        throw new UnauthorizedException(
+          'Tài khoản không tồn tại hoặc đã bị vô hiệu hóa',
+        );
       }
 
       req.user = {
@@ -53,17 +59,16 @@ export class ProtectGuard implements CanActivate {
         roleId: userExist.roleId,
       };
 
-      console.log('ProtectGuard:', { decode, userExist });
       return true;
     } catch (error: any) {
-      console.log({ error });
-      switch (error.constructor) {
-        case TokenExpiredError:
-          throw new ForbiddenException(error.message);
-
-        default:
-          throw new UnauthorizedException();
+      if (error instanceof TokenExpiredError) {
+        throw new ForbiddenException(error.message);
       }
+      if (error instanceof UnauthorizedException) {
+        throw error;
+      }
+
+      throw new UnauthorizedException();
     }
   }
 }

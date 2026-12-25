@@ -47,3 +47,93 @@ export type Roles = Prisma.RolesModel
  * 
  */
 export type ViTri = Prisma.ViTriModel
+/**
+ * Model LoaiHinhKinhDoanh
+ * 
+ */
+export type LoaiHinhKinhDoanh = Prisma.LoaiHinhKinhDoanhModel
+/**
+ * Model ThanhToan
+ * 
+ */
+export type ThanhToan = Prisma.ThanhToanModel
+/**
+ * Model DangKyChuPhong
+ * 
+ */
+export type DangKyChuPhong = Prisma.DangKyChuPhongModel
+/**
+ * Model ThongBao
+ * 
+ */
+export type ThongBao = Prisma.ThongBaoModel
+/**
+ * Model HinhAnh
+ * 
+ */
+export type HinhAnh = Prisma.HinhAnhModel
+/**
+ * Model HinhAnhPhong
+ * 
+ */
+export type HinhAnhPhong = Prisma.HinhAnhPhongModel
+/**
+ * Model YeuThich
+ * 
+ */
+export type YeuThich = Prisma.YeuThichModel
+/**
+ * Model TreEmDatPhong
+ * This table contains check constraints and requires additional setup for migrations. Visit https://pris.ly/d/check-constraints for more info.
+ */
+export type TreEmDatPhong = Prisma.TreEmDatPhongModel
+/**
+ * Model HoanTien
+ * 
+ */
+export type HoanTien = Prisma.HoanTienModel
+/**
+ * Model HangVip
+ * This table contains check constraints and requires additional setup for migrations. Visit https://pris.ly/d/check-constraints for more info.
+ */
+export type HangVip = Prisma.HangVipModel
+/**
+ * Model LichSuHangVip
+ * 
+ */
+export type LichSuHangVip = Prisma.LichSuHangVipModel
+/**
+ * Model ThanhVienVip
+ * 
+ */
+export type ThanhVienVip = Prisma.ThanhVienVipModel
+/**
+ * Model Voucher
+ * This table contains check constraints and requires additional setup for migrations. Visit https://pris.ly/d/check-constraints for more info.
+ */
+export type Voucher = Prisma.VoucherModel
+/**
+ * Model VoucherKhachHang
+ * This table contains check constraints and requires additional setup for migrations. Visit https://pris.ly/d/check-constraints for more info.
+ */
+export type VoucherKhachHang = Prisma.VoucherKhachHangModel
+/**
+ * Model HinhAnhLoaiPhong
+ * 
+ */
+export type HinhAnhLoaiPhong = Prisma.HinhAnhLoaiPhongModel
+/**
+ * Model LoaiPhong
+ * This table contains check constraints and requires additional setup for migrations. Visit https://pris.ly/d/check-constraints for more info.
+ */
+export type LoaiPhong = Prisma.LoaiPhongModel
+/**
+ * Model GiuongKhuVuc
+ * This table contains check constraints and requires additional setup for migrations. Visit https://pris.ly/d/check-constraints for more info.
+ */
+export type GiuongKhuVuc = Prisma.GiuongKhuVucModel
+/**
+ * Model KhuVucNgu
+ * 
+ */
+export type KhuVucNgu = Prisma.KhuVucNguModel

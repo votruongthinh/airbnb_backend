@@ -2,9 +2,12 @@ import {
   BadRequestException,
   ForbiddenException,
   Injectable,
+  Logger,
   UnauthorizedException,
 } from '@nestjs/common';
 import bcrypt from 'bcrypt';
+import { MOCK_PAYMENT_EXPIRE_MINUTES } from 'src/common/constant/app.constant';
+import { buildActiveBookingHoldWhere } from 'src/common/helpers/booking-query';
 import { buildQueryPrismaUser } from 'src/common/helpers/user-query';
 import {
   CLOUDINARY_FOLDER,
@@ -22,9 +25,29 @@ const USER_AVATAR_FOLDER = `${CLOUDINARY_FOLDER}/avatar`;
 
 @Injectable()
 export class UsersService {
-  constructor(private prisma: PrismaService) { }
+  private readonly logger = new Logger(UsersService.name);
 
-  async createNewUser(body: BodyUserDto, userId: number) {
+  constructor(private prisma: PrismaService) {}
+
+  private assertAdultBirthDay(birthDay: Date): void {
+    const today = new Date();
+    if (Number.isNaN(birthDay.getTime()) || birthDay > today) {
+      throw new BadRequestException('Ngày sinh không hợp lệ');
+    }
+
+    let age = today.getUTCFullYear() - birthDay.getUTCFullYear();
+    const monthDiff = today.getUTCMonth() - birthDay.getUTCMonth();
+    const dayDiff = today.getUTCDate() - birthDay.getUTCDate();
+    if (monthDiff < 0 || (monthDiff === 0 && dayDiff < 0)) {
+      age -= 1;
+    }
+
+    if (age < 18) {
+      throw new BadRequestException('Người dùng chưa đủ 18 tuổi');
+    }
+  }
+
+  async createNewUser(body: BodyUserDto) {
     const { name, email, pass_word, phone, birth_day, gender, roleId } = body;
 
     const userExist = await this.prisma.nguoiDung.findUnique({
@@ -34,7 +57,7 @@ export class UsersService {
     });
 
     if (userExist) {
-      throw new BadRequestException('Email không tồn tại');
+      throw new BadRequestException('Email đã tồn tại');
     }
 
     const roleExist = await this.prisma.roles.findUnique({
@@ -57,17 +80,7 @@ export class UsersService {
       throw new BadRequestException('Số điện thoại đã tồn tại');
     }
 
-    const today = new Date();
-
-    if (birth_day > today) {
-      throw new BadRequestException('Ngày sinh không hợp lệ');
-    }
-
-    const age = today.getFullYear() - birth_day.getFullYear();
-
-    if (age < 18) {
-      throw new BadRequestException('Người dùng chưa đủ 18 tuổi');
-    }
+    this.assertAdultBirthDay(birth_day);
 
     const hashPassword = bcrypt.hashSync(pass_word, 10);
 
@@ -88,6 +101,7 @@ export class UsersService {
         phone: true,
         gender: true,
         birth_day: true,
+        avatar: true,
         roleId: true,
         createdAt: true,
       },
@@ -114,6 +128,7 @@ export class UsersService {
         phone: true,
         gender: true,
         birth_day: true,
+        avatar: true,
         roleId: true,
         createdAt: true,
         Roles: {
@@ -148,6 +163,7 @@ export class UsersService {
         phone: true,
         gender: true,
         birth_day: true,
+        avatar: true,
         roleId: true,
         createdAt: true,
         Roles: {
@@ -264,7 +280,7 @@ export class UsersService {
       try {
         await deleteImageFromCloudinary(oldAvatarUrl);
       } catch (error) {
-        console.error('Xoá avatar cũ thất bại:', error);
+        this.logger.error('Xoá avatar cũ thất bại:', error);
       }
     }
 
@@ -406,23 +422,7 @@ export class UsersService {
 
     // check birth_day
     if (update.birth_day) {
-      const today = new Date();
-
-      if (update.birth_day > today) {
-        throw new BadRequestException(
-          'Ngày sinh không hợp lệ',
-        );
-      }
-
-      const age =
-        today.getFullYear() -
-        update.birth_day.getFullYear();
-
-      if (age < 18) {
-        throw new BadRequestException(
-          'Người dùng chưa đủ 18 tuổi',
-        );
-      }
+      this.assertAdultBirthDay(update.birth_day);
     }
 
     // hash password
@@ -500,14 +500,7 @@ export class UsersService {
 
     // Kiểm tra ngày sinh hợp lệ
     if (update.birth_day) {
-      const today = new Date();
-      if (update.birth_day > today) {
-        throw new BadRequestException('Ngày sinh không hợp lệ');
-      }
-      const age = today.getFullYear() - update.birth_day.getFullYear();
-      if (age < 18) {
-        throw new BadRequestException('Người dùng chưa đủ 18 tuổi');
-      }
+      this.assertAdultBirthDay(update.birth_day);
     }
 
     // Hash password nếu có thay đổi
@@ -590,10 +583,45 @@ export class UsersService {
       );
     }
 
-    // hard delete
-    await this.prisma.nguoiDung.delete({
+    const now = new Date();
+    const [activeRoomCount, activeBookingCount] = await Promise.all([
+      this.prisma.phong.count({
+        where: {
+          host_id: id,
+          isDeleted: false,
+        },
+      }),
+      this.prisma.datPhong.count({
+        where: {
+          ma_nguoi_dat: id,
+          isDeleted: false,
+          OR: [
+            { trang_thai: 'checked_in' },
+            {
+              AND: [
+                buildActiveBookingHoldWhere(now, MOCK_PAYMENT_EXPIRE_MINUTES),
+                { ngay_di: { gt: now } },
+              ],
+            },
+          ],
+        },
+      }),
+    ]);
+
+    if (activeRoomCount > 0 || activeBookingCount > 0) {
+      throw new BadRequestException(
+        'Người dùng đang có phòng hoạt động hoặc đơn đặt phòng chưa hoàn tất, không thể xóa',
+      );
+    }
+
+    await this.prisma.nguoiDung.update({
       where: {
         id,
+      },
+      data: {
+        isDeleted: true,
+        deletedBy: userId,
+        deletedAt: new Date(),
       },
     });
 

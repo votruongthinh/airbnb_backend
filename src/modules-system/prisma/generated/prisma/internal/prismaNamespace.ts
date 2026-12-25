@@ -389,7 +389,25 @@ export const ModelName = {
   NguoiDung: 'NguoiDung',
   Phong: 'Phong',
   Roles: 'Roles',
-  ViTri: 'ViTri'
+  ViTri: 'ViTri',
+  LoaiHinhKinhDoanh: 'LoaiHinhKinhDoanh',
+  ThanhToan: 'ThanhToan',
+  DangKyChuPhong: 'DangKyChuPhong',
+  ThongBao: 'ThongBao',
+  HinhAnh: 'HinhAnh',
+  HinhAnhPhong: 'HinhAnhPhong',
+  YeuThich: 'YeuThich',
+  TreEmDatPhong: 'TreEmDatPhong',
+  HoanTien: 'HoanTien',
+  HangVip: 'HangVip',
+  LichSuHangVip: 'LichSuHangVip',
+  ThanhVienVip: 'ThanhVienVip',
+  Voucher: 'Voucher',
+  VoucherKhachHang: 'VoucherKhachHang',
+  HinhAnhLoaiPhong: 'HinhAnhLoaiPhong',
+  LoaiPhong: 'LoaiPhong',
+  GiuongKhuVuc: 'GiuongKhuVuc',
+  KhuVucNgu: 'KhuVucNgu'
 } as const
 
 export type ModelName = (typeof ModelName)[keyof typeof ModelName]
@@ -405,7 +423,7 @@ export type TypeMap<ExtArgs extends runtime.Types.Extensions.InternalArgs = runt
     omit: GlobalOmitOptions
   }
   meta: {
-    modelProps: "binhLuan" | "datPhong" | "nguoiDung" | "phong" | "roles" | "viTri"
+    modelProps: "binhLuan" | "datPhong" | "nguoiDung" | "phong" | "roles" | "viTri" | "loaiHinhKinhDoanh" | "thanhToan" | "dangKyChuPhong" | "thongBao" | "hinhAnh" | "hinhAnhPhong" | "yeuThich" | "treEmDatPhong" | "hoanTien" | "hangVip" | "lichSuHangVip" | "thanhVienVip" | "voucher" | "voucherKhachHang" | "hinhAnhLoaiPhong" | "loaiPhong" | "giuongKhuVuc" | "khuVucNgu"
     txIsolationLevel: TransactionIsolationLevel
   }
   model: {
@@ -805,6 +823,1194 @@ export type TypeMap<ExtArgs extends runtime.Types.Extensions.InternalArgs = runt
         }
       }
     }
+    LoaiHinhKinhDoanh: {
+      payload: Prisma.$LoaiHinhKinhDoanhPayload<ExtArgs>
+      fields: Prisma.LoaiHinhKinhDoanhFieldRefs
+      operations: {
+        findUnique: {
+          args: Prisma.LoaiHinhKinhDoanhFindUniqueArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$LoaiHinhKinhDoanhPayload> | null
+        }
+        findUniqueOrThrow: {
+          args: Prisma.LoaiHinhKinhDoanhFindUniqueOrThrowArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$LoaiHinhKinhDoanhPayload>
+        }
+        findFirst: {
+          args: Prisma.LoaiHinhKinhDoanhFindFirstArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$LoaiHinhKinhDoanhPayload> | null
+        }
+        findFirstOrThrow: {
+          args: Prisma.LoaiHinhKinhDoanhFindFirstOrThrowArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$LoaiHinhKinhDoanhPayload>
+        }
+        findMany: {
+          args: Prisma.LoaiHinhKinhDoanhFindManyArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$LoaiHinhKinhDoanhPayload>[]
+        }
+        create: {
+          args: Prisma.LoaiHinhKinhDoanhCreateArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$LoaiHinhKinhDoanhPayload>
+        }
+        createMany: {
+          args: Prisma.LoaiHinhKinhDoanhCreateManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        delete: {
+          args: Prisma.LoaiHinhKinhDoanhDeleteArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$LoaiHinhKinhDoanhPayload>
+        }
+        update: {
+          args: Prisma.LoaiHinhKinhDoanhUpdateArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$LoaiHinhKinhDoanhPayload>
+        }
+        deleteMany: {
+          args: Prisma.LoaiHinhKinhDoanhDeleteManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        updateMany: {
+          args: Prisma.LoaiHinhKinhDoanhUpdateManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        upsert: {
+          args: Prisma.LoaiHinhKinhDoanhUpsertArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$LoaiHinhKinhDoanhPayload>
+        }
+        aggregate: {
+          args: Prisma.LoaiHinhKinhDoanhAggregateArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.AggregateLoaiHinhKinhDoanh>
+        }
+        groupBy: {
+          args: Prisma.LoaiHinhKinhDoanhGroupByArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.LoaiHinhKinhDoanhGroupByOutputType>[]
+        }
+        count: {
+          args: Prisma.LoaiHinhKinhDoanhCountArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.LoaiHinhKinhDoanhCountAggregateOutputType> | number
+        }
+      }
+    }
+    ThanhToan: {
+      payload: Prisma.$ThanhToanPayload<ExtArgs>
+      fields: Prisma.ThanhToanFieldRefs
+      operations: {
+        findUnique: {
+          args: Prisma.ThanhToanFindUniqueArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$ThanhToanPayload> | null
+        }
+        findUniqueOrThrow: {
+          args: Prisma.ThanhToanFindUniqueOrThrowArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$ThanhToanPayload>
+        }
+        findFirst: {
+          args: Prisma.ThanhToanFindFirstArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$ThanhToanPayload> | null
+        }
+        findFirstOrThrow: {
+          args: Prisma.ThanhToanFindFirstOrThrowArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$ThanhToanPayload>
+        }
+        findMany: {
+          args: Prisma.ThanhToanFindManyArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$ThanhToanPayload>[]
+        }
+        create: {
+          args: Prisma.ThanhToanCreateArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$ThanhToanPayload>
+        }
+        createMany: {
+          args: Prisma.ThanhToanCreateManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        delete: {
+          args: Prisma.ThanhToanDeleteArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$ThanhToanPayload>
+        }
+        update: {
+          args: Prisma.ThanhToanUpdateArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$ThanhToanPayload>
+        }
+        deleteMany: {
+          args: Prisma.ThanhToanDeleteManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        updateMany: {
+          args: Prisma.ThanhToanUpdateManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        upsert: {
+          args: Prisma.ThanhToanUpsertArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$ThanhToanPayload>
+        }
+        aggregate: {
+          args: Prisma.ThanhToanAggregateArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.AggregateThanhToan>
+        }
+        groupBy: {
+          args: Prisma.ThanhToanGroupByArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.ThanhToanGroupByOutputType>[]
+        }
+        count: {
+          args: Prisma.ThanhToanCountArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.ThanhToanCountAggregateOutputType> | number
+        }
+      }
+    }
+    DangKyChuPhong: {
+      payload: Prisma.$DangKyChuPhongPayload<ExtArgs>
+      fields: Prisma.DangKyChuPhongFieldRefs
+      operations: {
+        findUnique: {
+          args: Prisma.DangKyChuPhongFindUniqueArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$DangKyChuPhongPayload> | null
+        }
+        findUniqueOrThrow: {
+          args: Prisma.DangKyChuPhongFindUniqueOrThrowArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$DangKyChuPhongPayload>
+        }
+        findFirst: {
+          args: Prisma.DangKyChuPhongFindFirstArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$DangKyChuPhongPayload> | null
+        }
+        findFirstOrThrow: {
+          args: Prisma.DangKyChuPhongFindFirstOrThrowArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$DangKyChuPhongPayload>
+        }
+        findMany: {
+          args: Prisma.DangKyChuPhongFindManyArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$DangKyChuPhongPayload>[]
+        }
+        create: {
+          args: Prisma.DangKyChuPhongCreateArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$DangKyChuPhongPayload>
+        }
+        createMany: {
+          args: Prisma.DangKyChuPhongCreateManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        delete: {
+          args: Prisma.DangKyChuPhongDeleteArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$DangKyChuPhongPayload>
+        }
+        update: {
+          args: Prisma.DangKyChuPhongUpdateArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$DangKyChuPhongPayload>
+        }
+        deleteMany: {
+          args: Prisma.DangKyChuPhongDeleteManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        updateMany: {
+          args: Prisma.DangKyChuPhongUpdateManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        upsert: {
+          args: Prisma.DangKyChuPhongUpsertArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$DangKyChuPhongPayload>
+        }
+        aggregate: {
+          args: Prisma.DangKyChuPhongAggregateArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.AggregateDangKyChuPhong>
+        }
+        groupBy: {
+          args: Prisma.DangKyChuPhongGroupByArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.DangKyChuPhongGroupByOutputType>[]
+        }
+        count: {
+          args: Prisma.DangKyChuPhongCountArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.DangKyChuPhongCountAggregateOutputType> | number
+        }
+      }
+    }
+    ThongBao: {
+      payload: Prisma.$ThongBaoPayload<ExtArgs>
+      fields: Prisma.ThongBaoFieldRefs
+      operations: {
+        findUnique: {
+          args: Prisma.ThongBaoFindUniqueArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$ThongBaoPayload> | null
+        }
+        findUniqueOrThrow: {
+          args: Prisma.ThongBaoFindUniqueOrThrowArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$ThongBaoPayload>
+        }
+        findFirst: {
+          args: Prisma.ThongBaoFindFirstArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$ThongBaoPayload> | null
+        }
+        findFirstOrThrow: {
+          args: Prisma.ThongBaoFindFirstOrThrowArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$ThongBaoPayload>
+        }
+        findMany: {
+          args: Prisma.ThongBaoFindManyArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$ThongBaoPayload>[]
+        }
+        create: {
+          args: Prisma.ThongBaoCreateArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$ThongBaoPayload>
+        }
+        createMany: {
+          args: Prisma.ThongBaoCreateManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        delete: {
+          args: Prisma.ThongBaoDeleteArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$ThongBaoPayload>
+        }
+        update: {
+          args: Prisma.ThongBaoUpdateArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$ThongBaoPayload>
+        }
+        deleteMany: {
+          args: Prisma.ThongBaoDeleteManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        updateMany: {
+          args: Prisma.ThongBaoUpdateManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        upsert: {
+          args: Prisma.ThongBaoUpsertArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$ThongBaoPayload>
+        }
+        aggregate: {
+          args: Prisma.ThongBaoAggregateArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.AggregateThongBao>
+        }
+        groupBy: {
+          args: Prisma.ThongBaoGroupByArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.ThongBaoGroupByOutputType>[]
+        }
+        count: {
+          args: Prisma.ThongBaoCountArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.ThongBaoCountAggregateOutputType> | number
+        }
+      }
+    }
+    HinhAnh: {
+      payload: Prisma.$HinhAnhPayload<ExtArgs>
+      fields: Prisma.HinhAnhFieldRefs
+      operations: {
+        findUnique: {
+          args: Prisma.HinhAnhFindUniqueArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$HinhAnhPayload> | null
+        }
+        findUniqueOrThrow: {
+          args: Prisma.HinhAnhFindUniqueOrThrowArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$HinhAnhPayload>
+        }
+        findFirst: {
+          args: Prisma.HinhAnhFindFirstArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$HinhAnhPayload> | null
+        }
+        findFirstOrThrow: {
+          args: Prisma.HinhAnhFindFirstOrThrowArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$HinhAnhPayload>
+        }
+        findMany: {
+          args: Prisma.HinhAnhFindManyArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$HinhAnhPayload>[]
+        }
+        create: {
+          args: Prisma.HinhAnhCreateArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$HinhAnhPayload>
+        }
+        createMany: {
+          args: Prisma.HinhAnhCreateManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        delete: {
+          args: Prisma.HinhAnhDeleteArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$HinhAnhPayload>
+        }
+        update: {
+          args: Prisma.HinhAnhUpdateArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$HinhAnhPayload>
+        }
+        deleteMany: {
+          args: Prisma.HinhAnhDeleteManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        updateMany: {
+          args: Prisma.HinhAnhUpdateManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        upsert: {
+          args: Prisma.HinhAnhUpsertArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$HinhAnhPayload>
+        }
+        aggregate: {
+          args: Prisma.HinhAnhAggregateArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.AggregateHinhAnh>
+        }
+        groupBy: {
+          args: Prisma.HinhAnhGroupByArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.HinhAnhGroupByOutputType>[]
+        }
+        count: {
+          args: Prisma.HinhAnhCountArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.HinhAnhCountAggregateOutputType> | number
+        }
+      }
+    }
+    HinhAnhPhong: {
+      payload: Prisma.$HinhAnhPhongPayload<ExtArgs>
+      fields: Prisma.HinhAnhPhongFieldRefs
+      operations: {
+        findUnique: {
+          args: Prisma.HinhAnhPhongFindUniqueArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$HinhAnhPhongPayload> | null
+        }
+        findUniqueOrThrow: {
+          args: Prisma.HinhAnhPhongFindUniqueOrThrowArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$HinhAnhPhongPayload>
+        }
+        findFirst: {
+          args: Prisma.HinhAnhPhongFindFirstArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$HinhAnhPhongPayload> | null
+        }
+        findFirstOrThrow: {
+          args: Prisma.HinhAnhPhongFindFirstOrThrowArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$HinhAnhPhongPayload>
+        }
+        findMany: {
+          args: Prisma.HinhAnhPhongFindManyArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$HinhAnhPhongPayload>[]
+        }
+        create: {
+          args: Prisma.HinhAnhPhongCreateArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$HinhAnhPhongPayload>
+        }
+        createMany: {
+          args: Prisma.HinhAnhPhongCreateManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        delete: {
+          args: Prisma.HinhAnhPhongDeleteArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$HinhAnhPhongPayload>
+        }
+        update: {
+          args: Prisma.HinhAnhPhongUpdateArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$HinhAnhPhongPayload>
+        }
+        deleteMany: {
+          args: Prisma.HinhAnhPhongDeleteManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        updateMany: {
+          args: Prisma.HinhAnhPhongUpdateManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        upsert: {
+          args: Prisma.HinhAnhPhongUpsertArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$HinhAnhPhongPayload>
+        }
+        aggregate: {
+          args: Prisma.HinhAnhPhongAggregateArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.AggregateHinhAnhPhong>
+        }
+        groupBy: {
+          args: Prisma.HinhAnhPhongGroupByArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.HinhAnhPhongGroupByOutputType>[]
+        }
+        count: {
+          args: Prisma.HinhAnhPhongCountArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.HinhAnhPhongCountAggregateOutputType> | number
+        }
+      }
+    }
+    YeuThich: {
+      payload: Prisma.$YeuThichPayload<ExtArgs>
+      fields: Prisma.YeuThichFieldRefs
+      operations: {
+        findUnique: {
+          args: Prisma.YeuThichFindUniqueArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$YeuThichPayload> | null
+        }
+        findUniqueOrThrow: {
+          args: Prisma.YeuThichFindUniqueOrThrowArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$YeuThichPayload>
+        }
+        findFirst: {
+          args: Prisma.YeuThichFindFirstArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$YeuThichPayload> | null
+        }
+        findFirstOrThrow: {
+          args: Prisma.YeuThichFindFirstOrThrowArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$YeuThichPayload>
+        }
+        findMany: {
+          args: Prisma.YeuThichFindManyArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$YeuThichPayload>[]
+        }
+        create: {
+          args: Prisma.YeuThichCreateArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$YeuThichPayload>
+        }
+        createMany: {
+          args: Prisma.YeuThichCreateManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        delete: {
+          args: Prisma.YeuThichDeleteArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$YeuThichPayload>
+        }
+        update: {
+          args: Prisma.YeuThichUpdateArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$YeuThichPayload>
+        }
+        deleteMany: {
+          args: Prisma.YeuThichDeleteManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        updateMany: {
+          args: Prisma.YeuThichUpdateManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        upsert: {
+          args: Prisma.YeuThichUpsertArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$YeuThichPayload>
+        }
+        aggregate: {
+          args: Prisma.YeuThichAggregateArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.AggregateYeuThich>
+        }
+        groupBy: {
+          args: Prisma.YeuThichGroupByArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.YeuThichGroupByOutputType>[]
+        }
+        count: {
+          args: Prisma.YeuThichCountArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.YeuThichCountAggregateOutputType> | number
+        }
+      }
+    }
+    TreEmDatPhong: {
+      payload: Prisma.$TreEmDatPhongPayload<ExtArgs>
+      fields: Prisma.TreEmDatPhongFieldRefs
+      operations: {
+        findUnique: {
+          args: Prisma.TreEmDatPhongFindUniqueArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$TreEmDatPhongPayload> | null
+        }
+        findUniqueOrThrow: {
+          args: Prisma.TreEmDatPhongFindUniqueOrThrowArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$TreEmDatPhongPayload>
+        }
+        findFirst: {
+          args: Prisma.TreEmDatPhongFindFirstArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$TreEmDatPhongPayload> | null
+        }
+        findFirstOrThrow: {
+          args: Prisma.TreEmDatPhongFindFirstOrThrowArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$TreEmDatPhongPayload>
+        }
+        findMany: {
+          args: Prisma.TreEmDatPhongFindManyArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$TreEmDatPhongPayload>[]
+        }
+        create: {
+          args: Prisma.TreEmDatPhongCreateArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$TreEmDatPhongPayload>
+        }
+        createMany: {
+          args: Prisma.TreEmDatPhongCreateManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        delete: {
+          args: Prisma.TreEmDatPhongDeleteArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$TreEmDatPhongPayload>
+        }
+        update: {
+          args: Prisma.TreEmDatPhongUpdateArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$TreEmDatPhongPayload>
+        }
+        deleteMany: {
+          args: Prisma.TreEmDatPhongDeleteManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        updateMany: {
+          args: Prisma.TreEmDatPhongUpdateManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        upsert: {
+          args: Prisma.TreEmDatPhongUpsertArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$TreEmDatPhongPayload>
+        }
+        aggregate: {
+          args: Prisma.TreEmDatPhongAggregateArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.AggregateTreEmDatPhong>
+        }
+        groupBy: {
+          args: Prisma.TreEmDatPhongGroupByArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.TreEmDatPhongGroupByOutputType>[]
+        }
+        count: {
+          args: Prisma.TreEmDatPhongCountArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.TreEmDatPhongCountAggregateOutputType> | number
+        }
+      }
+    }
+    HoanTien: {
+      payload: Prisma.$HoanTienPayload<ExtArgs>
+      fields: Prisma.HoanTienFieldRefs
+      operations: {
+        findUnique: {
+          args: Prisma.HoanTienFindUniqueArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$HoanTienPayload> | null
+        }
+        findUniqueOrThrow: {
+          args: Prisma.HoanTienFindUniqueOrThrowArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$HoanTienPayload>
+        }
+        findFirst: {
+          args: Prisma.HoanTienFindFirstArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$HoanTienPayload> | null
+        }
+        findFirstOrThrow: {
+          args: Prisma.HoanTienFindFirstOrThrowArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$HoanTienPayload>
+        }
+        findMany: {
+          args: Prisma.HoanTienFindManyArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$HoanTienPayload>[]
+        }
+        create: {
+          args: Prisma.HoanTienCreateArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$HoanTienPayload>
+        }
+        createMany: {
+          args: Prisma.HoanTienCreateManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        delete: {
+          args: Prisma.HoanTienDeleteArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$HoanTienPayload>
+        }
+        update: {
+          args: Prisma.HoanTienUpdateArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$HoanTienPayload>
+        }
+        deleteMany: {
+          args: Prisma.HoanTienDeleteManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        updateMany: {
+          args: Prisma.HoanTienUpdateManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        upsert: {
+          args: Prisma.HoanTienUpsertArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$HoanTienPayload>
+        }
+        aggregate: {
+          args: Prisma.HoanTienAggregateArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.AggregateHoanTien>
+        }
+        groupBy: {
+          args: Prisma.HoanTienGroupByArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.HoanTienGroupByOutputType>[]
+        }
+        count: {
+          args: Prisma.HoanTienCountArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.HoanTienCountAggregateOutputType> | number
+        }
+      }
+    }
+    HangVip: {
+      payload: Prisma.$HangVipPayload<ExtArgs>
+      fields: Prisma.HangVipFieldRefs
+      operations: {
+        findUnique: {
+          args: Prisma.HangVipFindUniqueArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$HangVipPayload> | null
+        }
+        findUniqueOrThrow: {
+          args: Prisma.HangVipFindUniqueOrThrowArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$HangVipPayload>
+        }
+        findFirst: {
+          args: Prisma.HangVipFindFirstArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$HangVipPayload> | null
+        }
+        findFirstOrThrow: {
+          args: Prisma.HangVipFindFirstOrThrowArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$HangVipPayload>
+        }
+        findMany: {
+          args: Prisma.HangVipFindManyArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$HangVipPayload>[]
+        }
+        create: {
+          args: Prisma.HangVipCreateArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$HangVipPayload>
+        }
+        createMany: {
+          args: Prisma.HangVipCreateManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        delete: {
+          args: Prisma.HangVipDeleteArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$HangVipPayload>
+        }
+        update: {
+          args: Prisma.HangVipUpdateArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$HangVipPayload>
+        }
+        deleteMany: {
+          args: Prisma.HangVipDeleteManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        updateMany: {
+          args: Prisma.HangVipUpdateManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        upsert: {
+          args: Prisma.HangVipUpsertArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$HangVipPayload>
+        }
+        aggregate: {
+          args: Prisma.HangVipAggregateArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.AggregateHangVip>
+        }
+        groupBy: {
+          args: Prisma.HangVipGroupByArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.HangVipGroupByOutputType>[]
+        }
+        count: {
+          args: Prisma.HangVipCountArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.HangVipCountAggregateOutputType> | number
+        }
+      }
+    }
+    LichSuHangVip: {
+      payload: Prisma.$LichSuHangVipPayload<ExtArgs>
+      fields: Prisma.LichSuHangVipFieldRefs
+      operations: {
+        findUnique: {
+          args: Prisma.LichSuHangVipFindUniqueArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$LichSuHangVipPayload> | null
+        }
+        findUniqueOrThrow: {
+          args: Prisma.LichSuHangVipFindUniqueOrThrowArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$LichSuHangVipPayload>
+        }
+        findFirst: {
+          args: Prisma.LichSuHangVipFindFirstArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$LichSuHangVipPayload> | null
+        }
+        findFirstOrThrow: {
+          args: Prisma.LichSuHangVipFindFirstOrThrowArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$LichSuHangVipPayload>
+        }
+        findMany: {
+          args: Prisma.LichSuHangVipFindManyArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$LichSuHangVipPayload>[]
+        }
+        create: {
+          args: Prisma.LichSuHangVipCreateArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$LichSuHangVipPayload>
+        }
+        createMany: {
+          args: Prisma.LichSuHangVipCreateManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        delete: {
+          args: Prisma.LichSuHangVipDeleteArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$LichSuHangVipPayload>
+        }
+        update: {
+          args: Prisma.LichSuHangVipUpdateArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$LichSuHangVipPayload>
+        }
+        deleteMany: {
+          args: Prisma.LichSuHangVipDeleteManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        updateMany: {
+          args: Prisma.LichSuHangVipUpdateManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        upsert: {
+          args: Prisma.LichSuHangVipUpsertArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$LichSuHangVipPayload>
+        }
+        aggregate: {
+          args: Prisma.LichSuHangVipAggregateArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.AggregateLichSuHangVip>
+        }
+        groupBy: {
+          args: Prisma.LichSuHangVipGroupByArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.LichSuHangVipGroupByOutputType>[]
+        }
+        count: {
+          args: Prisma.LichSuHangVipCountArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.LichSuHangVipCountAggregateOutputType> | number
+        }
+      }
+    }
+    ThanhVienVip: {
+      payload: Prisma.$ThanhVienVipPayload<ExtArgs>
+      fields: Prisma.ThanhVienVipFieldRefs
+      operations: {
+        findUnique: {
+          args: Prisma.ThanhVienVipFindUniqueArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$ThanhVienVipPayload> | null
+        }
+        findUniqueOrThrow: {
+          args: Prisma.ThanhVienVipFindUniqueOrThrowArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$ThanhVienVipPayload>
+        }
+        findFirst: {
+          args: Prisma.ThanhVienVipFindFirstArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$ThanhVienVipPayload> | null
+        }
+        findFirstOrThrow: {
+          args: Prisma.ThanhVienVipFindFirstOrThrowArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$ThanhVienVipPayload>
+        }
+        findMany: {
+          args: Prisma.ThanhVienVipFindManyArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$ThanhVienVipPayload>[]
+        }
+        create: {
+          args: Prisma.ThanhVienVipCreateArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$ThanhVienVipPayload>
+        }
+        createMany: {
+          args: Prisma.ThanhVienVipCreateManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        delete: {
+          args: Prisma.ThanhVienVipDeleteArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$ThanhVienVipPayload>
+        }
+        update: {
+          args: Prisma.ThanhVienVipUpdateArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$ThanhVienVipPayload>
+        }
+        deleteMany: {
+          args: Prisma.ThanhVienVipDeleteManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        updateMany: {
+          args: Prisma.ThanhVienVipUpdateManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        upsert: {
+          args: Prisma.ThanhVienVipUpsertArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$ThanhVienVipPayload>
+        }
+        aggregate: {
+          args: Prisma.ThanhVienVipAggregateArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.AggregateThanhVienVip>
+        }
+        groupBy: {
+          args: Prisma.ThanhVienVipGroupByArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.ThanhVienVipGroupByOutputType>[]
+        }
+        count: {
+          args: Prisma.ThanhVienVipCountArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.ThanhVienVipCountAggregateOutputType> | number
+        }
+      }
+    }
+    Voucher: {
+      payload: Prisma.$VoucherPayload<ExtArgs>
+      fields: Prisma.VoucherFieldRefs
+      operations: {
+        findUnique: {
+          args: Prisma.VoucherFindUniqueArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$VoucherPayload> | null
+        }
+        findUniqueOrThrow: {
+          args: Prisma.VoucherFindUniqueOrThrowArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$VoucherPayload>
+        }
+        findFirst: {
+          args: Prisma.VoucherFindFirstArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$VoucherPayload> | null
+        }
+        findFirstOrThrow: {
+          args: Prisma.VoucherFindFirstOrThrowArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$VoucherPayload>
+        }
+        findMany: {
+          args: Prisma.VoucherFindManyArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$VoucherPayload>[]
+        }
+        create: {
+          args: Prisma.VoucherCreateArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$VoucherPayload>
+        }
+        createMany: {
+          args: Prisma.VoucherCreateManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        delete: {
+          args: Prisma.VoucherDeleteArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$VoucherPayload>
+        }
+        update: {
+          args: Prisma.VoucherUpdateArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$VoucherPayload>
+        }
+        deleteMany: {
+          args: Prisma.VoucherDeleteManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        updateMany: {
+          args: Prisma.VoucherUpdateManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        upsert: {
+          args: Prisma.VoucherUpsertArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$VoucherPayload>
+        }
+        aggregate: {
+          args: Prisma.VoucherAggregateArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.AggregateVoucher>
+        }
+        groupBy: {
+          args: Prisma.VoucherGroupByArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.VoucherGroupByOutputType>[]
+        }
+        count: {
+          args: Prisma.VoucherCountArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.VoucherCountAggregateOutputType> | number
+        }
+      }
+    }
+    VoucherKhachHang: {
+      payload: Prisma.$VoucherKhachHangPayload<ExtArgs>
+      fields: Prisma.VoucherKhachHangFieldRefs
+      operations: {
+        findUnique: {
+          args: Prisma.VoucherKhachHangFindUniqueArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$VoucherKhachHangPayload> | null
+        }
+        findUniqueOrThrow: {
+          args: Prisma.VoucherKhachHangFindUniqueOrThrowArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$VoucherKhachHangPayload>
+        }
+        findFirst: {
+          args: Prisma.VoucherKhachHangFindFirstArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$VoucherKhachHangPayload> | null
+        }
+        findFirstOrThrow: {
+          args: Prisma.VoucherKhachHangFindFirstOrThrowArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$VoucherKhachHangPayload>
+        }
+        findMany: {
+          args: Prisma.VoucherKhachHangFindManyArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$VoucherKhachHangPayload>[]
+        }
+        create: {
+          args: Prisma.VoucherKhachHangCreateArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$VoucherKhachHangPayload>
+        }
+        createMany: {
+          args: Prisma.VoucherKhachHangCreateManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        delete: {
+          args: Prisma.VoucherKhachHangDeleteArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$VoucherKhachHangPayload>
+        }
+        update: {
+          args: Prisma.VoucherKhachHangUpdateArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$VoucherKhachHangPayload>
+        }
+        deleteMany: {
+          args: Prisma.VoucherKhachHangDeleteManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        updateMany: {
+          args: Prisma.VoucherKhachHangUpdateManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        upsert: {
+          args: Prisma.VoucherKhachHangUpsertArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$VoucherKhachHangPayload>
+        }
+        aggregate: {
+          args: Prisma.VoucherKhachHangAggregateArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.AggregateVoucherKhachHang>
+        }
+        groupBy: {
+          args: Prisma.VoucherKhachHangGroupByArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.VoucherKhachHangGroupByOutputType>[]
+        }
+        count: {
+          args: Prisma.VoucherKhachHangCountArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.VoucherKhachHangCountAggregateOutputType> | number
+        }
+      }
+    }
+    HinhAnhLoaiPhong: {
+      payload: Prisma.$HinhAnhLoaiPhongPayload<ExtArgs>
+      fields: Prisma.HinhAnhLoaiPhongFieldRefs
+      operations: {
+        findUnique: {
+          args: Prisma.HinhAnhLoaiPhongFindUniqueArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$HinhAnhLoaiPhongPayload> | null
+        }
+        findUniqueOrThrow: {
+          args: Prisma.HinhAnhLoaiPhongFindUniqueOrThrowArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$HinhAnhLoaiPhongPayload>
+        }
+        findFirst: {
+          args: Prisma.HinhAnhLoaiPhongFindFirstArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$HinhAnhLoaiPhongPayload> | null
+        }
+        findFirstOrThrow: {
+          args: Prisma.HinhAnhLoaiPhongFindFirstOrThrowArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$HinhAnhLoaiPhongPayload>
+        }
+        findMany: {
+          args: Prisma.HinhAnhLoaiPhongFindManyArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$HinhAnhLoaiPhongPayload>[]
+        }
+        create: {
+          args: Prisma.HinhAnhLoaiPhongCreateArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$HinhAnhLoaiPhongPayload>
+        }
+        createMany: {
+          args: Prisma.HinhAnhLoaiPhongCreateManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        delete: {
+          args: Prisma.HinhAnhLoaiPhongDeleteArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$HinhAnhLoaiPhongPayload>
+        }
+        update: {
+          args: Prisma.HinhAnhLoaiPhongUpdateArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$HinhAnhLoaiPhongPayload>
+        }
+        deleteMany: {
+          args: Prisma.HinhAnhLoaiPhongDeleteManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        updateMany: {
+          args: Prisma.HinhAnhLoaiPhongUpdateManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        upsert: {
+          args: Prisma.HinhAnhLoaiPhongUpsertArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$HinhAnhLoaiPhongPayload>
+        }
+        aggregate: {
+          args: Prisma.HinhAnhLoaiPhongAggregateArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.AggregateHinhAnhLoaiPhong>
+        }
+        groupBy: {
+          args: Prisma.HinhAnhLoaiPhongGroupByArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.HinhAnhLoaiPhongGroupByOutputType>[]
+        }
+        count: {
+          args: Prisma.HinhAnhLoaiPhongCountArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.HinhAnhLoaiPhongCountAggregateOutputType> | number
+        }
+      }
+    }
+    LoaiPhong: {
+      payload: Prisma.$LoaiPhongPayload<ExtArgs>
+      fields: Prisma.LoaiPhongFieldRefs
+      operations: {
+        findUnique: {
+          args: Prisma.LoaiPhongFindUniqueArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$LoaiPhongPayload> | null
+        }
+        findUniqueOrThrow: {
+          args: Prisma.LoaiPhongFindUniqueOrThrowArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$LoaiPhongPayload>
+        }
+        findFirst: {
+          args: Prisma.LoaiPhongFindFirstArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$LoaiPhongPayload> | null
+        }
+        findFirstOrThrow: {
+          args: Prisma.LoaiPhongFindFirstOrThrowArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$LoaiPhongPayload>
+        }
+        findMany: {
+          args: Prisma.LoaiPhongFindManyArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$LoaiPhongPayload>[]
+        }
+        create: {
+          args: Prisma.LoaiPhongCreateArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$LoaiPhongPayload>
+        }
+        createMany: {
+          args: Prisma.LoaiPhongCreateManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        delete: {
+          args: Prisma.LoaiPhongDeleteArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$LoaiPhongPayload>
+        }
+        update: {
+          args: Prisma.LoaiPhongUpdateArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$LoaiPhongPayload>
+        }
+        deleteMany: {
+          args: Prisma.LoaiPhongDeleteManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        updateMany: {
+          args: Prisma.LoaiPhongUpdateManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        upsert: {
+          args: Prisma.LoaiPhongUpsertArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$LoaiPhongPayload>
+        }
+        aggregate: {
+          args: Prisma.LoaiPhongAggregateArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.AggregateLoaiPhong>
+        }
+        groupBy: {
+          args: Prisma.LoaiPhongGroupByArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.LoaiPhongGroupByOutputType>[]
+        }
+        count: {
+          args: Prisma.LoaiPhongCountArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.LoaiPhongCountAggregateOutputType> | number
+        }
+      }
+    }
+    GiuongKhuVuc: {
+      payload: Prisma.$GiuongKhuVucPayload<ExtArgs>
+      fields: Prisma.GiuongKhuVucFieldRefs
+      operations: {
+        findUnique: {
+          args: Prisma.GiuongKhuVucFindUniqueArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$GiuongKhuVucPayload> | null
+        }
+        findUniqueOrThrow: {
+          args: Prisma.GiuongKhuVucFindUniqueOrThrowArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$GiuongKhuVucPayload>
+        }
+        findFirst: {
+          args: Prisma.GiuongKhuVucFindFirstArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$GiuongKhuVucPayload> | null
+        }
+        findFirstOrThrow: {
+          args: Prisma.GiuongKhuVucFindFirstOrThrowArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$GiuongKhuVucPayload>
+        }
+        findMany: {
+          args: Prisma.GiuongKhuVucFindManyArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$GiuongKhuVucPayload>[]
+        }
+        create: {
+          args: Prisma.GiuongKhuVucCreateArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$GiuongKhuVucPayload>
+        }
+        createMany: {
+          args: Prisma.GiuongKhuVucCreateManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        delete: {
+          args: Prisma.GiuongKhuVucDeleteArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$GiuongKhuVucPayload>
+        }
+        update: {
+          args: Prisma.GiuongKhuVucUpdateArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$GiuongKhuVucPayload>
+        }
+        deleteMany: {
+          args: Prisma.GiuongKhuVucDeleteManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        updateMany: {
+          args: Prisma.GiuongKhuVucUpdateManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        upsert: {
+          args: Prisma.GiuongKhuVucUpsertArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$GiuongKhuVucPayload>
+        }
+        aggregate: {
+          args: Prisma.GiuongKhuVucAggregateArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.AggregateGiuongKhuVuc>
+        }
+        groupBy: {
+          args: Prisma.GiuongKhuVucGroupByArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.GiuongKhuVucGroupByOutputType>[]
+        }
+        count: {
+          args: Prisma.GiuongKhuVucCountArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.GiuongKhuVucCountAggregateOutputType> | number
+        }
+      }
+    }
+    KhuVucNgu: {
+      payload: Prisma.$KhuVucNguPayload<ExtArgs>
+      fields: Prisma.KhuVucNguFieldRefs
+      operations: {
+        findUnique: {
+          args: Prisma.KhuVucNguFindUniqueArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$KhuVucNguPayload> | null
+        }
+        findUniqueOrThrow: {
+          args: Prisma.KhuVucNguFindUniqueOrThrowArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$KhuVucNguPayload>
+        }
+        findFirst: {
+          args: Prisma.KhuVucNguFindFirstArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$KhuVucNguPayload> | null
+        }
+        findFirstOrThrow: {
+          args: Prisma.KhuVucNguFindFirstOrThrowArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$KhuVucNguPayload>
+        }
+        findMany: {
+          args: Prisma.KhuVucNguFindManyArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$KhuVucNguPayload>[]
+        }
+        create: {
+          args: Prisma.KhuVucNguCreateArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$KhuVucNguPayload>
+        }
+        createMany: {
+          args: Prisma.KhuVucNguCreateManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        delete: {
+          args: Prisma.KhuVucNguDeleteArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$KhuVucNguPayload>
+        }
+        update: {
+          args: Prisma.KhuVucNguUpdateArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$KhuVucNguPayload>
+        }
+        deleteMany: {
+          args: Prisma.KhuVucNguDeleteManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        updateMany: {
+          args: Prisma.KhuVucNguUpdateManyArgs<ExtArgs>
+          result: BatchPayload
+        }
+        upsert: {
+          args: Prisma.KhuVucNguUpsertArgs<ExtArgs>
+          result: runtime.Types.Utils.PayloadToResult<Prisma.$KhuVucNguPayload>
+        }
+        aggregate: {
+          args: Prisma.KhuVucNguAggregateArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.AggregateKhuVucNgu>
+        }
+        groupBy: {
+          args: Prisma.KhuVucNguGroupByArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.KhuVucNguGroupByOutputType>[]
+        }
+        count: {
+          args: Prisma.KhuVucNguCountArgs<ExtArgs>
+          result: runtime.Types.Utils.Optional<Prisma.KhuVucNguCountAggregateOutputType> | number
+        }
+      }
+    }
   }
 } & {
   other: {
@@ -855,7 +2061,8 @@ export const BinhLuanScalarFieldEnum = {
   isDeleted: 'isDeleted',
   deletedAt: 'deletedAt',
   createdAt: 'createdAt',
-  updatedAt: 'updatedAt'
+  updatedAt: 'updatedAt',
+  dat_phong_id: 'dat_phong_id'
 } as const
 
 export type BinhLuanScalarFieldEnum = (typeof BinhLuanScalarFieldEnum)[keyof typeof BinhLuanScalarFieldEnum]
@@ -864,11 +2071,41 @@ export type BinhLuanScalarFieldEnum = (typeof BinhLuanScalarFieldEnum)[keyof typ
 export const DatPhongScalarFieldEnum = {
   id: 'id',
   ma_phong: 'ma_phong',
+  loai_phong_id: 'loai_phong_id',
+  ten_loai_phong_snapshot: 'ten_loai_phong_snapshot',
+  so_luong_phong_dat: 'so_luong_phong_dat',
   ma_nguoi_dat: 'ma_nguoi_dat',
   ngay_den: 'ngay_den',
   ngay_di: 'ngay_di',
   so_luong_khach: 'so_luong_khach',
+  so_nguoi_lon: 'so_nguoi_lon',
+  so_tre_em: 'so_tre_em',
+  so_thu_cung: 'so_thu_cung',
+  gia_don_vi: 'gia_don_vi',
+  tong_tien: 'tong_tien',
+  tien_phong: 'tien_phong',
+  phu_thu_tre_em: 'phu_thu_tre_em',
+  phu_thu_thu_cung: 'phu_thu_thu_cung',
+  tam_tinh: 'tam_tinh',
+  hang_vip_id: 'hang_vip_id',
+  ten_hang_vip_snapshot: 'ten_hang_vip_snapshot',
+  ty_le_giam_vip: 'ty_le_giam_vip',
+  tien_giam_vip: 'tien_giam_vip',
+  voucher_id: 'voucher_id',
+  ma_voucher_snapshot: 'ma_voucher_snapshot',
+  tien_giam_voucher: 'tien_giam_voucher',
+  tong_giam_gia: 'tong_giam_gia',
   trang_thai: 'trang_thai',
+  het_han_giu_cho: 'het_han_giu_cho',
+  ten_nguoi_dat: 'ten_nguoi_dat',
+  sdt_nguoi_dat: 'sdt_nguoi_dat',
+  email_nguoi_dat: 'email_nguoi_dat',
+  yeu_cau_dac_biet: 'yeu_cau_dac_biet',
+  check_in_thuc_te: 'check_in_thuc_te',
+  check_out_thuc_te: 'check_out_thuc_te',
+  ngay_huy: 'ngay_huy',
+  ly_do_huy: 'ly_do_huy',
+  nguoi_huy_id: 'nguoi_huy_id',
   deletedBy: 'deletedBy',
   isDeleted: 'isDeleted',
   deletedAt: 'deletedAt',
@@ -903,6 +2140,8 @@ export const PhongScalarFieldEnum = {
   id: 'id',
   ten_phong: 'ten_phong',
   khach: 'khach',
+  cho_phep_thu_cung: 'cho_phep_thu_cung',
+  so_thu_cung_toi_da: 'so_thu_cung_toi_da',
   phong_ngu: 'phong_ngu',
   giuong: 'giuong',
   phong_tam: 'phong_tam',
@@ -916,14 +2155,35 @@ export const PhongScalarFieldEnum = {
   bep: 'bep',
   do_xe: 'do_xe',
   ho_boi: 'ho_boi',
-  ban_ui: 'ban_ui',
   hinh_anh: 'hinh_anh',
   vi_tri_Id: 'vi_tri_Id',
+  host_id: 'host_id',
+  loai_hinh_id: 'loai_hinh_id',
   deletedBy: 'deletedBy',
   isDeleted: 'isDeleted',
   deletedAt: 'deletedAt',
   createdAt: 'createdAt',
-  updatedAt: 'updatedAt'
+  updatedAt: 'updatedAt',
+  trang_thai: 'trang_thai',
+  vi_do: 'vi_do',
+  kinh_do: 'kinh_do',
+  dia_chi_chi_tiet: 'dia_chi_chi_tiet',
+  phu_thu_tre_em: 'phu_thu_tre_em',
+  phu_thu_thu_cung: 'phu_thu_thu_cung',
+  dien_tich: 'dien_tich',
+  so_tang: 'so_tang',
+  vi_tri_tang: 'vi_tri_tang',
+  ho_boi_rieng: 'ho_boi_rieng',
+  chu_nha_o_cung: 'chu_nha_o_cung',
+  tu_lanh: 'tu_lanh',
+  dung_cu_nau_an: 'dung_cu_nau_an',
+  bbq: 'bbq',
+  khu_vui_choi_tre_em: 'khu_vui_choi_tre_em',
+  tien_ich_tre_em: 'tien_ich_tre_em',
+  phong_khach: 'phong_khach',
+  phong_an: 'phong_an',
+  ban_cong: 'ban_cong',
+  san_vuon: 'san_vuon'
 } as const
 
 export type PhongScalarFieldEnum = (typeof PhongScalarFieldEnum)[keyof typeof PhongScalarFieldEnum]
@@ -954,10 +2214,336 @@ export const ViTriScalarFieldEnum = {
   isDeleted: 'isDeleted',
   deletedAt: 'deletedAt',
   createdAt: 'createdAt',
-  updatedAt: 'updatedAt'
+  updatedAt: 'updatedAt',
+  vi_do_trung_tam: 'vi_do_trung_tam',
+  kinh_do_trung_tam: 'kinh_do_trung_tam'
 } as const
 
 export type ViTriScalarFieldEnum = (typeof ViTriScalarFieldEnum)[keyof typeof ViTriScalarFieldEnum]
+
+
+export const LoaiHinhKinhDoanhScalarFieldEnum = {
+  id: 'id',
+  ten_loai: 'ten_loai',
+  ho_tro_loai_phong: 'ho_tro_loai_phong',
+  deletedBy: 'deletedBy',
+  isDeleted: 'isDeleted',
+  deletedAt: 'deletedAt',
+  createdAt: 'createdAt',
+  updatedAt: 'updatedAt'
+} as const
+
+export type LoaiHinhKinhDoanhScalarFieldEnum = (typeof LoaiHinhKinhDoanhScalarFieldEnum)[keyof typeof LoaiHinhKinhDoanhScalarFieldEnum]
+
+
+export const ThanhToanScalarFieldEnum = {
+  id: 'id',
+  dat_phong_id: 'dat_phong_id',
+  ma_nguoi_dung: 'ma_nguoi_dung',
+  so_tien: 'so_tien',
+  phuong_thuc: 'phuong_thuc',
+  order_id: 'order_id',
+  trans_id: 'trans_id',
+  trang_thai: 'trang_thai',
+  ghi_chu: 'ghi_chu',
+  ma_phan_hoi_cong: 'ma_phan_hoi_cong',
+  du_lieu_cong: 'du_lieu_cong',
+  paid_at: 'paid_at',
+  expired_at: 'expired_at',
+  deletedBy: 'deletedBy',
+  isDeleted: 'isDeleted',
+  deletedAt: 'deletedAt',
+  createdAt: 'createdAt',
+  updatedAt: 'updatedAt'
+} as const
+
+export type ThanhToanScalarFieldEnum = (typeof ThanhToanScalarFieldEnum)[keyof typeof ThanhToanScalarFieldEnum]
+
+
+export const DangKyChuPhongScalarFieldEnum = {
+  id: 'id',
+  user_id: 'user_id',
+  cccd: 'cccd',
+  so_dien_thoai: 'so_dien_thoai',
+  ly_do_dang_ky: 'ly_do_dang_ky',
+  trang_thai: 'trang_thai',
+  ghi_chu_admin: 'ghi_chu_admin',
+  createdAt: 'createdAt',
+  updatedAt: 'updatedAt',
+  deletedBy: 'deletedBy',
+  isDeleted: 'isDeleted',
+  deletedAt: 'deletedAt'
+} as const
+
+export type DangKyChuPhongScalarFieldEnum = (typeof DangKyChuPhongScalarFieldEnum)[keyof typeof DangKyChuPhongScalarFieldEnum]
+
+
+export const ThongBaoScalarFieldEnum = {
+  id: 'id',
+  nguoi_dung_id: 'nguoi_dung_id',
+  loai: 'loai',
+  tieu_de: 'tieu_de',
+  noi_dung: 'noi_dung',
+  duong_dan: 'duong_dan',
+  da_doc: 'da_doc',
+  da_doc_luc: 'da_doc_luc',
+  createdAt: 'createdAt',
+  updatedAt: 'updatedAt'
+} as const
+
+export type ThongBaoScalarFieldEnum = (typeof ThongBaoScalarFieldEnum)[keyof typeof ThongBaoScalarFieldEnum]
+
+
+export const HinhAnhScalarFieldEnum = {
+  id: 'id',
+  url_anh: 'url_anh',
+  createdAt: 'createdAt',
+  updatedAt: 'updatedAt'
+} as const
+
+export type HinhAnhScalarFieldEnum = (typeof HinhAnhScalarFieldEnum)[keyof typeof HinhAnhScalarFieldEnum]
+
+
+export const HinhAnhPhongScalarFieldEnum = {
+  ma_phong: 'ma_phong',
+  ma_hinh_anh: 'ma_hinh_anh',
+  la_anh_dai_dien: 'la_anh_dai_dien',
+  thu_tu: 'thu_tu'
+} as const
+
+export type HinhAnhPhongScalarFieldEnum = (typeof HinhAnhPhongScalarFieldEnum)[keyof typeof HinhAnhPhongScalarFieldEnum]
+
+
+export const YeuThichScalarFieldEnum = {
+  id: 'id',
+  ma_nguoi_dung: 'ma_nguoi_dung',
+  ma_phong: 'ma_phong',
+  createdAt: 'createdAt'
+} as const
+
+export type YeuThichScalarFieldEnum = (typeof YeuThichScalarFieldEnum)[keyof typeof YeuThichScalarFieldEnum]
+
+
+export const TreEmDatPhongScalarFieldEnum = {
+  id: 'id',
+  dat_phong_id: 'dat_phong_id',
+  tuoi: 'tuoi',
+  isDeleted: 'isDeleted',
+  deletedAt: 'deletedAt',
+  createdAt: 'createdAt',
+  updatedAt: 'updatedAt'
+} as const
+
+export type TreEmDatPhongScalarFieldEnum = (typeof TreEmDatPhongScalarFieldEnum)[keyof typeof TreEmDatPhongScalarFieldEnum]
+
+
+export const HoanTienScalarFieldEnum = {
+  id: 'id',
+  dat_phong_id: 'dat_phong_id',
+  thanh_toan_id: 'thanh_toan_id',
+  ma_nguoi_yeu_cau: 'ma_nguoi_yeu_cau',
+  so_tien_goc: 'so_tien_goc',
+  ty_le_hoan: 'ty_le_hoan',
+  so_tien_hoan: 'so_tien_hoan',
+  trang_thai: 'trang_thai',
+  ly_do: 'ly_do',
+  nguoi_xu_ly_id: 'nguoi_xu_ly_id',
+  processed_at: 'processed_at',
+  deletedBy: 'deletedBy',
+  isDeleted: 'isDeleted',
+  deletedAt: 'deletedAt',
+  createdAt: 'createdAt',
+  updatedAt: 'updatedAt'
+} as const
+
+export type HoanTienScalarFieldEnum = (typeof HoanTienScalarFieldEnum)[keyof typeof HoanTienScalarFieldEnum]
+
+
+export const HangVipScalarFieldEnum = {
+  id: 'id',
+  ma_hang: 'ma_hang',
+  ten_hang: 'ten_hang',
+  mo_ta: 'mo_ta',
+  quyen_loi_mo_ta: 'quyen_loi_mo_ta',
+  thu_tu_cap: 'thu_tu_cap',
+  chi_tieu_toi_thieu: 'chi_tieu_toi_thieu',
+  so_don_toi_thieu: 'so_don_toi_thieu',
+  chi_tieu_duy_tri: 'chi_tieu_duy_tri',
+  so_don_duy_tri: 'so_don_duy_tri',
+  ty_le_giam_gia: 'ty_le_giam_gia',
+  giam_toi_da_moi_don: 'giam_toi_da_moi_don',
+  thoi_han_thang: 'thoi_han_thang',
+  mau_huy_hieu: 'mau_huy_hieu',
+  trang_thai: 'trang_thai',
+  deletedBy: 'deletedBy',
+  isDeleted: 'isDeleted',
+  deletedAt: 'deletedAt',
+  createdAt: 'createdAt',
+  updatedAt: 'updatedAt'
+} as const
+
+export type HangVipScalarFieldEnum = (typeof HangVipScalarFieldEnum)[keyof typeof HangVipScalarFieldEnum]
+
+
+export const LichSuHangVipScalarFieldEnum = {
+  id: 'id',
+  ma_nguoi_dung: 'ma_nguoi_dung',
+  hang_vip_cu_id: 'hang_vip_cu_id',
+  hang_vip_moi_id: 'hang_vip_moi_id',
+  loai_thay_doi: 'loai_thay_doi',
+  trang_thai_cu: 'trang_thai_cu',
+  trang_thai_moi: 'trang_thai_moi',
+  chi_tieu_tai_thoi_diem: 'chi_tieu_tai_thoi_diem',
+  so_don_tai_thoi_diem: 'so_don_tai_thoi_diem',
+  dat_phong_id: 'dat_phong_id',
+  ly_do: 'ly_do',
+  nguoi_thuc_hien_id: 'nguoi_thuc_hien_id',
+  createdAt: 'createdAt'
+} as const
+
+export type LichSuHangVipScalarFieldEnum = (typeof LichSuHangVipScalarFieldEnum)[keyof typeof LichSuHangVipScalarFieldEnum]
+
+
+export const ThanhVienVipScalarFieldEnum = {
+  id: 'id',
+  ma_nguoi_dung: 'ma_nguoi_dung',
+  hang_vip_id: 'hang_vip_id',
+  tong_chi_tieu_xet_hang: 'tong_chi_tieu_xet_hang',
+  tong_chi_tieu_tich_luy: 'tong_chi_tieu_tich_luy',
+  tong_don_hoan_thanh: 'tong_don_hoan_thanh',
+  ngay_dat_hang: 'ngay_dat_hang',
+  ngay_het_han: 'ngay_het_han',
+  trang_thai: 'trang_thai',
+  ghi_chu: 'ghi_chu',
+  nguoi_cap_nhat_id: 'nguoi_cap_nhat_id',
+  createdAt: 'createdAt',
+  updatedAt: 'updatedAt'
+} as const
+
+export type ThanhVienVipScalarFieldEnum = (typeof ThanhVienVipScalarFieldEnum)[keyof typeof ThanhVienVipScalarFieldEnum]
+
+
+export const VoucherScalarFieldEnum = {
+  id: 'id',
+  ma_voucher: 'ma_voucher',
+  ten_voucher: 'ten_voucher',
+  mo_ta: 'mo_ta',
+  loai_giam_gia: 'loai_giam_gia',
+  gia_tri_giam: 'gia_tri_giam',
+  giam_toi_da: 'giam_toi_da',
+  don_toi_thieu: 'don_toi_thieu',
+  so_luong_phat_hanh: 'so_luong_phat_hanh',
+  so_luong_da_dung: 'so_luong_da_dung',
+  gioi_han_moi_khach: 'gioi_han_moi_khach',
+  kieu_phan_phoi: 'kieu_phan_phoi',
+  doi_tuong_ap_dung: 'doi_tuong_ap_dung',
+  hang_vip_toi_thieu_id: 'hang_vip_toi_thieu_id',
+  pham_vi_ap_dung: 'pham_vi_ap_dung',
+  ma_phong: 'ma_phong',
+  loai_hinh_id: 'loai_hinh_id',
+  vi_tri_id: 'vi_tri_id',
+  cho_phep_dung_chung_vip: 'cho_phep_dung_chung_vip',
+  ngay_bat_dau: 'ngay_bat_dau',
+  ngay_ket_thuc: 'ngay_ket_thuc',
+  so_ngay_hieu_luc_sau_nhan: 'so_ngay_hieu_luc_sau_nhan',
+  trang_thai: 'trang_thai',
+  nguoi_tao_id: 'nguoi_tao_id',
+  deletedBy: 'deletedBy',
+  isDeleted: 'isDeleted',
+  deletedAt: 'deletedAt',
+  createdAt: 'createdAt',
+  updatedAt: 'updatedAt'
+} as const
+
+export type VoucherScalarFieldEnum = (typeof VoucherScalarFieldEnum)[keyof typeof VoucherScalarFieldEnum]
+
+
+export const VoucherKhachHangScalarFieldEnum = {
+  id: 'id',
+  voucher_id: 'voucher_id',
+  ma_nguoi_dung: 'ma_nguoi_dung',
+  nguon_nhan: 'nguon_nhan',
+  ma_dot_cap: 'ma_dot_cap',
+  trang_thai: 'trang_thai',
+  ngay_nhan: 'ngay_nhan',
+  ngay_het_han: 'ngay_het_han',
+  ngay_su_dung: 'ngay_su_dung',
+  dat_phong_id: 'dat_phong_id',
+  so_tien_giam_thuc_te: 'so_tien_giam_thuc_te',
+  nguoi_cap_id: 'nguoi_cap_id',
+  ly_do_hoan_huy: 'ly_do_hoan_huy',
+  createdAt: 'createdAt',
+  updatedAt: 'updatedAt'
+} as const
+
+export type VoucherKhachHangScalarFieldEnum = (typeof VoucherKhachHangScalarFieldEnum)[keyof typeof VoucherKhachHangScalarFieldEnum]
+
+
+export const HinhAnhLoaiPhongScalarFieldEnum = {
+  ma_loai_phong: 'ma_loai_phong',
+  ma_hinh_anh: 'ma_hinh_anh',
+  la_anh_dai_dien: 'la_anh_dai_dien',
+  thu_tu: 'thu_tu'
+} as const
+
+export type HinhAnhLoaiPhongScalarFieldEnum = (typeof HinhAnhLoaiPhongScalarFieldEnum)[keyof typeof HinhAnhLoaiPhongScalarFieldEnum]
+
+
+export const LoaiPhongScalarFieldEnum = {
+  id: 'id',
+  ma_phong: 'ma_phong',
+  ten_loai_phong: 'ten_loai_phong',
+  mo_ta: 'mo_ta',
+  dien_tich: 'dien_tich',
+  loai_giuong: 'loai_giuong',
+  so_giuong: 'so_giuong',
+  so_khach_toi_da: 'so_khach_toi_da',
+  so_luong_phong: 'so_luong_phong',
+  gia_tien: 'gia_tien',
+  phu_thu_tre_em: 'phu_thu_tre_em',
+  phu_thu_thu_cung: 'phu_thu_thu_cung',
+  cho_phep_thu_cung: 'cho_phep_thu_cung',
+  so_thu_cung_toi_da: 'so_thu_cung_toi_da',
+  huong_nhin: 'huong_nhin',
+  co_bua_sang: 'co_bua_sang',
+  co_ban_cong: 'co_ban_cong',
+  co_bon_tam: 'co_bon_tam',
+  hinh_anh: 'hinh_anh',
+  trang_thai: 'trang_thai',
+  thu_tu: 'thu_tu',
+  deletedBy: 'deletedBy',
+  isDeleted: 'isDeleted',
+  deletedAt: 'deletedAt',
+  createdAt: 'createdAt',
+  updatedAt: 'updatedAt',
+  phong_tam_rieng: 'phong_tam_rieng'
+} as const
+
+export type LoaiPhongScalarFieldEnum = (typeof LoaiPhongScalarFieldEnum)[keyof typeof LoaiPhongScalarFieldEnum]
+
+
+export const GiuongKhuVucScalarFieldEnum = {
+  id: 'id',
+  ma_khu_vuc: 'ma_khu_vuc',
+  loai_giuong: 'loai_giuong',
+  so_luong: 'so_luong'
+} as const
+
+export type GiuongKhuVucScalarFieldEnum = (typeof GiuongKhuVucScalarFieldEnum)[keyof typeof GiuongKhuVucScalarFieldEnum]
+
+
+export const KhuVucNguScalarFieldEnum = {
+  id: 'id',
+  ma_phong: 'ma_phong',
+  ten_khu_vuc: 'ten_khu_vuc',
+  loai_khu_vuc: 'loai_khu_vuc',
+  co_phong_tam_rieng: 'co_phong_tam_rieng',
+  thu_tu: 'thu_tu',
+  createdAt: 'createdAt',
+  updatedAt: 'updatedAt'
+} as const
+
+export type KhuVucNguScalarFieldEnum = (typeof KhuVucNguScalarFieldEnum)[keyof typeof KhuVucNguScalarFieldEnum]
 
 
 export const SortOrder = {
@@ -966,6 +2552,14 @@ export const SortOrder = {
 } as const
 
 export type SortOrder = (typeof SortOrder)[keyof typeof SortOrder]
+
+
+export const NullableJsonNullValueInput = {
+  DbNull: DbNull,
+  JsonNull: JsonNull
+} as const
+
+export type NullableJsonNullValueInput = (typeof NullableJsonNullValueInput)[keyof typeof NullableJsonNullValueInput]
 
 
 export const NullsOrder = {
@@ -983,6 +2577,20 @@ export const BinhLuanOrderByRelevanceFieldEnum = {
 export type BinhLuanOrderByRelevanceFieldEnum = (typeof BinhLuanOrderByRelevanceFieldEnum)[keyof typeof BinhLuanOrderByRelevanceFieldEnum]
 
 
+export const DatPhongOrderByRelevanceFieldEnum = {
+  ten_loai_phong_snapshot: 'ten_loai_phong_snapshot',
+  ten_hang_vip_snapshot: 'ten_hang_vip_snapshot',
+  ma_voucher_snapshot: 'ma_voucher_snapshot',
+  ten_nguoi_dat: 'ten_nguoi_dat',
+  sdt_nguoi_dat: 'sdt_nguoi_dat',
+  email_nguoi_dat: 'email_nguoi_dat',
+  yeu_cau_dac_biet: 'yeu_cau_dac_biet',
+  ly_do_huy: 'ly_do_huy'
+} as const
+
+export type DatPhongOrderByRelevanceFieldEnum = (typeof DatPhongOrderByRelevanceFieldEnum)[keyof typeof DatPhongOrderByRelevanceFieldEnum]
+
+
 export const NguoiDungOrderByRelevanceFieldEnum = {
   name: 'name',
   email: 'email',
@@ -997,7 +2605,8 @@ export type NguoiDungOrderByRelevanceFieldEnum = (typeof NguoiDungOrderByRelevan
 export const PhongOrderByRelevanceFieldEnum = {
   ten_phong: 'ten_phong',
   mo_ta: 'mo_ta',
-  hinh_anh: 'hinh_anh'
+  hinh_anh: 'hinh_anh',
+  dia_chi_chi_tiet: 'dia_chi_chi_tiet'
 } as const
 
 export type PhongOrderByRelevanceFieldEnum = (typeof PhongOrderByRelevanceFieldEnum)[keyof typeof PhongOrderByRelevanceFieldEnum]
@@ -1019,6 +2628,134 @@ export const ViTriOrderByRelevanceFieldEnum = {
 } as const
 
 export type ViTriOrderByRelevanceFieldEnum = (typeof ViTriOrderByRelevanceFieldEnum)[keyof typeof ViTriOrderByRelevanceFieldEnum]
+
+
+export const LoaiHinhKinhDoanhOrderByRelevanceFieldEnum = {
+  ten_loai: 'ten_loai'
+} as const
+
+export type LoaiHinhKinhDoanhOrderByRelevanceFieldEnum = (typeof LoaiHinhKinhDoanhOrderByRelevanceFieldEnum)[keyof typeof LoaiHinhKinhDoanhOrderByRelevanceFieldEnum]
+
+
+export const JsonNullValueFilter = {
+  DbNull: DbNull,
+  JsonNull: JsonNull,
+  AnyNull: AnyNull
+} as const
+
+export type JsonNullValueFilter = (typeof JsonNullValueFilter)[keyof typeof JsonNullValueFilter]
+
+
+export const QueryMode = {
+  default: 'default',
+  insensitive: 'insensitive'
+} as const
+
+export type QueryMode = (typeof QueryMode)[keyof typeof QueryMode]
+
+
+export const ThanhToanOrderByRelevanceFieldEnum = {
+  order_id: 'order_id',
+  trans_id: 'trans_id',
+  ghi_chu: 'ghi_chu',
+  ma_phan_hoi_cong: 'ma_phan_hoi_cong'
+} as const
+
+export type ThanhToanOrderByRelevanceFieldEnum = (typeof ThanhToanOrderByRelevanceFieldEnum)[keyof typeof ThanhToanOrderByRelevanceFieldEnum]
+
+
+export const DangKyChuPhongOrderByRelevanceFieldEnum = {
+  cccd: 'cccd',
+  so_dien_thoai: 'so_dien_thoai',
+  ly_do_dang_ky: 'ly_do_dang_ky',
+  ghi_chu_admin: 'ghi_chu_admin'
+} as const
+
+export type DangKyChuPhongOrderByRelevanceFieldEnum = (typeof DangKyChuPhongOrderByRelevanceFieldEnum)[keyof typeof DangKyChuPhongOrderByRelevanceFieldEnum]
+
+
+export const ThongBaoOrderByRelevanceFieldEnum = {
+  loai: 'loai',
+  tieu_de: 'tieu_de',
+  noi_dung: 'noi_dung',
+  duong_dan: 'duong_dan'
+} as const
+
+export type ThongBaoOrderByRelevanceFieldEnum = (typeof ThongBaoOrderByRelevanceFieldEnum)[keyof typeof ThongBaoOrderByRelevanceFieldEnum]
+
+
+export const HinhAnhOrderByRelevanceFieldEnum = {
+  url_anh: 'url_anh'
+} as const
+
+export type HinhAnhOrderByRelevanceFieldEnum = (typeof HinhAnhOrderByRelevanceFieldEnum)[keyof typeof HinhAnhOrderByRelevanceFieldEnum]
+
+
+export const HoanTienOrderByRelevanceFieldEnum = {
+  ly_do: 'ly_do'
+} as const
+
+export type HoanTienOrderByRelevanceFieldEnum = (typeof HoanTienOrderByRelevanceFieldEnum)[keyof typeof HoanTienOrderByRelevanceFieldEnum]
+
+
+export const HangVipOrderByRelevanceFieldEnum = {
+  ma_hang: 'ma_hang',
+  ten_hang: 'ten_hang',
+  mo_ta: 'mo_ta',
+  quyen_loi_mo_ta: 'quyen_loi_mo_ta',
+  mau_huy_hieu: 'mau_huy_hieu'
+} as const
+
+export type HangVipOrderByRelevanceFieldEnum = (typeof HangVipOrderByRelevanceFieldEnum)[keyof typeof HangVipOrderByRelevanceFieldEnum]
+
+
+export const LichSuHangVipOrderByRelevanceFieldEnum = {
+  ly_do: 'ly_do'
+} as const
+
+export type LichSuHangVipOrderByRelevanceFieldEnum = (typeof LichSuHangVipOrderByRelevanceFieldEnum)[keyof typeof LichSuHangVipOrderByRelevanceFieldEnum]
+
+
+export const ThanhVienVipOrderByRelevanceFieldEnum = {
+  ghi_chu: 'ghi_chu'
+} as const
+
+export type ThanhVienVipOrderByRelevanceFieldEnum = (typeof ThanhVienVipOrderByRelevanceFieldEnum)[keyof typeof ThanhVienVipOrderByRelevanceFieldEnum]
+
+
+export const VoucherOrderByRelevanceFieldEnum = {
+  ma_voucher: 'ma_voucher',
+  ten_voucher: 'ten_voucher',
+  mo_ta: 'mo_ta'
+} as const
+
+export type VoucherOrderByRelevanceFieldEnum = (typeof VoucherOrderByRelevanceFieldEnum)[keyof typeof VoucherOrderByRelevanceFieldEnum]
+
+
+export const VoucherKhachHangOrderByRelevanceFieldEnum = {
+  ma_dot_cap: 'ma_dot_cap',
+  ly_do_hoan_huy: 'ly_do_hoan_huy'
+} as const
+
+export type VoucherKhachHangOrderByRelevanceFieldEnum = (typeof VoucherKhachHangOrderByRelevanceFieldEnum)[keyof typeof VoucherKhachHangOrderByRelevanceFieldEnum]
+
+
+export const LoaiPhongOrderByRelevanceFieldEnum = {
+  ten_loai_phong: 'ten_loai_phong',
+  mo_ta: 'mo_ta',
+  loai_giuong: 'loai_giuong',
+  huong_nhin: 'huong_nhin',
+  hinh_anh: 'hinh_anh'
+} as const
+
+export type LoaiPhongOrderByRelevanceFieldEnum = (typeof LoaiPhongOrderByRelevanceFieldEnum)[keyof typeof LoaiPhongOrderByRelevanceFieldEnum]
+
+
+export const KhuVucNguOrderByRelevanceFieldEnum = {
+  ten_khu_vuc: 'ten_khu_vuc'
+} as const
+
+export type KhuVucNguOrderByRelevanceFieldEnum = (typeof KhuVucNguOrderByRelevanceFieldEnum)[keyof typeof KhuVucNguOrderByRelevanceFieldEnum]
 
 
 
@@ -1056,6 +2793,13 @@ export type BooleanFieldRefInput<$PrismaModel> = FieldRefInputType<$PrismaModel,
 
 
 /**
+ * Reference to a field of type 'Decimal'
+ */
+export type DecimalFieldRefInput<$PrismaModel> = FieldRefInputType<$PrismaModel, 'Decimal'>
+    
+
+
+/**
  * Reference to a field of type 'DatPhong_trang_thai'
  */
 export type EnumDatPhong_trang_thaiFieldRefInput<$PrismaModel> = FieldRefInputType<$PrismaModel, 'DatPhong_trang_thai'>
@@ -1063,9 +2807,156 @@ export type EnumDatPhong_trang_thaiFieldRefInput<$PrismaModel> = FieldRefInputTy
 
 
 /**
- * Reference to a field of type 'Decimal'
+ * Reference to a field of type 'Phong_trang_thai'
  */
-export type DecimalFieldRefInput<$PrismaModel> = FieldRefInputType<$PrismaModel, 'Decimal'>
+export type EnumPhong_trang_thaiFieldRefInput<$PrismaModel> = FieldRefInputType<$PrismaModel, 'Phong_trang_thai'>
+    
+
+
+/**
+ * Reference to a field of type 'ThanhToan_phuong_thuc'
+ */
+export type EnumThanhToan_phuong_thucFieldRefInput<$PrismaModel> = FieldRefInputType<$PrismaModel, 'ThanhToan_phuong_thuc'>
+    
+
+
+/**
+ * Reference to a field of type 'ThanhToan_trang_thai'
+ */
+export type EnumThanhToan_trang_thaiFieldRefInput<$PrismaModel> = FieldRefInputType<$PrismaModel, 'ThanhToan_trang_thai'>
+    
+
+
+/**
+ * Reference to a field of type 'Json'
+ */
+export type JsonFieldRefInput<$PrismaModel> = FieldRefInputType<$PrismaModel, 'Json'>
+    
+
+
+/**
+ * Reference to a field of type 'QueryMode'
+ */
+export type EnumQueryModeFieldRefInput<$PrismaModel> = FieldRefInputType<$PrismaModel, 'QueryMode'>
+    
+
+
+/**
+ * Reference to a field of type 'DangKyChuPhong_trang_thai'
+ */
+export type EnumDangKyChuPhong_trang_thaiFieldRefInput<$PrismaModel> = FieldRefInputType<$PrismaModel, 'DangKyChuPhong_trang_thai'>
+    
+
+
+/**
+ * Reference to a field of type 'HoanTien_trang_thai'
+ */
+export type EnumHoanTien_trang_thaiFieldRefInput<$PrismaModel> = FieldRefInputType<$PrismaModel, 'HoanTien_trang_thai'>
+    
+
+
+/**
+ * Reference to a field of type 'HangVip_trang_thai'
+ */
+export type EnumHangVip_trang_thaiFieldRefInput<$PrismaModel> = FieldRefInputType<$PrismaModel, 'HangVip_trang_thai'>
+    
+
+
+/**
+ * Reference to a field of type 'LichSuHangVip_loai_thay_doi'
+ */
+export type EnumLichSuHangVip_loai_thay_doiFieldRefInput<$PrismaModel> = FieldRefInputType<$PrismaModel, 'LichSuHangVip_loai_thay_doi'>
+    
+
+
+/**
+ * Reference to a field of type 'LichSuHangVip_trang_thai_cu'
+ */
+export type EnumLichSuHangVip_trang_thai_cuFieldRefInput<$PrismaModel> = FieldRefInputType<$PrismaModel, 'LichSuHangVip_trang_thai_cu'>
+    
+
+
+/**
+ * Reference to a field of type 'LichSuHangVip_trang_thai_moi'
+ */
+export type EnumLichSuHangVip_trang_thai_moiFieldRefInput<$PrismaModel> = FieldRefInputType<$PrismaModel, 'LichSuHangVip_trang_thai_moi'>
+    
+
+
+/**
+ * Reference to a field of type 'ThanhVienVip_trang_thai'
+ */
+export type EnumThanhVienVip_trang_thaiFieldRefInput<$PrismaModel> = FieldRefInputType<$PrismaModel, 'ThanhVienVip_trang_thai'>
+    
+
+
+/**
+ * Reference to a field of type 'Voucher_loai_giam_gia'
+ */
+export type EnumVoucher_loai_giam_giaFieldRefInput<$PrismaModel> = FieldRefInputType<$PrismaModel, 'Voucher_loai_giam_gia'>
+    
+
+
+/**
+ * Reference to a field of type 'Voucher_kieu_phan_phoi'
+ */
+export type EnumVoucher_kieu_phan_phoiFieldRefInput<$PrismaModel> = FieldRefInputType<$PrismaModel, 'Voucher_kieu_phan_phoi'>
+    
+
+
+/**
+ * Reference to a field of type 'Voucher_doi_tuong_ap_dung'
+ */
+export type EnumVoucher_doi_tuong_ap_dungFieldRefInput<$PrismaModel> = FieldRefInputType<$PrismaModel, 'Voucher_doi_tuong_ap_dung'>
+    
+
+
+/**
+ * Reference to a field of type 'Voucher_pham_vi_ap_dung'
+ */
+export type EnumVoucher_pham_vi_ap_dungFieldRefInput<$PrismaModel> = FieldRefInputType<$PrismaModel, 'Voucher_pham_vi_ap_dung'>
+    
+
+
+/**
+ * Reference to a field of type 'Voucher_trang_thai'
+ */
+export type EnumVoucher_trang_thaiFieldRefInput<$PrismaModel> = FieldRefInputType<$PrismaModel, 'Voucher_trang_thai'>
+    
+
+
+/**
+ * Reference to a field of type 'VoucherKhachHang_nguon_nhan'
+ */
+export type EnumVoucherKhachHang_nguon_nhanFieldRefInput<$PrismaModel> = FieldRefInputType<$PrismaModel, 'VoucherKhachHang_nguon_nhan'>
+    
+
+
+/**
+ * Reference to a field of type 'VoucherKhachHang_trang_thai'
+ */
+export type EnumVoucherKhachHang_trang_thaiFieldRefInput<$PrismaModel> = FieldRefInputType<$PrismaModel, 'VoucherKhachHang_trang_thai'>
+    
+
+
+/**
+ * Reference to a field of type 'LoaiPhong_trang_thai'
+ */
+export type EnumLoaiPhong_trang_thaiFieldRefInput<$PrismaModel> = FieldRefInputType<$PrismaModel, 'LoaiPhong_trang_thai'>
+    
+
+
+/**
+ * Reference to a field of type 'GiuongKhuVuc_loai_giuong'
+ */
+export type EnumGiuongKhuVuc_loai_giuongFieldRefInput<$PrismaModel> = FieldRefInputType<$PrismaModel, 'GiuongKhuVuc_loai_giuong'>
+    
+
+
+/**
+ * Reference to a field of type 'KhuVucNgu_loai_khu_vuc'
+ */
+export type EnumKhuVucNgu_loai_khu_vucFieldRefInput<$PrismaModel> = FieldRefInputType<$PrismaModel, 'KhuVucNgu_loai_khu_vuc'>
     
 
 
@@ -1191,6 +3082,24 @@ export type GlobalOmitConfig = {
   phong?: Prisma.PhongOmit
   roles?: Prisma.RolesOmit
   viTri?: Prisma.ViTriOmit
+  loaiHinhKinhDoanh?: Prisma.LoaiHinhKinhDoanhOmit
+  thanhToan?: Prisma.ThanhToanOmit
+  dangKyChuPhong?: Prisma.DangKyChuPhongOmit
+  thongBao?: Prisma.ThongBaoOmit
+  hinhAnh?: Prisma.HinhAnhOmit
+  hinhAnhPhong?: Prisma.HinhAnhPhongOmit
+  yeuThich?: Prisma.YeuThichOmit
+  treEmDatPhong?: Prisma.TreEmDatPhongOmit
+  hoanTien?: Prisma.HoanTienOmit
+  hangVip?: Prisma.HangVipOmit
+  lichSuHangVip?: Prisma.LichSuHangVipOmit
+  thanhVienVip?: Prisma.ThanhVienVipOmit
+  voucher?: Prisma.VoucherOmit
+  voucherKhachHang?: Prisma.VoucherKhachHangOmit
+  hinhAnhLoaiPhong?: Prisma.HinhAnhLoaiPhongOmit
+  loaiPhong?: Prisma.LoaiPhongOmit
+  giuongKhuVuc?: Prisma.GiuongKhuVucOmit
+  khuVucNgu?: Prisma.KhuVucNguOmit
 }
 
 /* Types for Logging */

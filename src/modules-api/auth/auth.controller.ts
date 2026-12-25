@@ -1,33 +1,28 @@
-import {
-  Controller,
-  Get,
-  Post,
-  Body,
-  Patch,
-  Param,
-  Delete,
-  Res,
-  Req,
-} from '@nestjs/common';
-import { AuthService } from './auth.service';
-import { LoginDto } from './dto/login-auth.dto';
-import { registerDTO } from './dto/register-auth.dto';
+import { Body, Controller, Post, Req, Res } from '@nestjs/common';
 import type { Request, Response } from 'express';
 import { Public } from 'src/common/decorator/public.decorator';
+import { AuthService } from './auth.service';
+import { LoginDto } from './dto/login-auth.dto';
+import { TokenDto } from './dto/refresh-token.dto';
+import { registerDTO } from './dto/register-auth.dto';
 
 @Controller('auth')
 export class AuthController {
-  constructor(private readonly authService: AuthService) {}
+  constructor(private readonly authService: AuthService) { }
 
-  //đăng kí người dùng
+  private readonly cookieOptions = {
+    httpOnly: true,
+    sameSite: 'lax' as const,
+    secure: process.env.NODE_ENV === 'production',
+    path: '/',
+  };
+
   @Post('register')
   @Public()
-  async register(@Body() body: registerDTO) {
-    const result = await this.authService.register(body);
-    return result;
+  register(@Body() body: registerDTO) {
+    return this.authService.register(body);
   }
 
-  //đăng nhập người dùng
   @Post('login')
   @Public()
   async login(
@@ -35,20 +30,35 @@ export class AuthController {
     @Res({ passthrough: true }) res: Response,
   ) {
     const result = await this.authService.login(body);
-    res.cookie('accessToken', result.accessToken);
-    res.cookie('refreshToken', result.refreshToken);
-    return true;
+    this.setSessionCookies(res, result);
+    return result;
   }
 
   @Post('refresh-token')
   @Public()
   async refreshToken(
+    @Body() body: TokenDto,
     @Req() req: Request,
     @Res({ passthrough: true }) res: Response,
   ) {
-    const result = await this.authService.refreshToken(req);
-    res.cookie('accessToken', result.accessToken);
-    res.cookie('refreshToken', result.refreshToken);
+    const result = await this.authService.refreshToken(body, req);
+    this.setSessionCookies(res, result);
+    return result;
+  }
+
+  @Post('logout')
+  @Public()
+  logout(@Res({ passthrough: true }) res: Response) {
+    res.clearCookie('accessToken', this.cookieOptions);
+    res.clearCookie('refreshToken', this.cookieOptions);
     return true;
+  }
+
+  private setSessionCookies(
+    res: Response,
+    session: { accessToken: string; refreshToken: string },
+  ) {
+    res.cookie('accessToken', session.accessToken, this.cookieOptions);
+    res.cookie('refreshToken', session.refreshToken, this.cookieOptions);
   }
 }

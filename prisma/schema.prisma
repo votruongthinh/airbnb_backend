@@ -21,85 +21,180 @@ model BinhLuan {
   deletedAt          DateTime? @db.Timestamp(0)
   createdAt          DateTime  @default(now()) @db.Timestamp(0)
   updatedAt          DateTime  @default(now()) @db.Timestamp(0)
+  dat_phong_id       Int?      @unique(map: "uq_binhluan_dat_phong")
   Phong              Phong     @relation(fields: [ma_phong], references: [id], onDelete: NoAction, onUpdate: NoAction, map: "BinhLuan_ibfk_1")
   NguoiDung          NguoiDung @relation(fields: [ma_nguoi_binh_luan], references: [id], onDelete: NoAction, onUpdate: NoAction, map: "BinhLuan_ibfk_2")
+  DatPhong           DatPhong? @relation(fields: [dat_phong_id], references: [id], onUpdate: NoAction, map: "fk_binhluan_datphong")
 
   @@index([ma_nguoi_binh_luan], map: "ma_nguoi_binh_luan")
   @@index([ma_phong], map: "ma_phong")
 }
 
 model DatPhong {
-  id             Int                  @id @default(autoincrement())
-  ma_phong       Int
-  ma_nguoi_dat   Int
-  ngay_den       DateTime             @db.Date
-  ngay_di        DateTime             @db.Date
-  so_luong_khach Int
-  trang_thai     DatPhong_trang_thai? @default(pending)
-  deletedBy      Int                  @default(0)
-  isDeleted      Boolean              @default(false)
-  deletedAt      DateTime?            @db.Timestamp(0)
-  createdAt      DateTime             @default(now()) @db.Timestamp(0)
-  updatedAt      DateTime             @default(now()) @db.Timestamp(0)
-  Phong          Phong                @relation(fields: [ma_phong], references: [id], onDelete: NoAction, onUpdate: NoAction, map: "DatPhong_ibfk_1")
-  NguoiDung      NguoiDung            @relation(fields: [ma_nguoi_dat], references: [id], onDelete: NoAction, onUpdate: NoAction, map: "DatPhong_ibfk_2")
+  id                                         Int                 @id @default(autoincrement())
+  ma_phong                                   Int
+  loai_phong_id                              Int?
+  ten_loai_phong_snapshot                    String?             @db.VarChar(150)
+  so_luong_phong_dat                         Int                 @default(1) @db.UnsignedInt
+  ma_nguoi_dat                               Int
+  ngay_den                                   DateTime            @db.DateTime(0)
+  ngay_di                                    DateTime            @db.DateTime(0)
+  so_luong_khach                             Int
+  so_nguoi_lon                               Int                 @default(1) @db.UnsignedTinyInt
+  so_tre_em                                  Int                 @default(0) @db.UnsignedTinyInt
+  so_thu_cung                                Int                 @default(0) @db.UnsignedTinyInt
+  gia_don_vi                                 Decimal?            @db.Decimal(12, 2)
+  tong_tien                                  Decimal?            @db.Decimal(12, 2)
+  tien_phong                                 Decimal             @default(0.00) @db.Decimal(12, 2)
+  phu_thu_tre_em                             Decimal             @default(0.00) @db.Decimal(12, 2)
+  phu_thu_thu_cung                           Decimal             @default(0.00) @db.Decimal(12, 2)
+  tam_tinh                                   Decimal             @default(0.00) @db.Decimal(12, 2)
+  hang_vip_id                                Int?
+  ten_hang_vip_snapshot                      String?             @db.VarChar(100)
+  ty_le_giam_vip                             Decimal             @default(0.00) @db.Decimal(5, 2)
+  tien_giam_vip                              Decimal             @default(0.00) @db.Decimal(12, 2)
+  voucher_id                                 Int?
+  ma_voucher_snapshot                        String?             @db.VarChar(50)
+  tien_giam_voucher                          Decimal             @default(0.00) @db.Decimal(12, 2)
+  tong_giam_gia                              Decimal             @default(0.00) @db.Decimal(12, 2)
+  trang_thai                                 DatPhong_trang_thai @default(pending)
+  het_han_giu_cho                            DateTime?           @db.DateTime(0)
+  ten_nguoi_dat                              String?             @db.VarChar(100)
+  sdt_nguoi_dat                              String?             @db.VarChar(20)
+  email_nguoi_dat                            String?             @db.VarChar(150)
+  yeu_cau_dac_biet                           String?             @db.Text
+  check_in_thuc_te                           DateTime?           @db.DateTime(0)
+  check_out_thuc_te                          DateTime?           @db.DateTime(0)
+  ngay_huy                                   DateTime?           @db.DateTime(0)
+  ly_do_huy                                  String?             @db.VarChar(255)
+  nguoi_huy_id                               Int?
+  deletedBy                                  Int                 @default(0)
+  isDeleted                                  Boolean             @default(false)
+  deletedAt                                  DateTime?           @db.Timestamp(0)
+  createdAt                                  DateTime            @default(now()) @db.Timestamp(0)
+  updatedAt                                  DateTime            @default(now()) @db.Timestamp(0)
+  BinhLuan                                   BinhLuan?
+  Phong                                      Phong               @relation(fields: [ma_phong], references: [id], onDelete: NoAction, onUpdate: NoAction, map: "DatPhong_ibfk_1")
+  NguoiDung                                  NguoiDung           @relation(fields: [ma_nguoi_dat], references: [id], onDelete: NoAction, onUpdate: NoAction, map: "DatPhong_ibfk_2")
+  HangVip                                    HangVip?            @relation(fields: [hang_vip_id], references: [id], onUpdate: NoAction, map: "fk_datphong_hang_vip")
+  LoaiPhong                                  LoaiPhong?          @relation(fields: [loai_phong_id], references: [id], onUpdate: NoAction, map: "fk_datphong_loai_phong")
+  NguoiDung_DatPhong_nguoi_huy_idToNguoiDung NguoiDung?          @relation("DatPhong_nguoi_huy_idToNguoiDung", fields: [nguoi_huy_id], references: [id], onUpdate: NoAction, map: "fk_datphong_nguoi_huy")
+  Voucher                                    Voucher?            @relation(fields: [voucher_id], references: [id], onUpdate: NoAction, map: "fk_datphong_voucher")
+  HoanTien                                   HoanTien?
+  LichSuHangVip                              LichSuHangVip[]
+  ThanhToan                                  ThanhToan[]
+  TreEmDatPhong                              TreEmDatPhong[]
+  VoucherKhachHang                           VoucherKhachHang?
 
   @@index([ma_nguoi_dat], map: "ma_nguoi_dat")
-  @@index([ma_phong], map: "ma_phong")
+  @@index([ma_phong, isDeleted, trang_thai, ngay_den, ngay_di], map: "idx_datphong_availability")
+  @@index([isDeleted, trang_thai, het_han_giu_cho], map: "idx_datphong_cron_expired")
+  @@index([ma_phong, isDeleted, trang_thai, het_han_giu_cho, ngay_den, ngay_di], map: "idx_datphong_hold_lookup")
+  @@index([nguoi_huy_id], map: "idx_datphong_nguoi_huy_id")
+  @@index([hang_vip_id], map: "idx_datphong_hang_vip")
+  @@index([voucher_id], map: "idx_datphong_voucher")
+  @@index([loai_phong_id, isDeleted, trang_thai, ngay_den, ngay_di], map: "idx_datphong_loaiphong_avail")
 }
 
 model NguoiDung {
-  id        Int        @id @default(autoincrement())
-  name      String     @db.VarChar(100)
-  email     String     @unique(map: "email") @db.VarChar(150)
-  pass_word String     @db.VarChar(255)
-  phone     String?    @db.VarChar(20)
-  birth_day DateTime?  @db.Date
-  gender    Boolean?
-  roleId    Int        @default(2)
-  deletedBy Int        @default(0)
-  isDeleted Boolean    @default(false)
-  deletedAt DateTime?  @db.Timestamp(0)
-  createdAt DateTime   @default(now()) @db.Timestamp(0)
-  updatedAt DateTime   @default(now()) @db.Timestamp(0)
-  avatar    String?    @db.VarChar(255)
-  BinhLuan  BinhLuan[]
-  DatPhong  DatPhong[]
-  Roles     Roles      @relation(fields: [roleId], references: [id], onDelete: NoAction, onUpdate: NoAction, map: "NguoiDung_ibfk_1")
+  id                                                         Int                @id @default(autoincrement())
+  name                                                       String             @db.VarChar(100)
+  email                                                      String             @unique(map: "email") @db.VarChar(150)
+  pass_word                                                  String             @db.VarChar(255)
+  phone                                                      String?            @db.VarChar(20)
+  birth_day                                                  DateTime?          @db.Date
+  gender                                                     Boolean?
+  roleId                                                     Int                @default(2)
+  deletedBy                                                  Int                @default(0)
+  isDeleted                                                  Boolean            @default(false)
+  deletedAt                                                  DateTime?          @db.Timestamp(0)
+  createdAt                                                  DateTime           @default(now()) @db.Timestamp(0)
+  updatedAt                                                  DateTime           @default(now()) @db.Timestamp(0)
+  avatar                                                     String?            @db.VarChar(255)
+  BinhLuan                                                   BinhLuan[]
+  DangKyChuPhong                                             DangKyChuPhong[]
+  DatPhong                                                   DatPhong[]
+  DatPhong_DatPhong_nguoi_huy_idToNguoiDung                  DatPhong[]         @relation("DatPhong_nguoi_huy_idToNguoiDung")
+  HoanTien_HoanTien_nguoi_xu_ly_idToNguoiDung                HoanTien[]         @relation("HoanTien_nguoi_xu_ly_idToNguoiDung")
+  HoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDung              HoanTien[]         @relation("HoanTien_ma_nguoi_yeu_cauToNguoiDung")
+  LichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDung  LichSuHangVip[]    @relation("LichSuHangVip_nguoi_thuc_hien_idToNguoiDung")
+  LichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDung       LichSuHangVip[]    @relation("LichSuHangVip_ma_nguoi_dungToNguoiDung")
+  Roles                                                      Roles              @relation(fields: [roleId], references: [id], onDelete: NoAction, onUpdate: NoAction, map: "NguoiDung_ibfk_1")
+  Phong                                                      Phong[]
+  ThanhToan                                                  ThanhToan[]
+  ThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDung     ThanhVienVip[]     @relation("ThanhVienVip_nguoi_cap_nhat_idToNguoiDung")
+  ThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDung         ThanhVienVip?      @relation("ThanhVienVip_ma_nguoi_dungToNguoiDung")
+  ThongBao                                                   ThongBao[]
+  Voucher                                                    Voucher[]
+  VoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDung  VoucherKhachHang[] @relation("VoucherKhachHang_nguoi_cap_idToNguoiDung")
+  VoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDung VoucherKhachHang[] @relation("VoucherKhachHang_ma_nguoi_dungToNguoiDung")
+  YeuThich                                                   YeuThich[]
 
   @@index([roleId], map: "roleId")
 }
 
 model Phong {
-  id        Int        @id @default(autoincrement())
-  ten_phong String     @db.VarChar(255)
-  khach     Int?
-  phong_ngu Int?
-  giuong    Int?
-  phong_tam Int?
-  mo_ta     String?    @db.Text
-  gia_tien  Decimal    @db.Decimal(10, 2)
-  may_giat  Boolean?   @default(false)
-  ban_la    Boolean?   @default(false)
-  ti_vi     Boolean?   @default(false)
-  dieu_hoa  Boolean?   @default(false)
-  wifi      Boolean?   @default(false)
-  bep       Boolean?   @default(false)
-  do_xe     Boolean?   @default(false)
-  ho_boi    Boolean?   @default(false)
-  ban_ui    Boolean?   @default(false)
-  hinh_anh  String?    @db.VarChar(255)
-  vi_tri_Id Int
-  deletedBy Int        @default(0)
-  isDeleted Boolean    @default(false)
-  deletedAt DateTime?  @db.Timestamp(0)
-  createdAt DateTime   @default(now()) @db.Timestamp(0)
-  updatedAt DateTime   @default(now()) @db.Timestamp(0)
-  BinhLuan  BinhLuan[]
-  DatPhong  DatPhong[]
-  ViTri     ViTri      @relation(fields: [vi_tri_Id], references: [id], onDelete: NoAction, onUpdate: NoAction, map: "Phong_ibfk_1")
+  id                  Int               @id @default(autoincrement())
+  ten_phong           String            @db.VarChar(255)
+  khach               Int               @default(1)
+  cho_phep_thu_cung   Boolean           @default(false)
+  so_thu_cung_toi_da  Int               @default(0) @db.UnsignedTinyInt
+  phong_ngu           Int?
+  giuong              Int?
+  phong_tam           Int?
+  mo_ta               String?           @db.Text
+  gia_tien            Decimal           @db.Decimal(10, 2)
+  may_giat            Boolean?          @default(false)
+  ban_la              Boolean?          @default(false)
+  ti_vi               Boolean?          @default(false)
+  dieu_hoa            Boolean?          @default(false)
+  wifi                Boolean?          @default(false)
+  bep                 Boolean?          @default(false)
+  do_xe               Boolean?          @default(false)
+  ho_boi              Boolean?          @default(false)
+  hinh_anh            String?           @db.VarChar(255)
+  vi_tri_Id           Int
+  host_id             Int
+  loai_hinh_id        Int
+  deletedBy           Int               @default(0)
+  isDeleted           Boolean           @default(false)
+  deletedAt           DateTime?         @db.Timestamp(0)
+  createdAt           DateTime          @default(now()) @db.Timestamp(0)
+  updatedAt           DateTime          @default(now()) @db.Timestamp(0)
+  trang_thai          Phong_trang_thai? @default(pending)
+  vi_do               Decimal?          @db.Decimal(10, 8)
+  kinh_do             Decimal?          @db.Decimal(11, 8)
+  dia_chi_chi_tiet    String?           @db.VarChar(255)
+  phu_thu_tre_em      Decimal           @default(0.00) @db.Decimal(12, 2)
+  phu_thu_thu_cung    Decimal           @default(0.00) @db.Decimal(12, 2)
+  dien_tich           Decimal?          @db.Decimal(7, 2)
+  so_tang             Int?              @db.UnsignedTinyInt
+  vi_tri_tang         Int?              @db.SmallInt
+  ho_boi_rieng        Boolean           @default(false)
+  chu_nha_o_cung      Boolean           @default(false)
+  tu_lanh             Boolean           @default(false)
+  dung_cu_nau_an      Boolean           @default(false)
+  bbq                 Boolean           @default(false)
+  khu_vui_choi_tre_em Boolean           @default(false)
+  tien_ich_tre_em     Boolean           @default(false)
+  phong_khach         Boolean           @default(false)
+  phong_an            Boolean           @default(false)
+  ban_cong            Boolean           @default(false)
+  san_vuon            Boolean           @default(false)
+  BinhLuan            BinhLuan[]
+  DatPhong            DatPhong[]
+  HinhAnhPhong        HinhAnhPhong[]
+  KhuVucNgu           KhuVucNgu[]
+  LoaiPhong           LoaiPhong[]
+  NguoiDung           NguoiDung         @relation(fields: [host_id], references: [id], onDelete: NoAction, onUpdate: NoAction, map: "FK_Phong_Host")
+  LoaiHinhKinhDoanh   LoaiHinhKinhDoanh @relation(fields: [loai_hinh_id], references: [id], onDelete: NoAction, onUpdate: NoAction, map: "FK_Phong_LoaiHinh")
+  ViTri               ViTri             @relation(fields: [vi_tri_Id], references: [id], onDelete: NoAction, onUpdate: NoAction, map: "Phong_ibfk_1")
+  Voucher             Voucher[]
+  YeuThich            YeuThich[]
 
   @@index([vi_tri_Id], map: "vi_tri_Id")
+  @@index([host_id], map: "FK_Phong_Host")
+  @@index([loai_hinh_id], map: "FK_Phong_LoaiHinh")
 }
 
 model Roles {
@@ -116,21 +211,549 @@ model Roles {
 }
 
 model ViTri {
-  id         Int       @id @default(autoincrement())
-  ten_vi_tri String    @db.VarChar(255)
-  tinh_thanh String    @db.VarChar(255)
-  quoc_gia   String    @db.VarChar(255)
-  hinh_anh   String?   @db.VarChar(255)
-  deletedBy  Int       @default(0)
-  isDeleted  Boolean   @default(false)
-  deletedAt  DateTime? @db.Timestamp(0)
-  createdAt  DateTime  @default(now()) @db.Timestamp(0)
-  updatedAt  DateTime  @default(now()) @db.Timestamp(0)
-  Phong      Phong[]
+  id                Int       @id @default(autoincrement())
+  ten_vi_tri        String    @db.VarChar(255)
+  tinh_thanh        String    @db.VarChar(255)
+  quoc_gia          String    @db.VarChar(255)
+  hinh_anh          String?   @db.VarChar(255)
+  deletedBy         Int       @default(0)
+  isDeleted         Boolean   @default(false)
+  deletedAt         DateTime? @db.Timestamp(0)
+  createdAt         DateTime  @default(now()) @db.Timestamp(0)
+  updatedAt         DateTime  @default(now()) @db.Timestamp(0)
+  vi_do_trung_tam   Decimal?  @db.Decimal(10, 8)
+  kinh_do_trung_tam Decimal?  @db.Decimal(11, 8)
+  Phong             Phong[]
+  Voucher           Voucher[]
+}
+
+model LoaiHinhKinhDoanh {
+  id                Int       @id @default(autoincrement())
+  ten_loai          String    @db.VarChar(100)
+  ho_tro_loai_phong Boolean   @default(false)
+  deletedBy         Int       @default(0)
+  isDeleted         Boolean   @default(false)
+  deletedAt         DateTime? @db.Timestamp(0)
+  createdAt         DateTime  @default(now()) @db.Timestamp(0)
+  updatedAt         DateTime  @default(now()) @db.Timestamp(0)
+  Phong             Phong[]
+  Voucher           Voucher[]
+}
+
+model ThanhToan {
+  id               Int                   @id @default(autoincrement())
+  dat_phong_id     Int
+  ma_nguoi_dung    Int
+  so_tien          Decimal               @db.Decimal(12, 2)
+  phuong_thuc      ThanhToan_phuong_thuc @default(SIMULATED)
+  order_id         String?               @unique(map: "uq_thanhtoan_order_id") @db.VarChar(100)
+  trans_id         String?               @unique(map: "uq_thanhtoan_trans_id") @db.VarChar(100)
+  trang_thai       ThanhToan_trang_thai  @default(PENDING)
+  ghi_chu          String?               @db.VarChar(255)
+  ma_phan_hoi_cong String?               @db.VarChar(10)
+  du_lieu_cong     Json?
+  paid_at          DateTime?             @db.Timestamp(0)
+  expired_at       DateTime?             @db.Timestamp(0)
+  deletedBy        Int                   @default(0)
+  isDeleted        Boolean               @default(false)
+  deletedAt        DateTime?             @db.Timestamp(0)
+  createdAt        DateTime              @default(now()) @db.Timestamp(0)
+  updatedAt        DateTime              @default(now()) @db.Timestamp(0)
+  HoanTien         HoanTien[]
+  DatPhong         DatPhong              @relation(fields: [dat_phong_id], references: [id], onDelete: NoAction, onUpdate: NoAction, map: "ThanhToan_ibfk_1")
+  NguoiDung        NguoiDung             @relation(fields: [ma_nguoi_dung], references: [id], onDelete: NoAction, onUpdate: NoAction, map: "ThanhToan_ibfk_2")
+
+  @@index([ma_nguoi_dung], map: "ma_nguoi_dung")
+  @@index([dat_phong_id, trang_thai, isDeleted], map: "idx_thanhtoan_booking_status")
+}
+
+model DangKyChuPhong {
+  id            Int                       @id @default(autoincrement())
+  user_id       Int
+  cccd          String?                   @db.VarChar(20)
+  so_dien_thoai String?                   @db.VarChar(20)
+  ly_do_dang_ky String?                   @db.Text
+  trang_thai    DangKyChuPhong_trang_thai @default(pending)
+  ghi_chu_admin String?                   @db.Text
+  createdAt     DateTime                  @default(now()) @db.Timestamp(0)
+  updatedAt     DateTime                  @default(now()) @db.Timestamp(0)
+  deletedBy     Int                       @default(0)
+  isDeleted     Boolean                   @default(false)
+  deletedAt     DateTime?                 @db.Timestamp(0)
+  NguoiDung     NguoiDung                 @relation(fields: [user_id], references: [id], onDelete: NoAction, onUpdate: NoAction, map: "DangKyChuPhong_ibfk_1")
+
+  @@index([user_id], map: "user_id")
+}
+
+model ThongBao {
+  id            Int       @id @default(autoincrement())
+  nguoi_dung_id Int
+  loai          String    @db.VarChar(50)
+  tieu_de       String    @db.VarChar(255)
+  noi_dung      String    @db.Text
+  duong_dan     String?   @db.VarChar(255)
+  da_doc        Boolean   @default(false)
+  da_doc_luc    DateTime? @db.Timestamp(0)
+  createdAt     DateTime  @default(now()) @db.Timestamp(0)
+  updatedAt     DateTime  @default(now()) @db.Timestamp(0)
+  NguoiDung     NguoiDung @relation(fields: [nguoi_dung_id], references: [id], onDelete: NoAction, onUpdate: NoAction, map: "ThongBao_ibfk_1")
+
+  @@index([nguoi_dung_id, da_doc, createdAt], map: "ThongBao_user_read_created_idx")
+}
+
+model HinhAnh {
+  id               Int                @id @default(autoincrement())
+  url_anh          String             @db.VarChar(2048)
+  createdAt        DateTime           @default(now()) @db.Timestamp(0)
+  updatedAt        DateTime           @default(now()) @db.Timestamp(0)
+  HinhAnhLoaiPhong HinhAnhLoaiPhong[]
+  HinhAnhPhong     HinhAnhPhong[]
+}
+
+model HinhAnhPhong {
+  ma_phong        Int
+  ma_hinh_anh     Int
+  la_anh_dai_dien Boolean @default(false)
+  thu_tu          Int     @default(0)
+  Phong           Phong   @relation(fields: [ma_phong], references: [id], onDelete: Cascade, onUpdate: NoAction, map: "HinhAnhPhong_ibfk_1")
+  HinhAnh         HinhAnh @relation(fields: [ma_hinh_anh], references: [id], onDelete: Cascade, onUpdate: NoAction, map: "HinhAnhPhong_ibfk_2")
+
+  @@id([ma_phong, ma_hinh_anh])
+  @@index([ma_hinh_anh], map: "ma_hinh_anh")
+}
+
+model YeuThich {
+  id            Int       @id @default(autoincrement())
+  ma_nguoi_dung Int
+  ma_phong      Int
+  createdAt     DateTime  @default(now()) @db.Timestamp(0)
+  NguoiDung     NguoiDung @relation(fields: [ma_nguoi_dung], references: [id], onDelete: NoAction, onUpdate: NoAction, map: "YeuThich_ibfk_1")
+  Phong         Phong     @relation(fields: [ma_phong], references: [id], onDelete: NoAction, onUpdate: NoAction, map: "YeuThich_ibfk_2")
+
+  @@unique([ma_nguoi_dung, ma_phong], map: "unique_yeu_thich")
+  @@index([ma_phong], map: "idx_yeu_thich_phong")
+}
+
+/// This table contains check constraints and requires additional setup for migrations. Visit https://pris.ly/d/check-constraints for more info.
+model TreEmDatPhong {
+  id           Int       @id @default(autoincrement())
+  dat_phong_id Int
+  tuoi         Int       @db.UnsignedTinyInt
+  isDeleted    Boolean   @default(false)
+  deletedAt    DateTime? @db.Timestamp(0)
+  createdAt    DateTime  @default(now()) @db.Timestamp(0)
+  updatedAt    DateTime  @default(now()) @db.Timestamp(0)
+  DatPhong     DatPhong  @relation(fields: [dat_phong_id], references: [id], onDelete: Cascade, map: "FK_TreEmDatPhong_DatPhong")
+
+  @@index([dat_phong_id], map: "idx_treem_datphong")
+}
+
+model HoanTien {
+  id                                             Int                 @id @default(autoincrement())
+  dat_phong_id                                   Int                 @unique(map: "uq_hoantien_dat_phong")
+  thanh_toan_id                                  Int?
+  ma_nguoi_yeu_cau                               Int
+  so_tien_goc                                    Decimal             @default(0.00) @db.Decimal(12, 2)
+  ty_le_hoan                                     Int                 @db.UnsignedTinyInt
+  so_tien_hoan                                   Decimal             @default(0.00) @db.Decimal(12, 2)
+  trang_thai                                     HoanTien_trang_thai @default(PENDING)
+  ly_do                                          String?             @db.Text
+  nguoi_xu_ly_id                                 Int?
+  processed_at                                   DateTime?           @db.DateTime(0)
+  deletedBy                                      Int                 @default(0)
+  isDeleted                                      Boolean             @default(false)
+  deletedAt                                      DateTime?           @db.Timestamp(0)
+  createdAt                                      DateTime            @default(now()) @db.Timestamp(0)
+  updatedAt                                      DateTime            @default(now()) @db.Timestamp(0)
+  DatPhong                                       DatPhong            @relation(fields: [dat_phong_id], references: [id], onUpdate: NoAction, map: "fk_hoantien_datphong")
+  NguoiDung_HoanTien_nguoi_xu_ly_idToNguoiDung   NguoiDung?          @relation("HoanTien_nguoi_xu_ly_idToNguoiDung", fields: [nguoi_xu_ly_id], references: [id], onUpdate: NoAction, map: "fk_hoantien_nguoi_xu_ly")
+  NguoiDung_HoanTien_ma_nguoi_yeu_cauToNguoiDung NguoiDung           @relation("HoanTien_ma_nguoi_yeu_cauToNguoiDung", fields: [ma_nguoi_yeu_cau], references: [id], onUpdate: NoAction, map: "fk_hoantien_nguoi_yeu_cau")
+  ThanhToan                                      ThanhToan?          @relation(fields: [thanh_toan_id], references: [id], onUpdate: NoAction, map: "fk_hoantien_thanhtoan")
+
+  @@index([nguoi_xu_ly_id], map: "idx_hoantien_nguoi_xu_ly")
+  @@index([ma_nguoi_yeu_cau], map: "idx_hoantien_nguoi_yeu_cau")
+  @@index([thanh_toan_id], map: "idx_hoantien_thanh_toan")
+  @@index([trang_thai], map: "idx_hoantien_trang_thai")
+}
+
+/// This table contains check constraints and requires additional setup for migrations. Visit https://pris.ly/d/check-constraints for more info.
+model HangVip {
+  id                                                   Int                @id @default(autoincrement())
+  ma_hang                                              String             @unique(map: "uq_hangvip_ma") @db.VarChar(30)
+  ten_hang                                             String             @db.VarChar(100)
+  mo_ta                                                String?            @db.Text
+  quyen_loi_mo_ta                                      String?            @db.Text
+  thu_tu_cap                                           Int                @unique(map: "uq_hangvip_thu_tu") @db.UnsignedTinyInt
+  chi_tieu_toi_thieu                                   Decimal            @default(0.00) @db.Decimal(12, 2)
+  so_don_toi_thieu                                     Int                @default(0) @db.UnsignedInt
+  chi_tieu_duy_tri                                     Decimal            @default(0.00) @db.Decimal(12, 2)
+  so_don_duy_tri                                       Int                @default(0) @db.UnsignedInt
+  ty_le_giam_gia                                       Decimal            @default(0.00) @db.Decimal(5, 2)
+  giam_toi_da_moi_don                                  Decimal?           @db.Decimal(12, 2)
+  thoi_han_thang                                       Int?               @default(12) @db.UnsignedSmallInt
+  mau_huy_hieu                                         String?            @db.VarChar(20)
+  trang_thai                                           HangVip_trang_thai @default(ACTIVE)
+  deletedBy                                            Int                @default(0)
+  isDeleted                                            Boolean            @default(false)
+  deletedAt                                            DateTime?          @db.Timestamp(0)
+  createdAt                                            DateTime           @default(now()) @db.Timestamp(0)
+  updatedAt                                            DateTime           @default(now()) @db.Timestamp(0)
+  DatPhong                                             DatPhong[]
+  LichSuHangVip_LichSuHangVip_hang_vip_cu_idToHangVip  LichSuHangVip[]    @relation("LichSuHangVip_hang_vip_cu_idToHangVip")
+  LichSuHangVip_LichSuHangVip_hang_vip_moi_idToHangVip LichSuHangVip[]    @relation("LichSuHangVip_hang_vip_moi_idToHangVip")
+  ThanhVienVip                                         ThanhVienVip[]
+  Voucher                                              Voucher[]
+
+  @@index([isDeleted, trang_thai, thu_tu_cap], map: "idx_hangvip_status")
+}
+
+model LichSuHangVip {
+  id                                                    Int                          @id @default(autoincrement())
+  ma_nguoi_dung                                         Int
+  hang_vip_cu_id                                        Int?
+  hang_vip_moi_id                                       Int?
+  loai_thay_doi                                         LichSuHangVip_loai_thay_doi
+  trang_thai_cu                                         LichSuHangVip_trang_thai_cu?
+  trang_thai_moi                                        LichSuHangVip_trang_thai_moi
+  chi_tieu_tai_thoi_diem                                Decimal                      @default(0.00) @db.Decimal(14, 2)
+  so_don_tai_thoi_diem                                  Int                          @default(0) @db.UnsignedInt
+  dat_phong_id                                          Int?
+  ly_do                                                 String?                      @db.VarChar(255)
+  nguoi_thuc_hien_id                                    Int?
+  createdAt                                             DateTime                     @default(now()) @db.Timestamp(0)
+  NguoiDung_LichSuHangVip_nguoi_thuc_hien_idToNguoiDung NguoiDung?                   @relation("LichSuHangVip_nguoi_thuc_hien_idToNguoiDung", fields: [nguoi_thuc_hien_id], references: [id], onUpdate: NoAction, map: "fk_lshv_actor")
+  DatPhong                                              DatPhong?                    @relation(fields: [dat_phong_id], references: [id], onUpdate: NoAction, map: "fk_lshv_dat_phong")
+  HangVip_LichSuHangVip_hang_vip_cu_idToHangVip         HangVip?                     @relation("LichSuHangVip_hang_vip_cu_idToHangVip", fields: [hang_vip_cu_id], references: [id], onUpdate: NoAction, map: "fk_lshv_hang_cu")
+  HangVip_LichSuHangVip_hang_vip_moi_idToHangVip        HangVip?                     @relation("LichSuHangVip_hang_vip_moi_idToHangVip", fields: [hang_vip_moi_id], references: [id], onUpdate: NoAction, map: "fk_lshv_hang_moi")
+  NguoiDung_LichSuHangVip_ma_nguoi_dungToNguoiDung      NguoiDung                    @relation("LichSuHangVip_ma_nguoi_dungToNguoiDung", fields: [ma_nguoi_dung], references: [id], onUpdate: NoAction, map: "fk_lshv_user")
+
+  @@index([nguoi_thuc_hien_id], map: "idx_lshv_actor")
+  @@index([dat_phong_id], map: "idx_lshv_dat_phong")
+  @@index([hang_vip_cu_id], map: "idx_lshv_hang_cu")
+  @@index([hang_vip_moi_id], map: "idx_lshv_hang_moi")
+  @@index([loai_thay_doi], map: "idx_lshv_loai")
+  @@index([ma_nguoi_dung, createdAt], map: "idx_lshv_user_created")
+}
+
+model ThanhVienVip {
+  id                                                  Int                     @id @default(autoincrement())
+  ma_nguoi_dung                                       Int                     @unique(map: "uq_thanhvienvip_user")
+  hang_vip_id                                         Int
+  tong_chi_tieu_xet_hang                              Decimal                 @default(0.00) @db.Decimal(14, 2)
+  tong_chi_tieu_tich_luy                              Decimal                 @default(0.00) @db.Decimal(14, 2)
+  tong_don_hoan_thanh                                 Int                     @default(0) @db.UnsignedInt
+  ngay_dat_hang                                       DateTime                @default(now()) @db.DateTime(0)
+  ngay_het_han                                        DateTime?               @db.DateTime(0)
+  trang_thai                                          ThanhVienVip_trang_thai @default(ACTIVE)
+  ghi_chu                                             String?                 @db.VarChar(255)
+  nguoi_cap_nhat_id                                   Int?
+  createdAt                                           DateTime                @default(now()) @db.Timestamp(0)
+  updatedAt                                           DateTime                @default(now()) @db.Timestamp(0)
+  HangVip                                             HangVip                 @relation(fields: [hang_vip_id], references: [id], onUpdate: NoAction, map: "fk_thanhvienvip_hang")
+  NguoiDung_ThanhVienVip_nguoi_cap_nhat_idToNguoiDung NguoiDung?              @relation("ThanhVienVip_nguoi_cap_nhat_idToNguoiDung", fields: [nguoi_cap_nhat_id], references: [id], onUpdate: NoAction, map: "fk_thanhvienvip_updater")
+  NguoiDung_ThanhVienVip_ma_nguoi_dungToNguoiDung     NguoiDung               @relation("ThanhVienVip_ma_nguoi_dungToNguoiDung", fields: [ma_nguoi_dung], references: [id], onUpdate: NoAction, map: "fk_thanhvienvip_user")
+
+  @@index([trang_thai, ngay_het_han], map: "idx_thanhvienvip_expiry")
+  @@index([hang_vip_id], map: "idx_thanhvienvip_hang")
+  @@index([nguoi_cap_nhat_id], map: "idx_thanhvienvip_updater")
+}
+
+/// This table contains check constraints and requires additional setup for migrations. Visit https://pris.ly/d/check-constraints for more info.
+model Voucher {
+  id                        Int                       @id @default(autoincrement())
+  ma_voucher                String                    @unique(map: "uq_voucher_ma") @db.VarChar(50)
+  ten_voucher               String                    @db.VarChar(150)
+  mo_ta                     String?                   @db.Text
+  loai_giam_gia             Voucher_loai_giam_gia
+  gia_tri_giam              Decimal                   @db.Decimal(12, 2)
+  giam_toi_da               Decimal?                  @db.Decimal(12, 2)
+  don_toi_thieu             Decimal                   @default(0.00) @db.Decimal(12, 2)
+  so_luong_phat_hanh        Int?                      @db.UnsignedInt
+  so_luong_da_dung          Int                       @default(0) @db.UnsignedInt
+  gioi_han_moi_khach        Int                       @default(1) @db.UnsignedInt
+  kieu_phan_phoi            Voucher_kieu_phan_phoi    @default(PUBLIC)
+  doi_tuong_ap_dung         Voucher_doi_tuong_ap_dung @default(ALL_USERS)
+  hang_vip_toi_thieu_id     Int?
+  pham_vi_ap_dung           Voucher_pham_vi_ap_dung   @default(ALL)
+  ma_phong                  Int?
+  loai_hinh_id              Int?
+  vi_tri_id                 Int?
+  cho_phep_dung_chung_vip   Boolean                   @default(true)
+  ngay_bat_dau              DateTime                  @db.DateTime(0)
+  ngay_ket_thuc             DateTime                  @db.DateTime(0)
+  so_ngay_hieu_luc_sau_nhan Int?                      @db.UnsignedSmallInt
+  trang_thai                Voucher_trang_thai        @default(DRAFT)
+  nguoi_tao_id              Int?
+  deletedBy                 Int                       @default(0)
+  isDeleted                 Boolean                   @default(false)
+  deletedAt                 DateTime?                 @db.Timestamp(0)
+  createdAt                 DateTime                  @default(now()) @db.Timestamp(0)
+  updatedAt                 DateTime                  @default(now()) @db.Timestamp(0)
+  DatPhong                  DatPhong[]
+  NguoiDung                 NguoiDung?                @relation(fields: [nguoi_tao_id], references: [id], onUpdate: NoAction, map: "fk_voucher_creator")
+  HangVip                   HangVip?                  @relation(fields: [hang_vip_toi_thieu_id], references: [id], onUpdate: NoAction, map: "fk_voucher_hang_vip")
+  LoaiHinhKinhDoanh         LoaiHinhKinhDoanh?        @relation(fields: [loai_hinh_id], references: [id], onUpdate: NoAction, map: "fk_voucher_loai_hinh")
+  Phong                     Phong?                    @relation(fields: [ma_phong], references: [id], onUpdate: NoAction, map: "fk_voucher_phong")
+  ViTri                     ViTri?                    @relation(fields: [vi_tri_id], references: [id], onUpdate: NoAction, map: "fk_voucher_vi_tri")
+  VoucherKhachHang          VoucherKhachHang[]
+
+  @@index([isDeleted, trang_thai, kieu_phan_phoi, ngay_bat_dau, ngay_ket_thuc], map: "idx_voucher_active")
+  @@index([loai_hinh_id], map: "idx_voucher_btype")
+  @@index([nguoi_tao_id], map: "idx_voucher_creator")
+  @@index([vi_tri_id], map: "idx_voucher_loc")
+  @@index([ma_phong], map: "idx_voucher_room")
+  @@index([hang_vip_toi_thieu_id], map: "idx_voucher_vip")
+}
+
+/// This table contains check constraints and requires additional setup for migrations. Visit https://pris.ly/d/check-constraints for more info.
+model VoucherKhachHang {
+  id                                                  Int                         @id @default(autoincrement())
+  voucher_id                                          Int
+  ma_nguoi_dung                                       Int
+  nguon_nhan                                          VoucherKhachHang_nguon_nhan @default(CLAIM)
+  ma_dot_cap                                          String?                     @db.VarChar(64)
+  trang_thai                                          VoucherKhachHang_trang_thai @default(AVAILABLE)
+  ngay_nhan                                           DateTime                    @default(now()) @db.DateTime(0)
+  ngay_het_han                                        DateTime                    @db.DateTime(0)
+  ngay_su_dung                                        DateTime?                   @db.DateTime(0)
+  dat_phong_id                                        Int?                        @unique(map: "uq_vkh_dat_phong")
+  so_tien_giam_thuc_te                                Decimal                     @default(0.00) @db.Decimal(12, 2)
+  nguoi_cap_id                                        Int?
+  ly_do_hoan_huy                                      String?                     @db.VarChar(255)
+  createdAt                                           DateTime                    @default(now()) @db.Timestamp(0)
+  updatedAt                                           DateTime                    @default(now()) @db.Timestamp(0)
+  DatPhong                                            DatPhong?                   @relation(fields: [dat_phong_id], references: [id], onUpdate: NoAction, map: "fk_vkh_dat_phong")
+  NguoiDung_VoucherKhachHang_nguoi_cap_idToNguoiDung  NguoiDung?                  @relation("VoucherKhachHang_nguoi_cap_idToNguoiDung", fields: [nguoi_cap_id], references: [id], onUpdate: NoAction, map: "fk_vkh_granter")
+  NguoiDung_VoucherKhachHang_ma_nguoi_dungToNguoiDung NguoiDung                   @relation("VoucherKhachHang_ma_nguoi_dungToNguoiDung", fields: [ma_nguoi_dung], references: [id], onUpdate: NoAction, map: "fk_vkh_user")
+  Voucher                                             Voucher                     @relation(fields: [voucher_id], references: [id], onUpdate: NoAction, map: "fk_vkh_voucher")
+
+  @@unique([ma_nguoi_dung, voucher_id, ma_dot_cap], map: "uq_vkh_user_voucher_batch")
+  @@index([trang_thai, ngay_het_han], map: "idx_vkh_expiry")
+  @@index([nguoi_cap_id], map: "idx_vkh_granter")
+  @@index([ma_nguoi_dung, trang_thai, ngay_het_han], map: "idx_vkh_user_status")
+  @@index([voucher_id, ma_nguoi_dung, trang_thai], map: "idx_vkh_voucher_user")
+}
+
+model HinhAnhLoaiPhong {
+  ma_loai_phong   Int
+  ma_hinh_anh     Int
+  la_anh_dai_dien Boolean   @default(false)
+  thu_tu          Int       @default(0)
+  HinhAnh         HinhAnh   @relation(fields: [ma_hinh_anh], references: [id], onDelete: Cascade, onUpdate: NoAction, map: "fk_halp_hinh_anh")
+  LoaiPhong       LoaiPhong @relation(fields: [ma_loai_phong], references: [id], onDelete: Cascade, onUpdate: NoAction, map: "fk_halp_loai_phong")
+
+  @@id([ma_loai_phong, ma_hinh_anh])
+  @@index([ma_hinh_anh], map: "idx_halp_hinh_anh")
+}
+
+/// This table contains check constraints and requires additional setup for migrations. Visit https://pris.ly/d/check-constraints for more info.
+model LoaiPhong {
+  id                 Int                  @id @default(autoincrement())
+  ma_phong           Int
+  ten_loai_phong     String               @db.VarChar(150)
+  mo_ta              String?              @db.Text
+  dien_tich          Decimal?             @db.Decimal(6, 2)
+  loai_giuong        String?              @db.VarChar(100)
+  so_giuong          Int                  @default(1) @db.UnsignedTinyInt
+  so_khach_toi_da    Int                  @default(2) @db.UnsignedTinyInt
+  so_luong_phong     Int                  @default(1) @db.UnsignedInt
+  gia_tien           Decimal              @db.Decimal(12, 2)
+  phu_thu_tre_em     Decimal              @default(0.00) @db.Decimal(12, 2)
+  phu_thu_thu_cung   Decimal              @default(0.00) @db.Decimal(12, 2)
+  cho_phep_thu_cung  Boolean              @default(false)
+  so_thu_cung_toi_da Int                  @default(0) @db.UnsignedTinyInt
+  huong_nhin         String?              @db.VarChar(80)
+  co_bua_sang        Boolean              @default(false)
+  co_ban_cong        Boolean              @default(false)
+  co_bon_tam         Boolean              @default(false)
+  hinh_anh           String?              @db.VarChar(2048)
+  trang_thai         LoaiPhong_trang_thai @default(ACTIVE)
+  thu_tu             Int                  @default(0) @db.UnsignedInt
+  deletedBy          Int                  @default(0)
+  isDeleted          Boolean              @default(false)
+  deletedAt          DateTime?            @db.Timestamp(0)
+  createdAt          DateTime             @default(now()) @db.Timestamp(0)
+  updatedAt          DateTime             @default(now()) @db.Timestamp(0)
+  phong_tam_rieng    Boolean              @default(true)
+  DatPhong           DatPhong[]
+  HinhAnhLoaiPhong   HinhAnhLoaiPhong[]
+  Phong              Phong                @relation(fields: [ma_phong], references: [id], onDelete: Cascade, onUpdate: NoAction, map: "fk_loaiphong_phong")
+
+  @@index([ma_phong, isDeleted, trang_thai, thu_tu], map: "idx_loaiphong_phong_status")
+  @@index([ma_phong, isDeleted, trang_thai, gia_tien], map: "idx_loaiphong_price")
+}
+
+/// This table contains check constraints and requires additional setup for migrations. Visit https://pris.ly/d/check-constraints for more info.
+model GiuongKhuVuc {
+  id          Int                      @id @default(autoincrement())
+  ma_khu_vuc  Int
+  loai_giuong GiuongKhuVuc_loai_giuong
+  so_luong    Int                      @default(1) @db.UnsignedTinyInt
+  KhuVucNgu   KhuVucNgu                @relation(fields: [ma_khu_vuc], references: [id], onDelete: Cascade, onUpdate: NoAction, map: "fk_gkv_khu_vuc")
+
+  @@index([ma_khu_vuc], map: "fk_gkv_khu_vuc")
+}
+
+model KhuVucNgu {
+  id                 Int                    @id @default(autoincrement())
+  ma_phong           Int
+  ten_khu_vuc        String                 @db.VarChar(100)
+  loai_khu_vuc       KhuVucNgu_loai_khu_vuc @default(PHONG_NGU)
+  co_phong_tam_rieng Boolean                @default(false)
+  thu_tu             Int                    @default(0) @db.UnsignedInt
+  createdAt          DateTime               @default(now()) @db.Timestamp(0)
+  updatedAt          DateTime               @default(now()) @db.Timestamp(0)
+  GiuongKhuVuc       GiuongKhuVuc[]
+  Phong              Phong                  @relation(fields: [ma_phong], references: [id], onDelete: Cascade, onUpdate: NoAction, map: "fk_kvn_phong")
+
+  @@index([ma_phong, thu_tu], map: "idx_kvn_phong")
+}
+
+enum Phong_trang_thai {
+  pending
+  approved
+  rejected
+}
+
+enum DangKyChuPhong_trang_thai {
+  pending
+  approved
+  rejected
+  revoked
+}
+
+enum ThanhToan_trang_thai {
+  PENDING
+  PAID
+  FAILED
+  CANCELLED
+}
+
+enum HoanTien_trang_thai {
+  PENDING
+  COMPLETED
+  REJECTED
 }
 
 enum DatPhong_trang_thai {
   pending
   confirmed
+  checked_in
+  completed
+  expired
   cancelled
+  no_show
+}
+
+enum VoucherKhachHang_nguon_nhan {
+  CLAIM
+  ADMIN_GRANT
+  VIP_UPGRADE
+  BIRTHDAY
+  CAMPAIGN
+}
+
+enum LichSuHangVip_loai_thay_doi {
+  INIT
+  UPGRADE
+  DOWNGRADE
+  RENEW
+  SUSPEND
+  RESTORE
+  MANUAL_ADJUST
+}
+
+enum Voucher_loai_giam_gia {
+  PERCENT
+  FIXED_AMOUNT
+}
+
+enum LichSuHangVip_trang_thai_cu {
+  ACTIVE
+  SUSPENDED
+  EXPIRED
+}
+
+enum VoucherKhachHang_trang_thai {
+  AVAILABLE
+  RESERVED
+  USED
+  EXPIRED
+  REVOKED
+}
+
+enum LichSuHangVip_trang_thai_moi {
+  ACTIVE
+  SUSPENDED
+  EXPIRED
+}
+
+enum ThanhVienVip_trang_thai {
+  ACTIVE
+  SUSPENDED
+  EXPIRED
+}
+
+enum Voucher_kieu_phan_phoi {
+  PUBLIC
+  PRIVATE
+  AUTO_VIP
+  BIRTHDAY
+  CAMPAIGN
+}
+
+enum Voucher_doi_tuong_ap_dung {
+  ALL_USERS
+  VIP_ONLY
+  SPECIFIC_USERS
+}
+
+enum HangVip_trang_thai {
+  ACTIVE
+  INACTIVE
+}
+
+enum Voucher_pham_vi_ap_dung {
+  ALL
+  ROOM
+  BUSINESS_TYPE
+  LOCATION
+}
+
+enum Voucher_trang_thai {
+  DRAFT
+  ACTIVE
+  PAUSED
+  EXPIRED
+}
+
+enum LoaiPhong_trang_thai {
+  ACTIVE
+  INACTIVE
+}
+
+enum GiuongKhuVuc_loai_giuong {
+  SINGLE
+  DOUBLE
+  QUEEN
+  KING
+  SUPER_KING
+  SOFA_BED
+  BUNK_BED
+  EXTRA_BED
+}
+
+enum KhuVucNgu_loai_khu_vuc {
+  PHONG_NGU
+  PHONG_KHACH
+  KHAC
+}
+
+enum ThanhToan_phuong_thuc {
+  SIMULATED
+  MOCK_WALLET
+  MOCK_BANK
+  MOCK_CARD
+  SEPAY_VA
+  VNPAY
 }

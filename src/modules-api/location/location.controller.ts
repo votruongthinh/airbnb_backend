@@ -18,8 +18,10 @@ import { LocationDto } from './dto/location.dto';
 import { UpdateLocationDto } from './dto/update-location.dto';
 import { QueryLocationDto } from './dto/query-location.dto';
 import { multerImageOptions } from 'src/common/multer/cloud.config';
-//import { User } from 'src/common/decorator/user.decorator';
+import { User } from 'src/common/decorator/user.decorator';
+import type { AuthUser } from 'src/common/types/auth-user.type';
 import { Roles } from 'src/common/decorator/role.decorator';
+import { Public } from 'src/common/decorator/public.decorator';
 
 @Controller('locations')
 export class LocationController {
@@ -37,12 +39,14 @@ export class LocationController {
   }
 
   @Get()
+  @Public()
   findAllLocation(@Query() query: QueryLocationDto) {
     const result = this.locationService.findAllLocation(query);
     return result;
   }
 
   @Get(':id')
+  @Public()
   findByIdLocation(@Param('id', ParseIntPipe) id: number) {
     const result = this.locationService.findByIdLocation(id);
     return result;
@@ -76,8 +80,11 @@ export class LocationController {
 
   @Delete(':id')
   @Roles(1)
-  deleteLocation(@Param('id', ParseIntPipe) id: number) {
-    const result = this.locationService.deleteLocation(id);
+  deleteLocation(
+    @Param('id', ParseIntPipe) id: number,
+    @User() user: AuthUser,
+  ) {
+    const result = this.locationService.deleteLocation(id, user.userId);
     return result;
   }
 }

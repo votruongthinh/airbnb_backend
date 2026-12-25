@@ -1,5 +1,5 @@
 import { Transform, Type } from 'class-transformer';
-import { IsNumber, IsObject, IsOptional, IsString } from 'class-validator';
+import { IsIn, IsNumber, IsObject, IsOptional, IsString } from 'class-validator';
 
 export class QueryLocationDto {
   @IsOptional()
@@ -14,6 +14,10 @@ export class QueryLocationDto {
 
   @IsOptional()
   @IsString()
+  q?: string;
+
+  @IsOptional()
+  @IsString()
   ten_vi_tri?: string;
 
   @IsOptional()
@@ -23,6 +27,10 @@ export class QueryLocationDto {
   @IsOptional()
   @IsString()
   quoc_gia?: string;
+
+  @IsOptional()
+  @IsIn(['latest', 'popular'])
+  sort?: 'latest' | 'popular';
 
   @IsOptional()
   @Transform(({ value }) => {

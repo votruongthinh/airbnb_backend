@@ -9,10 +9,213 @@
 * 🟢 You can import this file directly.
 */
 
+export const Phong_trang_thai = {
+  pending: 'pending',
+  approved: 'approved',
+  rejected: 'rejected'
+} as const
+
+export type Phong_trang_thai = (typeof Phong_trang_thai)[keyof typeof Phong_trang_thai]
+
+
+export const DangKyChuPhong_trang_thai = {
+  pending: 'pending',
+  approved: 'approved',
+  rejected: 'rejected',
+  revoked: 'revoked'
+} as const
+
+export type DangKyChuPhong_trang_thai = (typeof DangKyChuPhong_trang_thai)[keyof typeof DangKyChuPhong_trang_thai]
+
+
+export const ThanhToan_trang_thai = {
+  PENDING: 'PENDING',
+  PAID: 'PAID',
+  FAILED: 'FAILED',
+  CANCELLED: 'CANCELLED'
+} as const
+
+export type ThanhToan_trang_thai = (typeof ThanhToan_trang_thai)[keyof typeof ThanhToan_trang_thai]
+
+
+export const HoanTien_trang_thai = {
+  PENDING: 'PENDING',
+  COMPLETED: 'COMPLETED',
+  REJECTED: 'REJECTED'
+} as const
+
+export type HoanTien_trang_thai = (typeof HoanTien_trang_thai)[keyof typeof HoanTien_trang_thai]
+
+
 export const DatPhong_trang_thai = {
   pending: 'pending',
   confirmed: 'confirmed',
-  cancelled: 'cancelled'
+  checked_in: 'checked_in',
+  completed: 'completed',
+  expired: 'expired',
+  cancelled: 'cancelled',
+  no_show: 'no_show'
 } as const
 
 export type DatPhong_trang_thai = (typeof DatPhong_trang_thai)[keyof typeof DatPhong_trang_thai]
+
+
+export const VoucherKhachHang_nguon_nhan = {
+  CLAIM: 'CLAIM',
+  ADMIN_GRANT: 'ADMIN_GRANT',
+  VIP_UPGRADE: 'VIP_UPGRADE',
+  BIRTHDAY: 'BIRTHDAY',
+  CAMPAIGN: 'CAMPAIGN'
+} as const
+
+export type VoucherKhachHang_nguon_nhan = (typeof VoucherKhachHang_nguon_nhan)[keyof typeof VoucherKhachHang_nguon_nhan]
+
+
+export const LichSuHangVip_loai_thay_doi = {
+  INIT: 'INIT',
+  UPGRADE: 'UPGRADE',
+  DOWNGRADE: 'DOWNGRADE',
+  RENEW: 'RENEW',
+  SUSPEND: 'SUSPEND',
+  RESTORE: 'RESTORE',
+  MANUAL_ADJUST: 'MANUAL_ADJUST'
+} as const
+
+export type LichSuHangVip_loai_thay_doi = (typeof LichSuHangVip_loai_thay_doi)[keyof typeof LichSuHangVip_loai_thay_doi]
+
+
+export const Voucher_loai_giam_gia = {
+  PERCENT: 'PERCENT',
+  FIXED_AMOUNT: 'FIXED_AMOUNT'
+} as const
+
+export type Voucher_loai_giam_gia = (typeof Voucher_loai_giam_gia)[keyof typeof Voucher_loai_giam_gia]
+
+
+export const LichSuHangVip_trang_thai_cu = {
+  ACTIVE: 'ACTIVE',
+  SUSPENDED: 'SUSPENDED',
+  EXPIRED: 'EXPIRED'
+} as const
+
+export type LichSuHangVip_trang_thai_cu = (typeof LichSuHangVip_trang_thai_cu)[keyof typeof LichSuHangVip_trang_thai_cu]
+
+
+export const VoucherKhachHang_trang_thai = {
+  AVAILABLE: 'AVAILABLE',
+  RESERVED: 'RESERVED',
+  USED: 'USED',
+  EXPIRED: 'EXPIRED',
+  REVOKED: 'REVOKED'
+} as const
+
+export type VoucherKhachHang_trang_thai = (typeof VoucherKhachHang_trang_thai)[keyof typeof VoucherKhachHang_trang_thai]
+
+
+export const LichSuHangVip_trang_thai_moi = {
+  ACTIVE: 'ACTIVE',
+  SUSPENDED: 'SUSPENDED',
+  EXPIRED: 'EXPIRED'
+} as const
+
+export type LichSuHangVip_trang_thai_moi = (typeof LichSuHangVip_trang_thai_moi)[keyof typeof LichSuHangVip_trang_thai_moi]
+
+
+export const ThanhVienVip_trang_thai = {
+  ACTIVE: 'ACTIVE',
+  SUSPENDED: 'SUSPENDED',
+  EXPIRED: 'EXPIRED'
+} as const
+
+export type ThanhVienVip_trang_thai = (typeof ThanhVienVip_trang_thai)[keyof typeof ThanhVienVip_trang_thai]
+
+
+export const Voucher_kieu_phan_phoi = {
+  PUBLIC: 'PUBLIC',
+  PRIVATE: 'PRIVATE',
+  AUTO_VIP: 'AUTO_VIP',
+  BIRTHDAY: 'BIRTHDAY',
+  CAMPAIGN: 'CAMPAIGN'
+} as const
+
+export type Voucher_kieu_phan_phoi = (typeof Voucher_kieu_phan_phoi)[keyof typeof Voucher_kieu_phan_phoi]
+
+
+export const Voucher_doi_tuong_ap_dung = {
+  ALL_USERS: 'ALL_USERS',
+  VIP_ONLY: 'VIP_ONLY',
+  SPECIFIC_USERS: 'SPECIFIC_USERS'
+} as const
+
+export type Voucher_doi_tuong_ap_dung = (typeof Voucher_doi_tuong_ap_dung)[keyof typeof Voucher_doi_tuong_ap_dung]
+
+
+export const HangVip_trang_thai = {
+  ACTIVE: 'ACTIVE',
+  INACTIVE: 'INACTIVE'
+} as const
+
+export type HangVip_trang_thai = (typeof HangVip_trang_thai)[keyof typeof HangVip_trang_thai]
+
+
+export const Voucher_pham_vi_ap_dung = {
+  ALL: 'ALL',
+  ROOM: 'ROOM',
+  BUSINESS_TYPE: 'BUSINESS_TYPE',
+  LOCATION: 'LOCATION'
+} as const
+
+export type Voucher_pham_vi_ap_dung = (typeof Voucher_pham_vi_ap_dung)[keyof typeof Voucher_pham_vi_ap_dung]
+
+
+export const Voucher_trang_thai = {
+  DRAFT: 'DRAFT',
+  ACTIVE: 'ACTIVE',
+  PAUSED: 'PAUSED',
+  EXPIRED: 'EXPIRED'
+} as const
+
+export type Voucher_trang_thai = (typeof Voucher_trang_thai)[keyof typeof Voucher_trang_thai]
+
+
+export const LoaiPhong_trang_thai = {
+  ACTIVE: 'ACTIVE',
+  INACTIVE: 'INACTIVE'
+} as const
+
+export type LoaiPhong_trang_thai = (typeof LoaiPhong_trang_thai)[keyof typeof LoaiPhong_trang_thai]
+
+
+export const GiuongKhuVuc_loai_giuong = {
+  SINGLE: 'SINGLE',
+  DOUBLE: 'DOUBLE',
+  QUEEN: 'QUEEN',
+  KING: 'KING',
+  SUPER_KING: 'SUPER_KING',
+  SOFA_BED: 'SOFA_BED',
+  BUNK_BED: 'BUNK_BED',
+  EXTRA_BED: 'EXTRA_BED'
+} as const
+
+export type GiuongKhuVuc_loai_giuong = (typeof GiuongKhuVuc_loai_giuong)[keyof typeof GiuongKhuVuc_loai_giuong]
+
+
+export const KhuVucNgu_loai_khu_vuc = {
+  PHONG_NGU: 'PHONG_NGU',
+  PHONG_KHACH: 'PHONG_KHACH',
+  KHAC: 'KHAC'
+} as const
+
+export type KhuVucNgu_loai_khu_vuc = (typeof KhuVucNgu_loai_khu_vuc)[keyof typeof KhuVucNgu_loai_khu_vuc]
+
+
+export const ThanhToan_phuong_thuc = {
+  SIMULATED: 'SIMULATED',
+  MOCK_WALLET: 'MOCK_WALLET',
+  MOCK_BANK: 'MOCK_BANK',
+  MOCK_CARD: 'MOCK_CARD',
+  SEPAY_VA: 'SEPAY_VA',
+  VNPAY: 'VNPAY'
+} as const
+
+export type ThanhToan_phuong_thuc = (typeof ThanhToan_phuong_thuc)[keyof typeof ThanhToan_phuong_thuc]

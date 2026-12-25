@@ -297,8 +297,23 @@ export type NguoiDungWhereInput = {
   updatedAt?: Prisma.DateTimeFilter<"NguoiDung"> | Date | string
   avatar?: Prisma.StringNullableFilter<"NguoiDung"> | string | null
   BinhLuan?: Prisma.BinhLuanListRelationFilter
+  DangKyChuPhong?: Prisma.DangKyChuPhongListRelationFilter
   DatPhong?: Prisma.DatPhongListRelationFilter
+  DatPhong_DatPhong_nguoi_huy_idToNguoiDung?: Prisma.DatPhongListRelationFilter
+  HoanTien_HoanTien_nguoi_xu_ly_idToNguoiDung?: Prisma.HoanTienListRelationFilter
+  HoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDung?: Prisma.HoanTienListRelationFilter
+  LichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDung?: Prisma.LichSuHangVipListRelationFilter
+  LichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDung?: Prisma.LichSuHangVipListRelationFilter
   Roles?: Prisma.XOR<Prisma.RolesScalarRelationFilter, Prisma.RolesWhereInput>
+  Phong?: Prisma.PhongListRelationFilter
+  ThanhToan?: Prisma.ThanhToanListRelationFilter
+  ThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDung?: Prisma.ThanhVienVipListRelationFilter
+  ThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDung?: Prisma.XOR<Prisma.ThanhVienVipNullableScalarRelationFilter, Prisma.ThanhVienVipWhereInput> | null
+  ThongBao?: Prisma.ThongBaoListRelationFilter
+  Voucher?: Prisma.VoucherListRelationFilter
+  VoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDung?: Prisma.VoucherKhachHangListRelationFilter
+  VoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDung?: Prisma.VoucherKhachHangListRelationFilter
+  YeuThich?: Prisma.YeuThichListRelationFilter
 }
 
 export type NguoiDungOrderByWithRelationInput = {
@@ -317,8 +332,23 @@ export type NguoiDungOrderByWithRelationInput = {
   updatedAt?: Prisma.SortOrder
   avatar?: Prisma.SortOrderInput | Prisma.SortOrder
   BinhLuan?: Prisma.BinhLuanOrderByRelationAggregateInput
+  DangKyChuPhong?: Prisma.DangKyChuPhongOrderByRelationAggregateInput
   DatPhong?: Prisma.DatPhongOrderByRelationAggregateInput
+  DatPhong_DatPhong_nguoi_huy_idToNguoiDung?: Prisma.DatPhongOrderByRelationAggregateInput
+  HoanTien_HoanTien_nguoi_xu_ly_idToNguoiDung?: Prisma.HoanTienOrderByRelationAggregateInput
+  HoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDung?: Prisma.HoanTienOrderByRelationAggregateInput
+  LichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDung?: Prisma.LichSuHangVipOrderByRelationAggregateInput
+  LichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDung?: Prisma.LichSuHangVipOrderByRelationAggregateInput
   Roles?: Prisma.RolesOrderByWithRelationInput
+  Phong?: Prisma.PhongOrderByRelationAggregateInput
+  ThanhToan?: Prisma.ThanhToanOrderByRelationAggregateInput
+  ThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDung?: Prisma.ThanhVienVipOrderByRelationAggregateInput
+  ThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDung?: Prisma.ThanhVienVipOrderByWithRelationInput
+  ThongBao?: Prisma.ThongBaoOrderByRelationAggregateInput
+  Voucher?: Prisma.VoucherOrderByRelationAggregateInput
+  VoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDung?: Prisma.VoucherKhachHangOrderByRelationAggregateInput
+  VoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDung?: Prisma.VoucherKhachHangOrderByRelationAggregateInput
+  YeuThich?: Prisma.YeuThichOrderByRelationAggregateInput
   _relevance?: Prisma.NguoiDungOrderByRelevanceInput
 }
 
@@ -341,8 +371,23 @@ export type NguoiDungWhereUniqueInput = Prisma.AtLeast<{
   updatedAt?: Prisma.DateTimeFilter<"NguoiDung"> | Date | string
   avatar?: Prisma.StringNullableFilter<"NguoiDung"> | string | null
   BinhLuan?: Prisma.BinhLuanListRelationFilter
+  DangKyChuPhong?: Prisma.DangKyChuPhongListRelationFilter
   DatPhong?: Prisma.DatPhongListRelationFilter
+  DatPhong_DatPhong_nguoi_huy_idToNguoiDung?: Prisma.DatPhongListRelationFilter
+  HoanTien_HoanTien_nguoi_xu_ly_idToNguoiDung?: Prisma.HoanTienListRelationFilter
+  HoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDung?: Prisma.HoanTienListRelationFilter
+  LichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDung?: Prisma.LichSuHangVipListRelationFilter
+  LichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDung?: Prisma.LichSuHangVipListRelationFilter
   Roles?: Prisma.XOR<Prisma.RolesScalarRelationFilter, Prisma.RolesWhereInput>
+  Phong?: Prisma.PhongListRelationFilter
+  ThanhToan?: Prisma.ThanhToanListRelationFilter
+  ThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDung?: Prisma.ThanhVienVipListRelationFilter
+  ThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDung?: Prisma.XOR<Prisma.ThanhVienVipNullableScalarRelationFilter, Prisma.ThanhVienVipWhereInput> | null
+  ThongBao?: Prisma.ThongBaoListRelationFilter
+  Voucher?: Prisma.VoucherListRelationFilter
+  VoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDung?: Prisma.VoucherKhachHangListRelationFilter
+  VoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDung?: Prisma.VoucherKhachHangListRelationFilter
+  YeuThich?: Prisma.YeuThichListRelationFilter
 }, "id" | "email">
 
 export type NguoiDungOrderByWithAggregationInput = {
@@ -401,8 +446,23 @@ export type NguoiDungCreateInput = {
   updatedAt?: Date | string
   avatar?: string | null
   BinhLuan?: Prisma.BinhLuanCreateNestedManyWithoutNguoiDungInput
+  DangKyChuPhong?: Prisma.DangKyChuPhongCreateNestedManyWithoutNguoiDungInput
   DatPhong?: Prisma.DatPhongCreateNestedManyWithoutNguoiDungInput
+  DatPhong_DatPhong_nguoi_huy_idToNguoiDung?: Prisma.DatPhongCreateNestedManyWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungInput
+  HoanTien_HoanTien_nguoi_xu_ly_idToNguoiDung?: Prisma.HoanTienCreateNestedManyWithoutNguoiDung_HoanTien_nguoi_xu_ly_idToNguoiDungInput
+  HoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDung?: Prisma.HoanTienCreateNestedManyWithoutNguoiDung_HoanTien_ma_nguoi_yeu_cauToNguoiDungInput
+  LichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDung?: Prisma.LichSuHangVipCreateNestedManyWithoutNguoiDung_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungInput
+  LichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDung?: Prisma.LichSuHangVipCreateNestedManyWithoutNguoiDung_LichSuHangVip_ma_nguoi_dungToNguoiDungInput
   Roles?: Prisma.RolesCreateNestedOneWithoutNguoiDungInput
+  Phong?: Prisma.PhongCreateNestedManyWithoutNguoiDungInput
+  ThanhToan?: Prisma.ThanhToanCreateNestedManyWithoutNguoiDungInput
+  ThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDung?: Prisma.ThanhVienVipCreateNestedManyWithoutNguoiDung_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungInput
+  ThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDung?: Prisma.ThanhVienVipCreateNestedOneWithoutNguoiDung_ThanhVienVip_ma_nguoi_dungToNguoiDungInput
+  ThongBao?: Prisma.ThongBaoCreateNestedManyWithoutNguoiDungInput
+  Voucher?: Prisma.VoucherCreateNestedManyWithoutNguoiDungInput
+  VoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDung?: Prisma.VoucherKhachHangCreateNestedManyWithoutNguoiDung_VoucherKhachHang_nguoi_cap_idToNguoiDungInput
+  VoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDung?: Prisma.VoucherKhachHangCreateNestedManyWithoutNguoiDung_VoucherKhachHang_ma_nguoi_dungToNguoiDungInput
+  YeuThich?: Prisma.YeuThichCreateNestedManyWithoutNguoiDungInput
 }
 
 export type NguoiDungUncheckedCreateInput = {
@@ -421,7 +481,22 @@ export type NguoiDungUncheckedCreateInput = {
   updatedAt?: Date | string
   avatar?: string | null
   BinhLuan?: Prisma.BinhLuanUncheckedCreateNestedManyWithoutNguoiDungInput
+  DangKyChuPhong?: Prisma.DangKyChuPhongUncheckedCreateNestedManyWithoutNguoiDungInput
   DatPhong?: Prisma.DatPhongUncheckedCreateNestedManyWithoutNguoiDungInput
+  DatPhong_DatPhong_nguoi_huy_idToNguoiDung?: Prisma.DatPhongUncheckedCreateNestedManyWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungInput
+  HoanTien_HoanTien_nguoi_xu_ly_idToNguoiDung?: Prisma.HoanTienUncheckedCreateNestedManyWithoutNguoiDung_HoanTien_nguoi_xu_ly_idToNguoiDungInput
+  HoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDung?: Prisma.HoanTienUncheckedCreateNestedManyWithoutNguoiDung_HoanTien_ma_nguoi_yeu_cauToNguoiDungInput
+  LichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDung?: Prisma.LichSuHangVipUncheckedCreateNestedManyWithoutNguoiDung_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungInput
+  LichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDung?: Prisma.LichSuHangVipUncheckedCreateNestedManyWithoutNguoiDung_LichSuHangVip_ma_nguoi_dungToNguoiDungInput
+  Phong?: Prisma.PhongUncheckedCreateNestedManyWithoutNguoiDungInput
+  ThanhToan?: Prisma.ThanhToanUncheckedCreateNestedManyWithoutNguoiDungInput
+  ThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDung?: Prisma.ThanhVienVipUncheckedCreateNestedManyWithoutNguoiDung_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungInput
+  ThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDung?: Prisma.ThanhVienVipUncheckedCreateNestedOneWithoutNguoiDung_ThanhVienVip_ma_nguoi_dungToNguoiDungInput
+  ThongBao?: Prisma.ThongBaoUncheckedCreateNestedManyWithoutNguoiDungInput
+  Voucher?: Prisma.VoucherUncheckedCreateNestedManyWithoutNguoiDungInput
+  VoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDung?: Prisma.VoucherKhachHangUncheckedCreateNestedManyWithoutNguoiDung_VoucherKhachHang_nguoi_cap_idToNguoiDungInput
+  VoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDung?: Prisma.VoucherKhachHangUncheckedCreateNestedManyWithoutNguoiDung_VoucherKhachHang_ma_nguoi_dungToNguoiDungInput
+  YeuThich?: Prisma.YeuThichUncheckedCreateNestedManyWithoutNguoiDungInput
 }
 
 export type NguoiDungUpdateInput = {
@@ -438,8 +513,23 @@ export type NguoiDungUpdateInput = {
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   avatar?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   BinhLuan?: Prisma.BinhLuanUpdateManyWithoutNguoiDungNestedInput
+  DangKyChuPhong?: Prisma.DangKyChuPhongUpdateManyWithoutNguoiDungNestedInput
   DatPhong?: Prisma.DatPhongUpdateManyWithoutNguoiDungNestedInput
+  DatPhong_DatPhong_nguoi_huy_idToNguoiDung?: Prisma.DatPhongUpdateManyWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungNestedInput
+  HoanTien_HoanTien_nguoi_xu_ly_idToNguoiDung?: Prisma.HoanTienUpdateManyWithoutNguoiDung_HoanTien_nguoi_xu_ly_idToNguoiDungNestedInput
+  HoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDung?: Prisma.HoanTienUpdateManyWithoutNguoiDung_HoanTien_ma_nguoi_yeu_cauToNguoiDungNestedInput
+  LichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDung?: Prisma.LichSuHangVipUpdateManyWithoutNguoiDung_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungNestedInput
+  LichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDung?: Prisma.LichSuHangVipUpdateManyWithoutNguoiDung_LichSuHangVip_ma_nguoi_dungToNguoiDungNestedInput
   Roles?: Prisma.RolesUpdateOneRequiredWithoutNguoiDungNestedInput
+  Phong?: Prisma.PhongUpdateManyWithoutNguoiDungNestedInput
+  ThanhToan?: Prisma.ThanhToanUpdateManyWithoutNguoiDungNestedInput
+  ThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDung?: Prisma.ThanhVienVipUpdateManyWithoutNguoiDung_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungNestedInput
+  ThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDung?: Prisma.ThanhVienVipUpdateOneWithoutNguoiDung_ThanhVienVip_ma_nguoi_dungToNguoiDungNestedInput
+  ThongBao?: Prisma.ThongBaoUpdateManyWithoutNguoiDungNestedInput
+  Voucher?: Prisma.VoucherUpdateManyWithoutNguoiDungNestedInput
+  VoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDung?: Prisma.VoucherKhachHangUpdateManyWithoutNguoiDung_VoucherKhachHang_nguoi_cap_idToNguoiDungNestedInput
+  VoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDung?: Prisma.VoucherKhachHangUpdateManyWithoutNguoiDung_VoucherKhachHang_ma_nguoi_dungToNguoiDungNestedInput
+  YeuThich?: Prisma.YeuThichUpdateManyWithoutNguoiDungNestedInput
 }
 
 export type NguoiDungUncheckedUpdateInput = {
@@ -458,7 +548,22 @@ export type NguoiDungUncheckedUpdateInput = {
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   avatar?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   BinhLuan?: Prisma.BinhLuanUncheckedUpdateManyWithoutNguoiDungNestedInput
+  DangKyChuPhong?: Prisma.DangKyChuPhongUncheckedUpdateManyWithoutNguoiDungNestedInput
   DatPhong?: Prisma.DatPhongUncheckedUpdateManyWithoutNguoiDungNestedInput
+  DatPhong_DatPhong_nguoi_huy_idToNguoiDung?: Prisma.DatPhongUncheckedUpdateManyWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungNestedInput
+  HoanTien_HoanTien_nguoi_xu_ly_idToNguoiDung?: Prisma.HoanTienUncheckedUpdateManyWithoutNguoiDung_HoanTien_nguoi_xu_ly_idToNguoiDungNestedInput
+  HoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDung?: Prisma.HoanTienUncheckedUpdateManyWithoutNguoiDung_HoanTien_ma_nguoi_yeu_cauToNguoiDungNestedInput
+  LichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDung?: Prisma.LichSuHangVipUncheckedUpdateManyWithoutNguoiDung_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungNestedInput
+  LichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDung?: Prisma.LichSuHangVipUncheckedUpdateManyWithoutNguoiDung_LichSuHangVip_ma_nguoi_dungToNguoiDungNestedInput
+  Phong?: Prisma.PhongUncheckedUpdateManyWithoutNguoiDungNestedInput
+  ThanhToan?: Prisma.ThanhToanUncheckedUpdateManyWithoutNguoiDungNestedInput
+  ThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDung?: Prisma.ThanhVienVipUncheckedUpdateManyWithoutNguoiDung_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungNestedInput
+  ThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDung?: Prisma.ThanhVienVipUncheckedUpdateOneWithoutNguoiDung_ThanhVienVip_ma_nguoi_dungToNguoiDungNestedInput
+  ThongBao?: Prisma.ThongBaoUncheckedUpdateManyWithoutNguoiDungNestedInput
+  Voucher?: Prisma.VoucherUncheckedUpdateManyWithoutNguoiDungNestedInput
+  VoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDung?: Prisma.VoucherKhachHangUncheckedUpdateManyWithoutNguoiDung_VoucherKhachHang_nguoi_cap_idToNguoiDungNestedInput
+  VoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDung?: Prisma.VoucherKhachHangUncheckedUpdateManyWithoutNguoiDung_VoucherKhachHang_ma_nguoi_dungToNguoiDungNestedInput
+  YeuThich?: Prisma.YeuThichUncheckedUpdateManyWithoutNguoiDungNestedInput
 }
 
 export type NguoiDungCreateManyInput = {
@@ -513,6 +618,11 @@ export type NguoiDungUncheckedUpdateManyInput = {
 export type NguoiDungScalarRelationFilter = {
   is?: Prisma.NguoiDungWhereInput
   isNot?: Prisma.NguoiDungWhereInput
+}
+
+export type NguoiDungNullableScalarRelationFilter = {
+  is?: Prisma.NguoiDungWhereInput | null
+  isNot?: Prisma.NguoiDungWhereInput | null
 }
 
 export type NguoiDungOrderByRelevanceInput = {
@@ -614,6 +724,12 @@ export type NguoiDungCreateNestedOneWithoutDatPhongInput = {
   connect?: Prisma.NguoiDungWhereUniqueInput
 }
 
+export type NguoiDungCreateNestedOneWithoutDatPhong_DatPhong_nguoi_huy_idToNguoiDungInput = {
+  create?: Prisma.XOR<Prisma.NguoiDungCreateWithoutDatPhong_DatPhong_nguoi_huy_idToNguoiDungInput, Prisma.NguoiDungUncheckedCreateWithoutDatPhong_DatPhong_nguoi_huy_idToNguoiDungInput>
+  connectOrCreate?: Prisma.NguoiDungCreateOrConnectWithoutDatPhong_DatPhong_nguoi_huy_idToNguoiDungInput
+  connect?: Prisma.NguoiDungWhereUniqueInput
+}
+
 export type NguoiDungUpdateOneRequiredWithoutDatPhongNestedInput = {
   create?: Prisma.XOR<Prisma.NguoiDungCreateWithoutDatPhongInput, Prisma.NguoiDungUncheckedCreateWithoutDatPhongInput>
   connectOrCreate?: Prisma.NguoiDungCreateOrConnectWithoutDatPhongInput
@@ -622,12 +738,36 @@ export type NguoiDungUpdateOneRequiredWithoutDatPhongNestedInput = {
   update?: Prisma.XOR<Prisma.XOR<Prisma.NguoiDungUpdateToOneWithWhereWithoutDatPhongInput, Prisma.NguoiDungUpdateWithoutDatPhongInput>, Prisma.NguoiDungUncheckedUpdateWithoutDatPhongInput>
 }
 
+export type NguoiDungUpdateOneWithoutDatPhong_DatPhong_nguoi_huy_idToNguoiDungNestedInput = {
+  create?: Prisma.XOR<Prisma.NguoiDungCreateWithoutDatPhong_DatPhong_nguoi_huy_idToNguoiDungInput, Prisma.NguoiDungUncheckedCreateWithoutDatPhong_DatPhong_nguoi_huy_idToNguoiDungInput>
+  connectOrCreate?: Prisma.NguoiDungCreateOrConnectWithoutDatPhong_DatPhong_nguoi_huy_idToNguoiDungInput
+  upsert?: Prisma.NguoiDungUpsertWithoutDatPhong_DatPhong_nguoi_huy_idToNguoiDungInput
+  disconnect?: Prisma.NguoiDungWhereInput | boolean
+  delete?: Prisma.NguoiDungWhereInput | boolean
+  connect?: Prisma.NguoiDungWhereUniqueInput
+  update?: Prisma.XOR<Prisma.XOR<Prisma.NguoiDungUpdateToOneWithWhereWithoutDatPhong_DatPhong_nguoi_huy_idToNguoiDungInput, Prisma.NguoiDungUpdateWithoutDatPhong_DatPhong_nguoi_huy_idToNguoiDungInput>, Prisma.NguoiDungUncheckedUpdateWithoutDatPhong_DatPhong_nguoi_huy_idToNguoiDungInput>
+}
+
 export type StringFieldUpdateOperationsInput = {
   set?: string
 }
 
 export type NullableBoolFieldUpdateOperationsInput = {
   set?: boolean | null
+}
+
+export type NguoiDungCreateNestedOneWithoutPhongInput = {
+  create?: Prisma.XOR<Prisma.NguoiDungCreateWithoutPhongInput, Prisma.NguoiDungUncheckedCreateWithoutPhongInput>
+  connectOrCreate?: Prisma.NguoiDungCreateOrConnectWithoutPhongInput
+  connect?: Prisma.NguoiDungWhereUniqueInput
+}
+
+export type NguoiDungUpdateOneRequiredWithoutPhongNestedInput = {
+  create?: Prisma.XOR<Prisma.NguoiDungCreateWithoutPhongInput, Prisma.NguoiDungUncheckedCreateWithoutPhongInput>
+  connectOrCreate?: Prisma.NguoiDungCreateOrConnectWithoutPhongInput
+  upsert?: Prisma.NguoiDungUpsertWithoutPhongInput
+  connect?: Prisma.NguoiDungWhereUniqueInput
+  update?: Prisma.XOR<Prisma.XOR<Prisma.NguoiDungUpdateToOneWithWhereWithoutPhongInput, Prisma.NguoiDungUpdateWithoutPhongInput>, Prisma.NguoiDungUncheckedUpdateWithoutPhongInput>
 }
 
 export type NguoiDungCreateNestedManyWithoutRolesInput = {
@@ -672,6 +812,198 @@ export type NguoiDungUncheckedUpdateManyWithoutRolesNestedInput = {
   deleteMany?: Prisma.NguoiDungScalarWhereInput | Prisma.NguoiDungScalarWhereInput[]
 }
 
+export type NguoiDungCreateNestedOneWithoutThanhToanInput = {
+  create?: Prisma.XOR<Prisma.NguoiDungCreateWithoutThanhToanInput, Prisma.NguoiDungUncheckedCreateWithoutThanhToanInput>
+  connectOrCreate?: Prisma.NguoiDungCreateOrConnectWithoutThanhToanInput
+  connect?: Prisma.NguoiDungWhereUniqueInput
+}
+
+export type NguoiDungUpdateOneRequiredWithoutThanhToanNestedInput = {
+  create?: Prisma.XOR<Prisma.NguoiDungCreateWithoutThanhToanInput, Prisma.NguoiDungUncheckedCreateWithoutThanhToanInput>
+  connectOrCreate?: Prisma.NguoiDungCreateOrConnectWithoutThanhToanInput
+  upsert?: Prisma.NguoiDungUpsertWithoutThanhToanInput
+  connect?: Prisma.NguoiDungWhereUniqueInput
+  update?: Prisma.XOR<Prisma.XOR<Prisma.NguoiDungUpdateToOneWithWhereWithoutThanhToanInput, Prisma.NguoiDungUpdateWithoutThanhToanInput>, Prisma.NguoiDungUncheckedUpdateWithoutThanhToanInput>
+}
+
+export type NguoiDungCreateNestedOneWithoutDangKyChuPhongInput = {
+  create?: Prisma.XOR<Prisma.NguoiDungCreateWithoutDangKyChuPhongInput, Prisma.NguoiDungUncheckedCreateWithoutDangKyChuPhongInput>
+  connectOrCreate?: Prisma.NguoiDungCreateOrConnectWithoutDangKyChuPhongInput
+  connect?: Prisma.NguoiDungWhereUniqueInput
+}
+
+export type NguoiDungUpdateOneRequiredWithoutDangKyChuPhongNestedInput = {
+  create?: Prisma.XOR<Prisma.NguoiDungCreateWithoutDangKyChuPhongInput, Prisma.NguoiDungUncheckedCreateWithoutDangKyChuPhongInput>
+  connectOrCreate?: Prisma.NguoiDungCreateOrConnectWithoutDangKyChuPhongInput
+  upsert?: Prisma.NguoiDungUpsertWithoutDangKyChuPhongInput
+  connect?: Prisma.NguoiDungWhereUniqueInput
+  update?: Prisma.XOR<Prisma.XOR<Prisma.NguoiDungUpdateToOneWithWhereWithoutDangKyChuPhongInput, Prisma.NguoiDungUpdateWithoutDangKyChuPhongInput>, Prisma.NguoiDungUncheckedUpdateWithoutDangKyChuPhongInput>
+}
+
+export type NguoiDungCreateNestedOneWithoutThongBaoInput = {
+  create?: Prisma.XOR<Prisma.NguoiDungCreateWithoutThongBaoInput, Prisma.NguoiDungUncheckedCreateWithoutThongBaoInput>
+  connectOrCreate?: Prisma.NguoiDungCreateOrConnectWithoutThongBaoInput
+  connect?: Prisma.NguoiDungWhereUniqueInput
+}
+
+export type NguoiDungUpdateOneRequiredWithoutThongBaoNestedInput = {
+  create?: Prisma.XOR<Prisma.NguoiDungCreateWithoutThongBaoInput, Prisma.NguoiDungUncheckedCreateWithoutThongBaoInput>
+  connectOrCreate?: Prisma.NguoiDungCreateOrConnectWithoutThongBaoInput
+  upsert?: Prisma.NguoiDungUpsertWithoutThongBaoInput
+  connect?: Prisma.NguoiDungWhereUniqueInput
+  update?: Prisma.XOR<Prisma.XOR<Prisma.NguoiDungUpdateToOneWithWhereWithoutThongBaoInput, Prisma.NguoiDungUpdateWithoutThongBaoInput>, Prisma.NguoiDungUncheckedUpdateWithoutThongBaoInput>
+}
+
+export type NguoiDungCreateNestedOneWithoutYeuThichInput = {
+  create?: Prisma.XOR<Prisma.NguoiDungCreateWithoutYeuThichInput, Prisma.NguoiDungUncheckedCreateWithoutYeuThichInput>
+  connectOrCreate?: Prisma.NguoiDungCreateOrConnectWithoutYeuThichInput
+  connect?: Prisma.NguoiDungWhereUniqueInput
+}
+
+export type NguoiDungUpdateOneRequiredWithoutYeuThichNestedInput = {
+  create?: Prisma.XOR<Prisma.NguoiDungCreateWithoutYeuThichInput, Prisma.NguoiDungUncheckedCreateWithoutYeuThichInput>
+  connectOrCreate?: Prisma.NguoiDungCreateOrConnectWithoutYeuThichInput
+  upsert?: Prisma.NguoiDungUpsertWithoutYeuThichInput
+  connect?: Prisma.NguoiDungWhereUniqueInput
+  update?: Prisma.XOR<Prisma.XOR<Prisma.NguoiDungUpdateToOneWithWhereWithoutYeuThichInput, Prisma.NguoiDungUpdateWithoutYeuThichInput>, Prisma.NguoiDungUncheckedUpdateWithoutYeuThichInput>
+}
+
+export type NguoiDungCreateNestedOneWithoutHoanTien_HoanTien_nguoi_xu_ly_idToNguoiDungInput = {
+  create?: Prisma.XOR<Prisma.NguoiDungCreateWithoutHoanTien_HoanTien_nguoi_xu_ly_idToNguoiDungInput, Prisma.NguoiDungUncheckedCreateWithoutHoanTien_HoanTien_nguoi_xu_ly_idToNguoiDungInput>
+  connectOrCreate?: Prisma.NguoiDungCreateOrConnectWithoutHoanTien_HoanTien_nguoi_xu_ly_idToNguoiDungInput
+  connect?: Prisma.NguoiDungWhereUniqueInput
+}
+
+export type NguoiDungCreateNestedOneWithoutHoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDungInput = {
+  create?: Prisma.XOR<Prisma.NguoiDungCreateWithoutHoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDungInput, Prisma.NguoiDungUncheckedCreateWithoutHoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDungInput>
+  connectOrCreate?: Prisma.NguoiDungCreateOrConnectWithoutHoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDungInput
+  connect?: Prisma.NguoiDungWhereUniqueInput
+}
+
+export type NguoiDungUpdateOneWithoutHoanTien_HoanTien_nguoi_xu_ly_idToNguoiDungNestedInput = {
+  create?: Prisma.XOR<Prisma.NguoiDungCreateWithoutHoanTien_HoanTien_nguoi_xu_ly_idToNguoiDungInput, Prisma.NguoiDungUncheckedCreateWithoutHoanTien_HoanTien_nguoi_xu_ly_idToNguoiDungInput>
+  connectOrCreate?: Prisma.NguoiDungCreateOrConnectWithoutHoanTien_HoanTien_nguoi_xu_ly_idToNguoiDungInput
+  upsert?: Prisma.NguoiDungUpsertWithoutHoanTien_HoanTien_nguoi_xu_ly_idToNguoiDungInput
+  disconnect?: Prisma.NguoiDungWhereInput | boolean
+  delete?: Prisma.NguoiDungWhereInput | boolean
+  connect?: Prisma.NguoiDungWhereUniqueInput
+  update?: Prisma.XOR<Prisma.XOR<Prisma.NguoiDungUpdateToOneWithWhereWithoutHoanTien_HoanTien_nguoi_xu_ly_idToNguoiDungInput, Prisma.NguoiDungUpdateWithoutHoanTien_HoanTien_nguoi_xu_ly_idToNguoiDungInput>, Prisma.NguoiDungUncheckedUpdateWithoutHoanTien_HoanTien_nguoi_xu_ly_idToNguoiDungInput>
+}
+
+export type NguoiDungUpdateOneRequiredWithoutHoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDungNestedInput = {
+  create?: Prisma.XOR<Prisma.NguoiDungCreateWithoutHoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDungInput, Prisma.NguoiDungUncheckedCreateWithoutHoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDungInput>
+  connectOrCreate?: Prisma.NguoiDungCreateOrConnectWithoutHoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDungInput
+  upsert?: Prisma.NguoiDungUpsertWithoutHoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDungInput
+  connect?: Prisma.NguoiDungWhereUniqueInput
+  update?: Prisma.XOR<Prisma.XOR<Prisma.NguoiDungUpdateToOneWithWhereWithoutHoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDungInput, Prisma.NguoiDungUpdateWithoutHoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDungInput>, Prisma.NguoiDungUncheckedUpdateWithoutHoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDungInput>
+}
+
+export type NguoiDungCreateNestedOneWithoutLichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungInput = {
+  create?: Prisma.XOR<Prisma.NguoiDungCreateWithoutLichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungInput, Prisma.NguoiDungUncheckedCreateWithoutLichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungInput>
+  connectOrCreate?: Prisma.NguoiDungCreateOrConnectWithoutLichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungInput
+  connect?: Prisma.NguoiDungWhereUniqueInput
+}
+
+export type NguoiDungCreateNestedOneWithoutLichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDungInput = {
+  create?: Prisma.XOR<Prisma.NguoiDungCreateWithoutLichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDungInput, Prisma.NguoiDungUncheckedCreateWithoutLichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDungInput>
+  connectOrCreate?: Prisma.NguoiDungCreateOrConnectWithoutLichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDungInput
+  connect?: Prisma.NguoiDungWhereUniqueInput
+}
+
+export type NguoiDungUpdateOneWithoutLichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungNestedInput = {
+  create?: Prisma.XOR<Prisma.NguoiDungCreateWithoutLichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungInput, Prisma.NguoiDungUncheckedCreateWithoutLichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungInput>
+  connectOrCreate?: Prisma.NguoiDungCreateOrConnectWithoutLichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungInput
+  upsert?: Prisma.NguoiDungUpsertWithoutLichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungInput
+  disconnect?: Prisma.NguoiDungWhereInput | boolean
+  delete?: Prisma.NguoiDungWhereInput | boolean
+  connect?: Prisma.NguoiDungWhereUniqueInput
+  update?: Prisma.XOR<Prisma.XOR<Prisma.NguoiDungUpdateToOneWithWhereWithoutLichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungInput, Prisma.NguoiDungUpdateWithoutLichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungInput>, Prisma.NguoiDungUncheckedUpdateWithoutLichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungInput>
+}
+
+export type NguoiDungUpdateOneRequiredWithoutLichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDungNestedInput = {
+  create?: Prisma.XOR<Prisma.NguoiDungCreateWithoutLichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDungInput, Prisma.NguoiDungUncheckedCreateWithoutLichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDungInput>
+  connectOrCreate?: Prisma.NguoiDungCreateOrConnectWithoutLichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDungInput
+  upsert?: Prisma.NguoiDungUpsertWithoutLichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDungInput
+  connect?: Prisma.NguoiDungWhereUniqueInput
+  update?: Prisma.XOR<Prisma.XOR<Prisma.NguoiDungUpdateToOneWithWhereWithoutLichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDungInput, Prisma.NguoiDungUpdateWithoutLichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDungInput>, Prisma.NguoiDungUncheckedUpdateWithoutLichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDungInput>
+}
+
+export type NguoiDungCreateNestedOneWithoutThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungInput = {
+  create?: Prisma.XOR<Prisma.NguoiDungCreateWithoutThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungInput, Prisma.NguoiDungUncheckedCreateWithoutThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungInput>
+  connectOrCreate?: Prisma.NguoiDungCreateOrConnectWithoutThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungInput
+  connect?: Prisma.NguoiDungWhereUniqueInput
+}
+
+export type NguoiDungCreateNestedOneWithoutThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDungInput = {
+  create?: Prisma.XOR<Prisma.NguoiDungCreateWithoutThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDungInput, Prisma.NguoiDungUncheckedCreateWithoutThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDungInput>
+  connectOrCreate?: Prisma.NguoiDungCreateOrConnectWithoutThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDungInput
+  connect?: Prisma.NguoiDungWhereUniqueInput
+}
+
+export type NguoiDungUpdateOneWithoutThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungNestedInput = {
+  create?: Prisma.XOR<Prisma.NguoiDungCreateWithoutThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungInput, Prisma.NguoiDungUncheckedCreateWithoutThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungInput>
+  connectOrCreate?: Prisma.NguoiDungCreateOrConnectWithoutThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungInput
+  upsert?: Prisma.NguoiDungUpsertWithoutThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungInput
+  disconnect?: Prisma.NguoiDungWhereInput | boolean
+  delete?: Prisma.NguoiDungWhereInput | boolean
+  connect?: Prisma.NguoiDungWhereUniqueInput
+  update?: Prisma.XOR<Prisma.XOR<Prisma.NguoiDungUpdateToOneWithWhereWithoutThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungInput, Prisma.NguoiDungUpdateWithoutThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungInput>, Prisma.NguoiDungUncheckedUpdateWithoutThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungInput>
+}
+
+export type NguoiDungUpdateOneRequiredWithoutThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDungNestedInput = {
+  create?: Prisma.XOR<Prisma.NguoiDungCreateWithoutThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDungInput, Prisma.NguoiDungUncheckedCreateWithoutThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDungInput>
+  connectOrCreate?: Prisma.NguoiDungCreateOrConnectWithoutThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDungInput
+  upsert?: Prisma.NguoiDungUpsertWithoutThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDungInput
+  connect?: Prisma.NguoiDungWhereUniqueInput
+  update?: Prisma.XOR<Prisma.XOR<Prisma.NguoiDungUpdateToOneWithWhereWithoutThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDungInput, Prisma.NguoiDungUpdateWithoutThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDungInput>, Prisma.NguoiDungUncheckedUpdateWithoutThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDungInput>
+}
+
+export type NguoiDungCreateNestedOneWithoutVoucherInput = {
+  create?: Prisma.XOR<Prisma.NguoiDungCreateWithoutVoucherInput, Prisma.NguoiDungUncheckedCreateWithoutVoucherInput>
+  connectOrCreate?: Prisma.NguoiDungCreateOrConnectWithoutVoucherInput
+  connect?: Prisma.NguoiDungWhereUniqueInput
+}
+
+export type NguoiDungUpdateOneWithoutVoucherNestedInput = {
+  create?: Prisma.XOR<Prisma.NguoiDungCreateWithoutVoucherInput, Prisma.NguoiDungUncheckedCreateWithoutVoucherInput>
+  connectOrCreate?: Prisma.NguoiDungCreateOrConnectWithoutVoucherInput
+  upsert?: Prisma.NguoiDungUpsertWithoutVoucherInput
+  disconnect?: Prisma.NguoiDungWhereInput | boolean
+  delete?: Prisma.NguoiDungWhereInput | boolean
+  connect?: Prisma.NguoiDungWhereUniqueInput
+  update?: Prisma.XOR<Prisma.XOR<Prisma.NguoiDungUpdateToOneWithWhereWithoutVoucherInput, Prisma.NguoiDungUpdateWithoutVoucherInput>, Prisma.NguoiDungUncheckedUpdateWithoutVoucherInput>
+}
+
+export type NguoiDungCreateNestedOneWithoutVoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDungInput = {
+  create?: Prisma.XOR<Prisma.NguoiDungCreateWithoutVoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDungInput, Prisma.NguoiDungUncheckedCreateWithoutVoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDungInput>
+  connectOrCreate?: Prisma.NguoiDungCreateOrConnectWithoutVoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDungInput
+  connect?: Prisma.NguoiDungWhereUniqueInput
+}
+
+export type NguoiDungCreateNestedOneWithoutVoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDungInput = {
+  create?: Prisma.XOR<Prisma.NguoiDungCreateWithoutVoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDungInput, Prisma.NguoiDungUncheckedCreateWithoutVoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDungInput>
+  connectOrCreate?: Prisma.NguoiDungCreateOrConnectWithoutVoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDungInput
+  connect?: Prisma.NguoiDungWhereUniqueInput
+}
+
+export type NguoiDungUpdateOneWithoutVoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDungNestedInput = {
+  create?: Prisma.XOR<Prisma.NguoiDungCreateWithoutVoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDungInput, Prisma.NguoiDungUncheckedCreateWithoutVoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDungInput>
+  connectOrCreate?: Prisma.NguoiDungCreateOrConnectWithoutVoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDungInput
+  upsert?: Prisma.NguoiDungUpsertWithoutVoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDungInput
+  disconnect?: Prisma.NguoiDungWhereInput | boolean
+  delete?: Prisma.NguoiDungWhereInput | boolean
+  connect?: Prisma.NguoiDungWhereUniqueInput
+  update?: Prisma.XOR<Prisma.XOR<Prisma.NguoiDungUpdateToOneWithWhereWithoutVoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDungInput, Prisma.NguoiDungUpdateWithoutVoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDungInput>, Prisma.NguoiDungUncheckedUpdateWithoutVoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDungInput>
+}
+
+export type NguoiDungUpdateOneRequiredWithoutVoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDungNestedInput = {
+  create?: Prisma.XOR<Prisma.NguoiDungCreateWithoutVoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDungInput, Prisma.NguoiDungUncheckedCreateWithoutVoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDungInput>
+  connectOrCreate?: Prisma.NguoiDungCreateOrConnectWithoutVoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDungInput
+  upsert?: Prisma.NguoiDungUpsertWithoutVoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDungInput
+  connect?: Prisma.NguoiDungWhereUniqueInput
+  update?: Prisma.XOR<Prisma.XOR<Prisma.NguoiDungUpdateToOneWithWhereWithoutVoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDungInput, Prisma.NguoiDungUpdateWithoutVoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDungInput>, Prisma.NguoiDungUncheckedUpdateWithoutVoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDungInput>
+}
+
 export type NguoiDungCreateWithoutBinhLuanInput = {
   name: string
   email: string
@@ -685,8 +1017,23 @@ export type NguoiDungCreateWithoutBinhLuanInput = {
   createdAt?: Date | string
   updatedAt?: Date | string
   avatar?: string | null
+  DangKyChuPhong?: Prisma.DangKyChuPhongCreateNestedManyWithoutNguoiDungInput
   DatPhong?: Prisma.DatPhongCreateNestedManyWithoutNguoiDungInput
+  DatPhong_DatPhong_nguoi_huy_idToNguoiDung?: Prisma.DatPhongCreateNestedManyWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungInput
+  HoanTien_HoanTien_nguoi_xu_ly_idToNguoiDung?: Prisma.HoanTienCreateNestedManyWithoutNguoiDung_HoanTien_nguoi_xu_ly_idToNguoiDungInput
+  HoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDung?: Prisma.HoanTienCreateNestedManyWithoutNguoiDung_HoanTien_ma_nguoi_yeu_cauToNguoiDungInput
+  LichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDung?: Prisma.LichSuHangVipCreateNestedManyWithoutNguoiDung_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungInput
+  LichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDung?: Prisma.LichSuHangVipCreateNestedManyWithoutNguoiDung_LichSuHangVip_ma_nguoi_dungToNguoiDungInput
   Roles?: Prisma.RolesCreateNestedOneWithoutNguoiDungInput
+  Phong?: Prisma.PhongCreateNestedManyWithoutNguoiDungInput
+  ThanhToan?: Prisma.ThanhToanCreateNestedManyWithoutNguoiDungInput
+  ThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDung?: Prisma.ThanhVienVipCreateNestedManyWithoutNguoiDung_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungInput
+  ThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDung?: Prisma.ThanhVienVipCreateNestedOneWithoutNguoiDung_ThanhVienVip_ma_nguoi_dungToNguoiDungInput
+  ThongBao?: Prisma.ThongBaoCreateNestedManyWithoutNguoiDungInput
+  Voucher?: Prisma.VoucherCreateNestedManyWithoutNguoiDungInput
+  VoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDung?: Prisma.VoucherKhachHangCreateNestedManyWithoutNguoiDung_VoucherKhachHang_nguoi_cap_idToNguoiDungInput
+  VoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDung?: Prisma.VoucherKhachHangCreateNestedManyWithoutNguoiDung_VoucherKhachHang_ma_nguoi_dungToNguoiDungInput
+  YeuThich?: Prisma.YeuThichCreateNestedManyWithoutNguoiDungInput
 }
 
 export type NguoiDungUncheckedCreateWithoutBinhLuanInput = {
@@ -704,7 +1051,22 @@ export type NguoiDungUncheckedCreateWithoutBinhLuanInput = {
   createdAt?: Date | string
   updatedAt?: Date | string
   avatar?: string | null
+  DangKyChuPhong?: Prisma.DangKyChuPhongUncheckedCreateNestedManyWithoutNguoiDungInput
   DatPhong?: Prisma.DatPhongUncheckedCreateNestedManyWithoutNguoiDungInput
+  DatPhong_DatPhong_nguoi_huy_idToNguoiDung?: Prisma.DatPhongUncheckedCreateNestedManyWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungInput
+  HoanTien_HoanTien_nguoi_xu_ly_idToNguoiDung?: Prisma.HoanTienUncheckedCreateNestedManyWithoutNguoiDung_HoanTien_nguoi_xu_ly_idToNguoiDungInput
+  HoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDung?: Prisma.HoanTienUncheckedCreateNestedManyWithoutNguoiDung_HoanTien_ma_nguoi_yeu_cauToNguoiDungInput
+  LichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDung?: Prisma.LichSuHangVipUncheckedCreateNestedManyWithoutNguoiDung_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungInput
+  LichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDung?: Prisma.LichSuHangVipUncheckedCreateNestedManyWithoutNguoiDung_LichSuHangVip_ma_nguoi_dungToNguoiDungInput
+  Phong?: Prisma.PhongUncheckedCreateNestedManyWithoutNguoiDungInput
+  ThanhToan?: Prisma.ThanhToanUncheckedCreateNestedManyWithoutNguoiDungInput
+  ThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDung?: Prisma.ThanhVienVipUncheckedCreateNestedManyWithoutNguoiDung_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungInput
+  ThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDung?: Prisma.ThanhVienVipUncheckedCreateNestedOneWithoutNguoiDung_ThanhVienVip_ma_nguoi_dungToNguoiDungInput
+  ThongBao?: Prisma.ThongBaoUncheckedCreateNestedManyWithoutNguoiDungInput
+  Voucher?: Prisma.VoucherUncheckedCreateNestedManyWithoutNguoiDungInput
+  VoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDung?: Prisma.VoucherKhachHangUncheckedCreateNestedManyWithoutNguoiDung_VoucherKhachHang_nguoi_cap_idToNguoiDungInput
+  VoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDung?: Prisma.VoucherKhachHangUncheckedCreateNestedManyWithoutNguoiDung_VoucherKhachHang_ma_nguoi_dungToNguoiDungInput
+  YeuThich?: Prisma.YeuThichUncheckedCreateNestedManyWithoutNguoiDungInput
 }
 
 export type NguoiDungCreateOrConnectWithoutBinhLuanInput = {
@@ -736,8 +1098,23 @@ export type NguoiDungUpdateWithoutBinhLuanInput = {
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   avatar?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  DangKyChuPhong?: Prisma.DangKyChuPhongUpdateManyWithoutNguoiDungNestedInput
   DatPhong?: Prisma.DatPhongUpdateManyWithoutNguoiDungNestedInput
+  DatPhong_DatPhong_nguoi_huy_idToNguoiDung?: Prisma.DatPhongUpdateManyWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungNestedInput
+  HoanTien_HoanTien_nguoi_xu_ly_idToNguoiDung?: Prisma.HoanTienUpdateManyWithoutNguoiDung_HoanTien_nguoi_xu_ly_idToNguoiDungNestedInput
+  HoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDung?: Prisma.HoanTienUpdateManyWithoutNguoiDung_HoanTien_ma_nguoi_yeu_cauToNguoiDungNestedInput
+  LichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDung?: Prisma.LichSuHangVipUpdateManyWithoutNguoiDung_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungNestedInput
+  LichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDung?: Prisma.LichSuHangVipUpdateManyWithoutNguoiDung_LichSuHangVip_ma_nguoi_dungToNguoiDungNestedInput
   Roles?: Prisma.RolesUpdateOneRequiredWithoutNguoiDungNestedInput
+  Phong?: Prisma.PhongUpdateManyWithoutNguoiDungNestedInput
+  ThanhToan?: Prisma.ThanhToanUpdateManyWithoutNguoiDungNestedInput
+  ThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDung?: Prisma.ThanhVienVipUpdateManyWithoutNguoiDung_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungNestedInput
+  ThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDung?: Prisma.ThanhVienVipUpdateOneWithoutNguoiDung_ThanhVienVip_ma_nguoi_dungToNguoiDungNestedInput
+  ThongBao?: Prisma.ThongBaoUpdateManyWithoutNguoiDungNestedInput
+  Voucher?: Prisma.VoucherUpdateManyWithoutNguoiDungNestedInput
+  VoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDung?: Prisma.VoucherKhachHangUpdateManyWithoutNguoiDung_VoucherKhachHang_nguoi_cap_idToNguoiDungNestedInput
+  VoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDung?: Prisma.VoucherKhachHangUpdateManyWithoutNguoiDung_VoucherKhachHang_ma_nguoi_dungToNguoiDungNestedInput
+  YeuThich?: Prisma.YeuThichUpdateManyWithoutNguoiDungNestedInput
 }
 
 export type NguoiDungUncheckedUpdateWithoutBinhLuanInput = {
@@ -755,7 +1132,22 @@ export type NguoiDungUncheckedUpdateWithoutBinhLuanInput = {
   createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   avatar?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  DangKyChuPhong?: Prisma.DangKyChuPhongUncheckedUpdateManyWithoutNguoiDungNestedInput
   DatPhong?: Prisma.DatPhongUncheckedUpdateManyWithoutNguoiDungNestedInput
+  DatPhong_DatPhong_nguoi_huy_idToNguoiDung?: Prisma.DatPhongUncheckedUpdateManyWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungNestedInput
+  HoanTien_HoanTien_nguoi_xu_ly_idToNguoiDung?: Prisma.HoanTienUncheckedUpdateManyWithoutNguoiDung_HoanTien_nguoi_xu_ly_idToNguoiDungNestedInput
+  HoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDung?: Prisma.HoanTienUncheckedUpdateManyWithoutNguoiDung_HoanTien_ma_nguoi_yeu_cauToNguoiDungNestedInput
+  LichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDung?: Prisma.LichSuHangVipUncheckedUpdateManyWithoutNguoiDung_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungNestedInput
+  LichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDung?: Prisma.LichSuHangVipUncheckedUpdateManyWithoutNguoiDung_LichSuHangVip_ma_nguoi_dungToNguoiDungNestedInput
+  Phong?: Prisma.PhongUncheckedUpdateManyWithoutNguoiDungNestedInput
+  ThanhToan?: Prisma.ThanhToanUncheckedUpdateManyWithoutNguoiDungNestedInput
+  ThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDung?: Prisma.ThanhVienVipUncheckedUpdateManyWithoutNguoiDung_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungNestedInput
+  ThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDung?: Prisma.ThanhVienVipUncheckedUpdateOneWithoutNguoiDung_ThanhVienVip_ma_nguoi_dungToNguoiDungNestedInput
+  ThongBao?: Prisma.ThongBaoUncheckedUpdateManyWithoutNguoiDungNestedInput
+  Voucher?: Prisma.VoucherUncheckedUpdateManyWithoutNguoiDungNestedInput
+  VoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDung?: Prisma.VoucherKhachHangUncheckedUpdateManyWithoutNguoiDung_VoucherKhachHang_nguoi_cap_idToNguoiDungNestedInput
+  VoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDung?: Prisma.VoucherKhachHangUncheckedUpdateManyWithoutNguoiDung_VoucherKhachHang_ma_nguoi_dungToNguoiDungNestedInput
+  YeuThich?: Prisma.YeuThichUncheckedUpdateManyWithoutNguoiDungNestedInput
 }
 
 export type NguoiDungCreateWithoutDatPhongInput = {
@@ -772,7 +1164,22 @@ export type NguoiDungCreateWithoutDatPhongInput = {
   updatedAt?: Date | string
   avatar?: string | null
   BinhLuan?: Prisma.BinhLuanCreateNestedManyWithoutNguoiDungInput
+  DangKyChuPhong?: Prisma.DangKyChuPhongCreateNestedManyWithoutNguoiDungInput
+  DatPhong_DatPhong_nguoi_huy_idToNguoiDung?: Prisma.DatPhongCreateNestedManyWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungInput
+  HoanTien_HoanTien_nguoi_xu_ly_idToNguoiDung?: Prisma.HoanTienCreateNestedManyWithoutNguoiDung_HoanTien_nguoi_xu_ly_idToNguoiDungInput
+  HoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDung?: Prisma.HoanTienCreateNestedManyWithoutNguoiDung_HoanTien_ma_nguoi_yeu_cauToNguoiDungInput
+  LichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDung?: Prisma.LichSuHangVipCreateNestedManyWithoutNguoiDung_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungInput
+  LichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDung?: Prisma.LichSuHangVipCreateNestedManyWithoutNguoiDung_LichSuHangVip_ma_nguoi_dungToNguoiDungInput
   Roles?: Prisma.RolesCreateNestedOneWithoutNguoiDungInput
+  Phong?: Prisma.PhongCreateNestedManyWithoutNguoiDungInput
+  ThanhToan?: Prisma.ThanhToanCreateNestedManyWithoutNguoiDungInput
+  ThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDung?: Prisma.ThanhVienVipCreateNestedManyWithoutNguoiDung_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungInput
+  ThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDung?: Prisma.ThanhVienVipCreateNestedOneWithoutNguoiDung_ThanhVienVip_ma_nguoi_dungToNguoiDungInput
+  ThongBao?: Prisma.ThongBaoCreateNestedManyWithoutNguoiDungInput
+  Voucher?: Prisma.VoucherCreateNestedManyWithoutNguoiDungInput
+  VoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDung?: Prisma.VoucherKhachHangCreateNestedManyWithoutNguoiDung_VoucherKhachHang_nguoi_cap_idToNguoiDungInput
+  VoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDung?: Prisma.VoucherKhachHangCreateNestedManyWithoutNguoiDung_VoucherKhachHang_ma_nguoi_dungToNguoiDungInput
+  YeuThich?: Prisma.YeuThichCreateNestedManyWithoutNguoiDungInput
 }
 
 export type NguoiDungUncheckedCreateWithoutDatPhongInput = {
@@ -791,11 +1198,96 @@ export type NguoiDungUncheckedCreateWithoutDatPhongInput = {
   updatedAt?: Date | string
   avatar?: string | null
   BinhLuan?: Prisma.BinhLuanUncheckedCreateNestedManyWithoutNguoiDungInput
+  DangKyChuPhong?: Prisma.DangKyChuPhongUncheckedCreateNestedManyWithoutNguoiDungInput
+  DatPhong_DatPhong_nguoi_huy_idToNguoiDung?: Prisma.DatPhongUncheckedCreateNestedManyWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungInput
+  HoanTien_HoanTien_nguoi_xu_ly_idToNguoiDung?: Prisma.HoanTienUncheckedCreateNestedManyWithoutNguoiDung_HoanTien_nguoi_xu_ly_idToNguoiDungInput
+  HoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDung?: Prisma.HoanTienUncheckedCreateNestedManyWithoutNguoiDung_HoanTien_ma_nguoi_yeu_cauToNguoiDungInput
+  LichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDung?: Prisma.LichSuHangVipUncheckedCreateNestedManyWithoutNguoiDung_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungInput
+  LichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDung?: Prisma.LichSuHangVipUncheckedCreateNestedManyWithoutNguoiDung_LichSuHangVip_ma_nguoi_dungToNguoiDungInput
+  Phong?: Prisma.PhongUncheckedCreateNestedManyWithoutNguoiDungInput
+  ThanhToan?: Prisma.ThanhToanUncheckedCreateNestedManyWithoutNguoiDungInput
+  ThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDung?: Prisma.ThanhVienVipUncheckedCreateNestedManyWithoutNguoiDung_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungInput
+  ThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDung?: Prisma.ThanhVienVipUncheckedCreateNestedOneWithoutNguoiDung_ThanhVienVip_ma_nguoi_dungToNguoiDungInput
+  ThongBao?: Prisma.ThongBaoUncheckedCreateNestedManyWithoutNguoiDungInput
+  Voucher?: Prisma.VoucherUncheckedCreateNestedManyWithoutNguoiDungInput
+  VoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDung?: Prisma.VoucherKhachHangUncheckedCreateNestedManyWithoutNguoiDung_VoucherKhachHang_nguoi_cap_idToNguoiDungInput
+  VoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDung?: Prisma.VoucherKhachHangUncheckedCreateNestedManyWithoutNguoiDung_VoucherKhachHang_ma_nguoi_dungToNguoiDungInput
+  YeuThich?: Prisma.YeuThichUncheckedCreateNestedManyWithoutNguoiDungInput
 }
 
 export type NguoiDungCreateOrConnectWithoutDatPhongInput = {
   where: Prisma.NguoiDungWhereUniqueInput
   create: Prisma.XOR<Prisma.NguoiDungCreateWithoutDatPhongInput, Prisma.NguoiDungUncheckedCreateWithoutDatPhongInput>
+}
+
+export type NguoiDungCreateWithoutDatPhong_DatPhong_nguoi_huy_idToNguoiDungInput = {
+  name: string
+  email: string
+  pass_word: string
+  phone?: string | null
+  birth_day?: Date | string | null
+  gender?: boolean | null
+  deletedBy?: number
+  isDeleted?: boolean
+  deletedAt?: Date | string | null
+  createdAt?: Date | string
+  updatedAt?: Date | string
+  avatar?: string | null
+  BinhLuan?: Prisma.BinhLuanCreateNestedManyWithoutNguoiDungInput
+  DangKyChuPhong?: Prisma.DangKyChuPhongCreateNestedManyWithoutNguoiDungInput
+  DatPhong?: Prisma.DatPhongCreateNestedManyWithoutNguoiDungInput
+  HoanTien_HoanTien_nguoi_xu_ly_idToNguoiDung?: Prisma.HoanTienCreateNestedManyWithoutNguoiDung_HoanTien_nguoi_xu_ly_idToNguoiDungInput
+  HoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDung?: Prisma.HoanTienCreateNestedManyWithoutNguoiDung_HoanTien_ma_nguoi_yeu_cauToNguoiDungInput
+  LichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDung?: Prisma.LichSuHangVipCreateNestedManyWithoutNguoiDung_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungInput
+  LichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDung?: Prisma.LichSuHangVipCreateNestedManyWithoutNguoiDung_LichSuHangVip_ma_nguoi_dungToNguoiDungInput
+  Roles?: Prisma.RolesCreateNestedOneWithoutNguoiDungInput
+  Phong?: Prisma.PhongCreateNestedManyWithoutNguoiDungInput
+  ThanhToan?: Prisma.ThanhToanCreateNestedManyWithoutNguoiDungInput
+  ThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDung?: Prisma.ThanhVienVipCreateNestedManyWithoutNguoiDung_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungInput
+  ThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDung?: Prisma.ThanhVienVipCreateNestedOneWithoutNguoiDung_ThanhVienVip_ma_nguoi_dungToNguoiDungInput
+  ThongBao?: Prisma.ThongBaoCreateNestedManyWithoutNguoiDungInput
+  Voucher?: Prisma.VoucherCreateNestedManyWithoutNguoiDungInput
+  VoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDung?: Prisma.VoucherKhachHangCreateNestedManyWithoutNguoiDung_VoucherKhachHang_nguoi_cap_idToNguoiDungInput
+  VoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDung?: Prisma.VoucherKhachHangCreateNestedManyWithoutNguoiDung_VoucherKhachHang_ma_nguoi_dungToNguoiDungInput
+  YeuThich?: Prisma.YeuThichCreateNestedManyWithoutNguoiDungInput
+}
+
+export type NguoiDungUncheckedCreateWithoutDatPhong_DatPhong_nguoi_huy_idToNguoiDungInput = {
+  id?: number
+  name: string
+  email: string
+  pass_word: string
+  phone?: string | null
+  birth_day?: Date | string | null
+  gender?: boolean | null
+  roleId?: number
+  deletedBy?: number
+  isDeleted?: boolean
+  deletedAt?: Date | string | null
+  createdAt?: Date | string
+  updatedAt?: Date | string
+  avatar?: string | null
+  BinhLuan?: Prisma.BinhLuanUncheckedCreateNestedManyWithoutNguoiDungInput
+  DangKyChuPhong?: Prisma.DangKyChuPhongUncheckedCreateNestedManyWithoutNguoiDungInput
+  DatPhong?: Prisma.DatPhongUncheckedCreateNestedManyWithoutNguoiDungInput
+  HoanTien_HoanTien_nguoi_xu_ly_idToNguoiDung?: Prisma.HoanTienUncheckedCreateNestedManyWithoutNguoiDung_HoanTien_nguoi_xu_ly_idToNguoiDungInput
+  HoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDung?: Prisma.HoanTienUncheckedCreateNestedManyWithoutNguoiDung_HoanTien_ma_nguoi_yeu_cauToNguoiDungInput
+  LichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDung?: Prisma.LichSuHangVipUncheckedCreateNestedManyWithoutNguoiDung_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungInput
+  LichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDung?: Prisma.LichSuHangVipUncheckedCreateNestedManyWithoutNguoiDung_LichSuHangVip_ma_nguoi_dungToNguoiDungInput
+  Phong?: Prisma.PhongUncheckedCreateNestedManyWithoutNguoiDungInput
+  ThanhToan?: Prisma.ThanhToanUncheckedCreateNestedManyWithoutNguoiDungInput
+  ThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDung?: Prisma.ThanhVienVipUncheckedCreateNestedManyWithoutNguoiDung_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungInput
+  ThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDung?: Prisma.ThanhVienVipUncheckedCreateNestedOneWithoutNguoiDung_ThanhVienVip_ma_nguoi_dungToNguoiDungInput
+  ThongBao?: Prisma.ThongBaoUncheckedCreateNestedManyWithoutNguoiDungInput
+  Voucher?: Prisma.VoucherUncheckedCreateNestedManyWithoutNguoiDungInput
+  VoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDung?: Prisma.VoucherKhachHangUncheckedCreateNestedManyWithoutNguoiDung_VoucherKhachHang_nguoi_cap_idToNguoiDungInput
+  VoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDung?: Prisma.VoucherKhachHangUncheckedCreateNestedManyWithoutNguoiDung_VoucherKhachHang_ma_nguoi_dungToNguoiDungInput
+  YeuThich?: Prisma.YeuThichUncheckedCreateNestedManyWithoutNguoiDungInput
+}
+
+export type NguoiDungCreateOrConnectWithoutDatPhong_DatPhong_nguoi_huy_idToNguoiDungInput = {
+  where: Prisma.NguoiDungWhereUniqueInput
+  create: Prisma.XOR<Prisma.NguoiDungCreateWithoutDatPhong_DatPhong_nguoi_huy_idToNguoiDungInput, Prisma.NguoiDungUncheckedCreateWithoutDatPhong_DatPhong_nguoi_huy_idToNguoiDungInput>
 }
 
 export type NguoiDungUpsertWithoutDatPhongInput = {
@@ -823,7 +1315,22 @@ export type NguoiDungUpdateWithoutDatPhongInput = {
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   avatar?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   BinhLuan?: Prisma.BinhLuanUpdateManyWithoutNguoiDungNestedInput
+  DangKyChuPhong?: Prisma.DangKyChuPhongUpdateManyWithoutNguoiDungNestedInput
+  DatPhong_DatPhong_nguoi_huy_idToNguoiDung?: Prisma.DatPhongUpdateManyWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungNestedInput
+  HoanTien_HoanTien_nguoi_xu_ly_idToNguoiDung?: Prisma.HoanTienUpdateManyWithoutNguoiDung_HoanTien_nguoi_xu_ly_idToNguoiDungNestedInput
+  HoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDung?: Prisma.HoanTienUpdateManyWithoutNguoiDung_HoanTien_ma_nguoi_yeu_cauToNguoiDungNestedInput
+  LichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDung?: Prisma.LichSuHangVipUpdateManyWithoutNguoiDung_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungNestedInput
+  LichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDung?: Prisma.LichSuHangVipUpdateManyWithoutNguoiDung_LichSuHangVip_ma_nguoi_dungToNguoiDungNestedInput
   Roles?: Prisma.RolesUpdateOneRequiredWithoutNguoiDungNestedInput
+  Phong?: Prisma.PhongUpdateManyWithoutNguoiDungNestedInput
+  ThanhToan?: Prisma.ThanhToanUpdateManyWithoutNguoiDungNestedInput
+  ThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDung?: Prisma.ThanhVienVipUpdateManyWithoutNguoiDung_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungNestedInput
+  ThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDung?: Prisma.ThanhVienVipUpdateOneWithoutNguoiDung_ThanhVienVip_ma_nguoi_dungToNguoiDungNestedInput
+  ThongBao?: Prisma.ThongBaoUpdateManyWithoutNguoiDungNestedInput
+  Voucher?: Prisma.VoucherUpdateManyWithoutNguoiDungNestedInput
+  VoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDung?: Prisma.VoucherKhachHangUpdateManyWithoutNguoiDung_VoucherKhachHang_nguoi_cap_idToNguoiDungNestedInput
+  VoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDung?: Prisma.VoucherKhachHangUpdateManyWithoutNguoiDung_VoucherKhachHang_ma_nguoi_dungToNguoiDungNestedInput
+  YeuThich?: Prisma.YeuThichUpdateManyWithoutNguoiDungNestedInput
 }
 
 export type NguoiDungUncheckedUpdateWithoutDatPhongInput = {
@@ -842,6 +1349,243 @@ export type NguoiDungUncheckedUpdateWithoutDatPhongInput = {
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   avatar?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   BinhLuan?: Prisma.BinhLuanUncheckedUpdateManyWithoutNguoiDungNestedInput
+  DangKyChuPhong?: Prisma.DangKyChuPhongUncheckedUpdateManyWithoutNguoiDungNestedInput
+  DatPhong_DatPhong_nguoi_huy_idToNguoiDung?: Prisma.DatPhongUncheckedUpdateManyWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungNestedInput
+  HoanTien_HoanTien_nguoi_xu_ly_idToNguoiDung?: Prisma.HoanTienUncheckedUpdateManyWithoutNguoiDung_HoanTien_nguoi_xu_ly_idToNguoiDungNestedInput
+  HoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDung?: Prisma.HoanTienUncheckedUpdateManyWithoutNguoiDung_HoanTien_ma_nguoi_yeu_cauToNguoiDungNestedInput
+  LichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDung?: Prisma.LichSuHangVipUncheckedUpdateManyWithoutNguoiDung_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungNestedInput
+  LichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDung?: Prisma.LichSuHangVipUncheckedUpdateManyWithoutNguoiDung_LichSuHangVip_ma_nguoi_dungToNguoiDungNestedInput
+  Phong?: Prisma.PhongUncheckedUpdateManyWithoutNguoiDungNestedInput
+  ThanhToan?: Prisma.ThanhToanUncheckedUpdateManyWithoutNguoiDungNestedInput
+  ThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDung?: Prisma.ThanhVienVipUncheckedUpdateManyWithoutNguoiDung_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungNestedInput
+  ThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDung?: Prisma.ThanhVienVipUncheckedUpdateOneWithoutNguoiDung_ThanhVienVip_ma_nguoi_dungToNguoiDungNestedInput
+  ThongBao?: Prisma.ThongBaoUncheckedUpdateManyWithoutNguoiDungNestedInput
+  Voucher?: Prisma.VoucherUncheckedUpdateManyWithoutNguoiDungNestedInput
+  VoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDung?: Prisma.VoucherKhachHangUncheckedUpdateManyWithoutNguoiDung_VoucherKhachHang_nguoi_cap_idToNguoiDungNestedInput
+  VoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDung?: Prisma.VoucherKhachHangUncheckedUpdateManyWithoutNguoiDung_VoucherKhachHang_ma_nguoi_dungToNguoiDungNestedInput
+  YeuThich?: Prisma.YeuThichUncheckedUpdateManyWithoutNguoiDungNestedInput
+}
+
+export type NguoiDungUpsertWithoutDatPhong_DatPhong_nguoi_huy_idToNguoiDungInput = {
+  update: Prisma.XOR<Prisma.NguoiDungUpdateWithoutDatPhong_DatPhong_nguoi_huy_idToNguoiDungInput, Prisma.NguoiDungUncheckedUpdateWithoutDatPhong_DatPhong_nguoi_huy_idToNguoiDungInput>
+  create: Prisma.XOR<Prisma.NguoiDungCreateWithoutDatPhong_DatPhong_nguoi_huy_idToNguoiDungInput, Prisma.NguoiDungUncheckedCreateWithoutDatPhong_DatPhong_nguoi_huy_idToNguoiDungInput>
+  where?: Prisma.NguoiDungWhereInput
+}
+
+export type NguoiDungUpdateToOneWithWhereWithoutDatPhong_DatPhong_nguoi_huy_idToNguoiDungInput = {
+  where?: Prisma.NguoiDungWhereInput
+  data: Prisma.XOR<Prisma.NguoiDungUpdateWithoutDatPhong_DatPhong_nguoi_huy_idToNguoiDungInput, Prisma.NguoiDungUncheckedUpdateWithoutDatPhong_DatPhong_nguoi_huy_idToNguoiDungInput>
+}
+
+export type NguoiDungUpdateWithoutDatPhong_DatPhong_nguoi_huy_idToNguoiDungInput = {
+  name?: Prisma.StringFieldUpdateOperationsInput | string
+  email?: Prisma.StringFieldUpdateOperationsInput | string
+  pass_word?: Prisma.StringFieldUpdateOperationsInput | string
+  phone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  birth_day?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  gender?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  deletedBy?: Prisma.IntFieldUpdateOperationsInput | number
+  isDeleted?: Prisma.BoolFieldUpdateOperationsInput | boolean
+  deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  avatar?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  BinhLuan?: Prisma.BinhLuanUpdateManyWithoutNguoiDungNestedInput
+  DangKyChuPhong?: Prisma.DangKyChuPhongUpdateManyWithoutNguoiDungNestedInput
+  DatPhong?: Prisma.DatPhongUpdateManyWithoutNguoiDungNestedInput
+  HoanTien_HoanTien_nguoi_xu_ly_idToNguoiDung?: Prisma.HoanTienUpdateManyWithoutNguoiDung_HoanTien_nguoi_xu_ly_idToNguoiDungNestedInput
+  HoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDung?: Prisma.HoanTienUpdateManyWithoutNguoiDung_HoanTien_ma_nguoi_yeu_cauToNguoiDungNestedInput
+  LichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDung?: Prisma.LichSuHangVipUpdateManyWithoutNguoiDung_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungNestedInput
+  LichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDung?: Prisma.LichSuHangVipUpdateManyWithoutNguoiDung_LichSuHangVip_ma_nguoi_dungToNguoiDungNestedInput
+  Roles?: Prisma.RolesUpdateOneRequiredWithoutNguoiDungNestedInput
+  Phong?: Prisma.PhongUpdateManyWithoutNguoiDungNestedInput
+  ThanhToan?: Prisma.ThanhToanUpdateManyWithoutNguoiDungNestedInput
+  ThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDung?: Prisma.ThanhVienVipUpdateManyWithoutNguoiDung_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungNestedInput
+  ThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDung?: Prisma.ThanhVienVipUpdateOneWithoutNguoiDung_ThanhVienVip_ma_nguoi_dungToNguoiDungNestedInput
+  ThongBao?: Prisma.ThongBaoUpdateManyWithoutNguoiDungNestedInput
+  Voucher?: Prisma.VoucherUpdateManyWithoutNguoiDungNestedInput
+  VoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDung?: Prisma.VoucherKhachHangUpdateManyWithoutNguoiDung_VoucherKhachHang_nguoi_cap_idToNguoiDungNestedInput
+  VoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDung?: Prisma.VoucherKhachHangUpdateManyWithoutNguoiDung_VoucherKhachHang_ma_nguoi_dungToNguoiDungNestedInput
+  YeuThich?: Prisma.YeuThichUpdateManyWithoutNguoiDungNestedInput
+}
+
+export type NguoiDungUncheckedUpdateWithoutDatPhong_DatPhong_nguoi_huy_idToNguoiDungInput = {
+  id?: Prisma.IntFieldUpdateOperationsInput | number
+  name?: Prisma.StringFieldUpdateOperationsInput | string
+  email?: Prisma.StringFieldUpdateOperationsInput | string
+  pass_word?: Prisma.StringFieldUpdateOperationsInput | string
+  phone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  birth_day?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  gender?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  roleId?: Prisma.IntFieldUpdateOperationsInput | number
+  deletedBy?: Prisma.IntFieldUpdateOperationsInput | number
+  isDeleted?: Prisma.BoolFieldUpdateOperationsInput | boolean
+  deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  avatar?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  BinhLuan?: Prisma.BinhLuanUncheckedUpdateManyWithoutNguoiDungNestedInput
+  DangKyChuPhong?: Prisma.DangKyChuPhongUncheckedUpdateManyWithoutNguoiDungNestedInput
+  DatPhong?: Prisma.DatPhongUncheckedUpdateManyWithoutNguoiDungNestedInput
+  HoanTien_HoanTien_nguoi_xu_ly_idToNguoiDung?: Prisma.HoanTienUncheckedUpdateManyWithoutNguoiDung_HoanTien_nguoi_xu_ly_idToNguoiDungNestedInput
+  HoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDung?: Prisma.HoanTienUncheckedUpdateManyWithoutNguoiDung_HoanTien_ma_nguoi_yeu_cauToNguoiDungNestedInput
+  LichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDung?: Prisma.LichSuHangVipUncheckedUpdateManyWithoutNguoiDung_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungNestedInput
+  LichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDung?: Prisma.LichSuHangVipUncheckedUpdateManyWithoutNguoiDung_LichSuHangVip_ma_nguoi_dungToNguoiDungNestedInput
+  Phong?: Prisma.PhongUncheckedUpdateManyWithoutNguoiDungNestedInput
+  ThanhToan?: Prisma.ThanhToanUncheckedUpdateManyWithoutNguoiDungNestedInput
+  ThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDung?: Prisma.ThanhVienVipUncheckedUpdateManyWithoutNguoiDung_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungNestedInput
+  ThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDung?: Prisma.ThanhVienVipUncheckedUpdateOneWithoutNguoiDung_ThanhVienVip_ma_nguoi_dungToNguoiDungNestedInput
+  ThongBao?: Prisma.ThongBaoUncheckedUpdateManyWithoutNguoiDungNestedInput
+  Voucher?: Prisma.VoucherUncheckedUpdateManyWithoutNguoiDungNestedInput
+  VoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDung?: Prisma.VoucherKhachHangUncheckedUpdateManyWithoutNguoiDung_VoucherKhachHang_nguoi_cap_idToNguoiDungNestedInput
+  VoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDung?: Prisma.VoucherKhachHangUncheckedUpdateManyWithoutNguoiDung_VoucherKhachHang_ma_nguoi_dungToNguoiDungNestedInput
+  YeuThich?: Prisma.YeuThichUncheckedUpdateManyWithoutNguoiDungNestedInput
+}
+
+export type NguoiDungCreateWithoutPhongInput = {
+  name: string
+  email: string
+  pass_word: string
+  phone?: string | null
+  birth_day?: Date | string | null
+  gender?: boolean | null
+  deletedBy?: number
+  isDeleted?: boolean
+  deletedAt?: Date | string | null
+  createdAt?: Date | string
+  updatedAt?: Date | string
+  avatar?: string | null
+  BinhLuan?: Prisma.BinhLuanCreateNestedManyWithoutNguoiDungInput
+  DangKyChuPhong?: Prisma.DangKyChuPhongCreateNestedManyWithoutNguoiDungInput
+  DatPhong?: Prisma.DatPhongCreateNestedManyWithoutNguoiDungInput
+  DatPhong_DatPhong_nguoi_huy_idToNguoiDung?: Prisma.DatPhongCreateNestedManyWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungInput
+  HoanTien_HoanTien_nguoi_xu_ly_idToNguoiDung?: Prisma.HoanTienCreateNestedManyWithoutNguoiDung_HoanTien_nguoi_xu_ly_idToNguoiDungInput
+  HoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDung?: Prisma.HoanTienCreateNestedManyWithoutNguoiDung_HoanTien_ma_nguoi_yeu_cauToNguoiDungInput
+  LichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDung?: Prisma.LichSuHangVipCreateNestedManyWithoutNguoiDung_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungInput
+  LichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDung?: Prisma.LichSuHangVipCreateNestedManyWithoutNguoiDung_LichSuHangVip_ma_nguoi_dungToNguoiDungInput
+  Roles?: Prisma.RolesCreateNestedOneWithoutNguoiDungInput
+  ThanhToan?: Prisma.ThanhToanCreateNestedManyWithoutNguoiDungInput
+  ThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDung?: Prisma.ThanhVienVipCreateNestedManyWithoutNguoiDung_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungInput
+  ThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDung?: Prisma.ThanhVienVipCreateNestedOneWithoutNguoiDung_ThanhVienVip_ma_nguoi_dungToNguoiDungInput
+  ThongBao?: Prisma.ThongBaoCreateNestedManyWithoutNguoiDungInput
+  Voucher?: Prisma.VoucherCreateNestedManyWithoutNguoiDungInput
+  VoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDung?: Prisma.VoucherKhachHangCreateNestedManyWithoutNguoiDung_VoucherKhachHang_nguoi_cap_idToNguoiDungInput
+  VoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDung?: Prisma.VoucherKhachHangCreateNestedManyWithoutNguoiDung_VoucherKhachHang_ma_nguoi_dungToNguoiDungInput
+  YeuThich?: Prisma.YeuThichCreateNestedManyWithoutNguoiDungInput
+}
+
+export type NguoiDungUncheckedCreateWithoutPhongInput = {
+  id?: number
+  name: string
+  email: string
+  pass_word: string
+  phone?: string | null
+  birth_day?: Date | string | null
+  gender?: boolean | null
+  roleId?: number
+  deletedBy?: number
+  isDeleted?: boolean
+  deletedAt?: Date | string | null
+  createdAt?: Date | string
+  updatedAt?: Date | string
+  avatar?: string | null
+  BinhLuan?: Prisma.BinhLuanUncheckedCreateNestedManyWithoutNguoiDungInput
+  DangKyChuPhong?: Prisma.DangKyChuPhongUncheckedCreateNestedManyWithoutNguoiDungInput
+  DatPhong?: Prisma.DatPhongUncheckedCreateNestedManyWithoutNguoiDungInput
+  DatPhong_DatPhong_nguoi_huy_idToNguoiDung?: Prisma.DatPhongUncheckedCreateNestedManyWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungInput
+  HoanTien_HoanTien_nguoi_xu_ly_idToNguoiDung?: Prisma.HoanTienUncheckedCreateNestedManyWithoutNguoiDung_HoanTien_nguoi_xu_ly_idToNguoiDungInput
+  HoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDung?: Prisma.HoanTienUncheckedCreateNestedManyWithoutNguoiDung_HoanTien_ma_nguoi_yeu_cauToNguoiDungInput
+  LichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDung?: Prisma.LichSuHangVipUncheckedCreateNestedManyWithoutNguoiDung_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungInput
+  LichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDung?: Prisma.LichSuHangVipUncheckedCreateNestedManyWithoutNguoiDung_LichSuHangVip_ma_nguoi_dungToNguoiDungInput
+  ThanhToan?: Prisma.ThanhToanUncheckedCreateNestedManyWithoutNguoiDungInput
+  ThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDung?: Prisma.ThanhVienVipUncheckedCreateNestedManyWithoutNguoiDung_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungInput
+  ThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDung?: Prisma.ThanhVienVipUncheckedCreateNestedOneWithoutNguoiDung_ThanhVienVip_ma_nguoi_dungToNguoiDungInput
+  ThongBao?: Prisma.ThongBaoUncheckedCreateNestedManyWithoutNguoiDungInput
+  Voucher?: Prisma.VoucherUncheckedCreateNestedManyWithoutNguoiDungInput
+  VoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDung?: Prisma.VoucherKhachHangUncheckedCreateNestedManyWithoutNguoiDung_VoucherKhachHang_nguoi_cap_idToNguoiDungInput
+  VoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDung?: Prisma.VoucherKhachHangUncheckedCreateNestedManyWithoutNguoiDung_VoucherKhachHang_ma_nguoi_dungToNguoiDungInput
+  YeuThich?: Prisma.YeuThichUncheckedCreateNestedManyWithoutNguoiDungInput
+}
+
+export type NguoiDungCreateOrConnectWithoutPhongInput = {
+  where: Prisma.NguoiDungWhereUniqueInput
+  create: Prisma.XOR<Prisma.NguoiDungCreateWithoutPhongInput, Prisma.NguoiDungUncheckedCreateWithoutPhongInput>
+}
+
+export type NguoiDungUpsertWithoutPhongInput = {
+  update: Prisma.XOR<Prisma.NguoiDungUpdateWithoutPhongInput, Prisma.NguoiDungUncheckedUpdateWithoutPhongInput>
+  create: Prisma.XOR<Prisma.NguoiDungCreateWithoutPhongInput, Prisma.NguoiDungUncheckedCreateWithoutPhongInput>
+  where?: Prisma.NguoiDungWhereInput
+}
+
+export type NguoiDungUpdateToOneWithWhereWithoutPhongInput = {
+  where?: Prisma.NguoiDungWhereInput
+  data: Prisma.XOR<Prisma.NguoiDungUpdateWithoutPhongInput, Prisma.NguoiDungUncheckedUpdateWithoutPhongInput>
+}
+
+export type NguoiDungUpdateWithoutPhongInput = {
+  name?: Prisma.StringFieldUpdateOperationsInput | string
+  email?: Prisma.StringFieldUpdateOperationsInput | string
+  pass_word?: Prisma.StringFieldUpdateOperationsInput | string
+  phone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  birth_day?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  gender?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  deletedBy?: Prisma.IntFieldUpdateOperationsInput | number
+  isDeleted?: Prisma.BoolFieldUpdateOperationsInput | boolean
+  deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  avatar?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  BinhLuan?: Prisma.BinhLuanUpdateManyWithoutNguoiDungNestedInput
+  DangKyChuPhong?: Prisma.DangKyChuPhongUpdateManyWithoutNguoiDungNestedInput
+  DatPhong?: Prisma.DatPhongUpdateManyWithoutNguoiDungNestedInput
+  DatPhong_DatPhong_nguoi_huy_idToNguoiDung?: Prisma.DatPhongUpdateManyWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungNestedInput
+  HoanTien_HoanTien_nguoi_xu_ly_idToNguoiDung?: Prisma.HoanTienUpdateManyWithoutNguoiDung_HoanTien_nguoi_xu_ly_idToNguoiDungNestedInput
+  HoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDung?: Prisma.HoanTienUpdateManyWithoutNguoiDung_HoanTien_ma_nguoi_yeu_cauToNguoiDungNestedInput
+  LichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDung?: Prisma.LichSuHangVipUpdateManyWithoutNguoiDung_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungNestedInput
+  LichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDung?: Prisma.LichSuHangVipUpdateManyWithoutNguoiDung_LichSuHangVip_ma_nguoi_dungToNguoiDungNestedInput
+  Roles?: Prisma.RolesUpdateOneRequiredWithoutNguoiDungNestedInput
+  ThanhToan?: Prisma.ThanhToanUpdateManyWithoutNguoiDungNestedInput
+  ThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDung?: Prisma.ThanhVienVipUpdateManyWithoutNguoiDung_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungNestedInput
+  ThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDung?: Prisma.ThanhVienVipUpdateOneWithoutNguoiDung_ThanhVienVip_ma_nguoi_dungToNguoiDungNestedInput
+  ThongBao?: Prisma.ThongBaoUpdateManyWithoutNguoiDungNestedInput
+  Voucher?: Prisma.VoucherUpdateManyWithoutNguoiDungNestedInput
+  VoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDung?: Prisma.VoucherKhachHangUpdateManyWithoutNguoiDung_VoucherKhachHang_nguoi_cap_idToNguoiDungNestedInput
+  VoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDung?: Prisma.VoucherKhachHangUpdateManyWithoutNguoiDung_VoucherKhachHang_ma_nguoi_dungToNguoiDungNestedInput
+  YeuThich?: Prisma.YeuThichUpdateManyWithoutNguoiDungNestedInput
+}
+
+export type NguoiDungUncheckedUpdateWithoutPhongInput = {
+  id?: Prisma.IntFieldUpdateOperationsInput | number
+  name?: Prisma.StringFieldUpdateOperationsInput | string
+  email?: Prisma.StringFieldUpdateOperationsInput | string
+  pass_word?: Prisma.StringFieldUpdateOperationsInput | string
+  phone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  birth_day?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  gender?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  roleId?: Prisma.IntFieldUpdateOperationsInput | number
+  deletedBy?: Prisma.IntFieldUpdateOperationsInput | number
+  isDeleted?: Prisma.BoolFieldUpdateOperationsInput | boolean
+  deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  avatar?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  BinhLuan?: Prisma.BinhLuanUncheckedUpdateManyWithoutNguoiDungNestedInput
+  DangKyChuPhong?: Prisma.DangKyChuPhongUncheckedUpdateManyWithoutNguoiDungNestedInput
+  DatPhong?: Prisma.DatPhongUncheckedUpdateManyWithoutNguoiDungNestedInput
+  DatPhong_DatPhong_nguoi_huy_idToNguoiDung?: Prisma.DatPhongUncheckedUpdateManyWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungNestedInput
+  HoanTien_HoanTien_nguoi_xu_ly_idToNguoiDung?: Prisma.HoanTienUncheckedUpdateManyWithoutNguoiDung_HoanTien_nguoi_xu_ly_idToNguoiDungNestedInput
+  HoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDung?: Prisma.HoanTienUncheckedUpdateManyWithoutNguoiDung_HoanTien_ma_nguoi_yeu_cauToNguoiDungNestedInput
+  LichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDung?: Prisma.LichSuHangVipUncheckedUpdateManyWithoutNguoiDung_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungNestedInput
+  LichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDung?: Prisma.LichSuHangVipUncheckedUpdateManyWithoutNguoiDung_LichSuHangVip_ma_nguoi_dungToNguoiDungNestedInput
+  ThanhToan?: Prisma.ThanhToanUncheckedUpdateManyWithoutNguoiDungNestedInput
+  ThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDung?: Prisma.ThanhVienVipUncheckedUpdateManyWithoutNguoiDung_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungNestedInput
+  ThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDung?: Prisma.ThanhVienVipUncheckedUpdateOneWithoutNguoiDung_ThanhVienVip_ma_nguoi_dungToNguoiDungNestedInput
+  ThongBao?: Prisma.ThongBaoUncheckedUpdateManyWithoutNguoiDungNestedInput
+  Voucher?: Prisma.VoucherUncheckedUpdateManyWithoutNguoiDungNestedInput
+  VoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDung?: Prisma.VoucherKhachHangUncheckedUpdateManyWithoutNguoiDung_VoucherKhachHang_nguoi_cap_idToNguoiDungNestedInput
+  VoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDung?: Prisma.VoucherKhachHangUncheckedUpdateManyWithoutNguoiDung_VoucherKhachHang_ma_nguoi_dungToNguoiDungNestedInput
+  YeuThich?: Prisma.YeuThichUncheckedUpdateManyWithoutNguoiDungNestedInput
 }
 
 export type NguoiDungCreateWithoutRolesInput = {
@@ -858,7 +1602,22 @@ export type NguoiDungCreateWithoutRolesInput = {
   updatedAt?: Date | string
   avatar?: string | null
   BinhLuan?: Prisma.BinhLuanCreateNestedManyWithoutNguoiDungInput
+  DangKyChuPhong?: Prisma.DangKyChuPhongCreateNestedManyWithoutNguoiDungInput
   DatPhong?: Prisma.DatPhongCreateNestedManyWithoutNguoiDungInput
+  DatPhong_DatPhong_nguoi_huy_idToNguoiDung?: Prisma.DatPhongCreateNestedManyWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungInput
+  HoanTien_HoanTien_nguoi_xu_ly_idToNguoiDung?: Prisma.HoanTienCreateNestedManyWithoutNguoiDung_HoanTien_nguoi_xu_ly_idToNguoiDungInput
+  HoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDung?: Prisma.HoanTienCreateNestedManyWithoutNguoiDung_HoanTien_ma_nguoi_yeu_cauToNguoiDungInput
+  LichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDung?: Prisma.LichSuHangVipCreateNestedManyWithoutNguoiDung_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungInput
+  LichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDung?: Prisma.LichSuHangVipCreateNestedManyWithoutNguoiDung_LichSuHangVip_ma_nguoi_dungToNguoiDungInput
+  Phong?: Prisma.PhongCreateNestedManyWithoutNguoiDungInput
+  ThanhToan?: Prisma.ThanhToanCreateNestedManyWithoutNguoiDungInput
+  ThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDung?: Prisma.ThanhVienVipCreateNestedManyWithoutNguoiDung_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungInput
+  ThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDung?: Prisma.ThanhVienVipCreateNestedOneWithoutNguoiDung_ThanhVienVip_ma_nguoi_dungToNguoiDungInput
+  ThongBao?: Prisma.ThongBaoCreateNestedManyWithoutNguoiDungInput
+  Voucher?: Prisma.VoucherCreateNestedManyWithoutNguoiDungInput
+  VoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDung?: Prisma.VoucherKhachHangCreateNestedManyWithoutNguoiDung_VoucherKhachHang_nguoi_cap_idToNguoiDungInput
+  VoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDung?: Prisma.VoucherKhachHangCreateNestedManyWithoutNguoiDung_VoucherKhachHang_ma_nguoi_dungToNguoiDungInput
+  YeuThich?: Prisma.YeuThichCreateNestedManyWithoutNguoiDungInput
 }
 
 export type NguoiDungUncheckedCreateWithoutRolesInput = {
@@ -876,7 +1635,22 @@ export type NguoiDungUncheckedCreateWithoutRolesInput = {
   updatedAt?: Date | string
   avatar?: string | null
   BinhLuan?: Prisma.BinhLuanUncheckedCreateNestedManyWithoutNguoiDungInput
+  DangKyChuPhong?: Prisma.DangKyChuPhongUncheckedCreateNestedManyWithoutNguoiDungInput
   DatPhong?: Prisma.DatPhongUncheckedCreateNestedManyWithoutNguoiDungInput
+  DatPhong_DatPhong_nguoi_huy_idToNguoiDung?: Prisma.DatPhongUncheckedCreateNestedManyWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungInput
+  HoanTien_HoanTien_nguoi_xu_ly_idToNguoiDung?: Prisma.HoanTienUncheckedCreateNestedManyWithoutNguoiDung_HoanTien_nguoi_xu_ly_idToNguoiDungInput
+  HoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDung?: Prisma.HoanTienUncheckedCreateNestedManyWithoutNguoiDung_HoanTien_ma_nguoi_yeu_cauToNguoiDungInput
+  LichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDung?: Prisma.LichSuHangVipUncheckedCreateNestedManyWithoutNguoiDung_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungInput
+  LichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDung?: Prisma.LichSuHangVipUncheckedCreateNestedManyWithoutNguoiDung_LichSuHangVip_ma_nguoi_dungToNguoiDungInput
+  Phong?: Prisma.PhongUncheckedCreateNestedManyWithoutNguoiDungInput
+  ThanhToan?: Prisma.ThanhToanUncheckedCreateNestedManyWithoutNguoiDungInput
+  ThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDung?: Prisma.ThanhVienVipUncheckedCreateNestedManyWithoutNguoiDung_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungInput
+  ThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDung?: Prisma.ThanhVienVipUncheckedCreateNestedOneWithoutNguoiDung_ThanhVienVip_ma_nguoi_dungToNguoiDungInput
+  ThongBao?: Prisma.ThongBaoUncheckedCreateNestedManyWithoutNguoiDungInput
+  Voucher?: Prisma.VoucherUncheckedCreateNestedManyWithoutNguoiDungInput
+  VoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDung?: Prisma.VoucherKhachHangUncheckedCreateNestedManyWithoutNguoiDung_VoucherKhachHang_nguoi_cap_idToNguoiDungInput
+  VoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDung?: Prisma.VoucherKhachHangUncheckedCreateNestedManyWithoutNguoiDung_VoucherKhachHang_ma_nguoi_dungToNguoiDungInput
+  YeuThich?: Prisma.YeuThichUncheckedCreateNestedManyWithoutNguoiDungInput
 }
 
 export type NguoiDungCreateOrConnectWithoutRolesInput = {
@@ -925,6 +1699,1904 @@ export type NguoiDungScalarWhereInput = {
   avatar?: Prisma.StringNullableFilter<"NguoiDung"> | string | null
 }
 
+export type NguoiDungCreateWithoutThanhToanInput = {
+  name: string
+  email: string
+  pass_word: string
+  phone?: string | null
+  birth_day?: Date | string | null
+  gender?: boolean | null
+  deletedBy?: number
+  isDeleted?: boolean
+  deletedAt?: Date | string | null
+  createdAt?: Date | string
+  updatedAt?: Date | string
+  avatar?: string | null
+  BinhLuan?: Prisma.BinhLuanCreateNestedManyWithoutNguoiDungInput
+  DangKyChuPhong?: Prisma.DangKyChuPhongCreateNestedManyWithoutNguoiDungInput
+  DatPhong?: Prisma.DatPhongCreateNestedManyWithoutNguoiDungInput
+  DatPhong_DatPhong_nguoi_huy_idToNguoiDung?: Prisma.DatPhongCreateNestedManyWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungInput
+  HoanTien_HoanTien_nguoi_xu_ly_idToNguoiDung?: Prisma.HoanTienCreateNestedManyWithoutNguoiDung_HoanTien_nguoi_xu_ly_idToNguoiDungInput
+  HoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDung?: Prisma.HoanTienCreateNestedManyWithoutNguoiDung_HoanTien_ma_nguoi_yeu_cauToNguoiDungInput
+  LichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDung?: Prisma.LichSuHangVipCreateNestedManyWithoutNguoiDung_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungInput
+  LichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDung?: Prisma.LichSuHangVipCreateNestedManyWithoutNguoiDung_LichSuHangVip_ma_nguoi_dungToNguoiDungInput
+  Roles?: Prisma.RolesCreateNestedOneWithoutNguoiDungInput
+  Phong?: Prisma.PhongCreateNestedManyWithoutNguoiDungInput
+  ThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDung?: Prisma.ThanhVienVipCreateNestedManyWithoutNguoiDung_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungInput
+  ThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDung?: Prisma.ThanhVienVipCreateNestedOneWithoutNguoiDung_ThanhVienVip_ma_nguoi_dungToNguoiDungInput
+  ThongBao?: Prisma.ThongBaoCreateNestedManyWithoutNguoiDungInput
+  Voucher?: Prisma.VoucherCreateNestedManyWithoutNguoiDungInput
+  VoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDung?: Prisma.VoucherKhachHangCreateNestedManyWithoutNguoiDung_VoucherKhachHang_nguoi_cap_idToNguoiDungInput
+  VoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDung?: Prisma.VoucherKhachHangCreateNestedManyWithoutNguoiDung_VoucherKhachHang_ma_nguoi_dungToNguoiDungInput
+  YeuThich?: Prisma.YeuThichCreateNestedManyWithoutNguoiDungInput
+}
+
+export type NguoiDungUncheckedCreateWithoutThanhToanInput = {
+  id?: number
+  name: string
+  email: string
+  pass_word: string
+  phone?: string | null
+  birth_day?: Date | string | null
+  gender?: boolean | null
+  roleId?: number
+  deletedBy?: number
+  isDeleted?: boolean
+  deletedAt?: Date | string | null
+  createdAt?: Date | string
+  updatedAt?: Date | string
+  avatar?: string | null
+  BinhLuan?: Prisma.BinhLuanUncheckedCreateNestedManyWithoutNguoiDungInput
+  DangKyChuPhong?: Prisma.DangKyChuPhongUncheckedCreateNestedManyWithoutNguoiDungInput
+  DatPhong?: Prisma.DatPhongUncheckedCreateNestedManyWithoutNguoiDungInput
+  DatPhong_DatPhong_nguoi_huy_idToNguoiDung?: Prisma.DatPhongUncheckedCreateNestedManyWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungInput
+  HoanTien_HoanTien_nguoi_xu_ly_idToNguoiDung?: Prisma.HoanTienUncheckedCreateNestedManyWithoutNguoiDung_HoanTien_nguoi_xu_ly_idToNguoiDungInput
+  HoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDung?: Prisma.HoanTienUncheckedCreateNestedManyWithoutNguoiDung_HoanTien_ma_nguoi_yeu_cauToNguoiDungInput
+  LichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDung?: Prisma.LichSuHangVipUncheckedCreateNestedManyWithoutNguoiDung_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungInput
+  LichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDung?: Prisma.LichSuHangVipUncheckedCreateNestedManyWithoutNguoiDung_LichSuHangVip_ma_nguoi_dungToNguoiDungInput
+  Phong?: Prisma.PhongUncheckedCreateNestedManyWithoutNguoiDungInput
+  ThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDung?: Prisma.ThanhVienVipUncheckedCreateNestedManyWithoutNguoiDung_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungInput
+  ThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDung?: Prisma.ThanhVienVipUncheckedCreateNestedOneWithoutNguoiDung_ThanhVienVip_ma_nguoi_dungToNguoiDungInput
+  ThongBao?: Prisma.ThongBaoUncheckedCreateNestedManyWithoutNguoiDungInput
+  Voucher?: Prisma.VoucherUncheckedCreateNestedManyWithoutNguoiDungInput
+  VoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDung?: Prisma.VoucherKhachHangUncheckedCreateNestedManyWithoutNguoiDung_VoucherKhachHang_nguoi_cap_idToNguoiDungInput
+  VoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDung?: Prisma.VoucherKhachHangUncheckedCreateNestedManyWithoutNguoiDung_VoucherKhachHang_ma_nguoi_dungToNguoiDungInput
+  YeuThich?: Prisma.YeuThichUncheckedCreateNestedManyWithoutNguoiDungInput
+}
+
+export type NguoiDungCreateOrConnectWithoutThanhToanInput = {
+  where: Prisma.NguoiDungWhereUniqueInput
+  create: Prisma.XOR<Prisma.NguoiDungCreateWithoutThanhToanInput, Prisma.NguoiDungUncheckedCreateWithoutThanhToanInput>
+}
+
+export type NguoiDungUpsertWithoutThanhToanInput = {
+  update: Prisma.XOR<Prisma.NguoiDungUpdateWithoutThanhToanInput, Prisma.NguoiDungUncheckedUpdateWithoutThanhToanInput>
+  create: Prisma.XOR<Prisma.NguoiDungCreateWithoutThanhToanInput, Prisma.NguoiDungUncheckedCreateWithoutThanhToanInput>
+  where?: Prisma.NguoiDungWhereInput
+}
+
+export type NguoiDungUpdateToOneWithWhereWithoutThanhToanInput = {
+  where?: Prisma.NguoiDungWhereInput
+  data: Prisma.XOR<Prisma.NguoiDungUpdateWithoutThanhToanInput, Prisma.NguoiDungUncheckedUpdateWithoutThanhToanInput>
+}
+
+export type NguoiDungUpdateWithoutThanhToanInput = {
+  name?: Prisma.StringFieldUpdateOperationsInput | string
+  email?: Prisma.StringFieldUpdateOperationsInput | string
+  pass_word?: Prisma.StringFieldUpdateOperationsInput | string
+  phone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  birth_day?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  gender?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  deletedBy?: Prisma.IntFieldUpdateOperationsInput | number
+  isDeleted?: Prisma.BoolFieldUpdateOperationsInput | boolean
+  deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  avatar?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  BinhLuan?: Prisma.BinhLuanUpdateManyWithoutNguoiDungNestedInput
+  DangKyChuPhong?: Prisma.DangKyChuPhongUpdateManyWithoutNguoiDungNestedInput
+  DatPhong?: Prisma.DatPhongUpdateManyWithoutNguoiDungNestedInput
+  DatPhong_DatPhong_nguoi_huy_idToNguoiDung?: Prisma.DatPhongUpdateManyWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungNestedInput
+  HoanTien_HoanTien_nguoi_xu_ly_idToNguoiDung?: Prisma.HoanTienUpdateManyWithoutNguoiDung_HoanTien_nguoi_xu_ly_idToNguoiDungNestedInput
+  HoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDung?: Prisma.HoanTienUpdateManyWithoutNguoiDung_HoanTien_ma_nguoi_yeu_cauToNguoiDungNestedInput
+  LichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDung?: Prisma.LichSuHangVipUpdateManyWithoutNguoiDung_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungNestedInput
+  LichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDung?: Prisma.LichSuHangVipUpdateManyWithoutNguoiDung_LichSuHangVip_ma_nguoi_dungToNguoiDungNestedInput
+  Roles?: Prisma.RolesUpdateOneRequiredWithoutNguoiDungNestedInput
+  Phong?: Prisma.PhongUpdateManyWithoutNguoiDungNestedInput
+  ThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDung?: Prisma.ThanhVienVipUpdateManyWithoutNguoiDung_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungNestedInput
+  ThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDung?: Prisma.ThanhVienVipUpdateOneWithoutNguoiDung_ThanhVienVip_ma_nguoi_dungToNguoiDungNestedInput
+  ThongBao?: Prisma.ThongBaoUpdateManyWithoutNguoiDungNestedInput
+  Voucher?: Prisma.VoucherUpdateManyWithoutNguoiDungNestedInput
+  VoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDung?: Prisma.VoucherKhachHangUpdateManyWithoutNguoiDung_VoucherKhachHang_nguoi_cap_idToNguoiDungNestedInput
+  VoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDung?: Prisma.VoucherKhachHangUpdateManyWithoutNguoiDung_VoucherKhachHang_ma_nguoi_dungToNguoiDungNestedInput
+  YeuThich?: Prisma.YeuThichUpdateManyWithoutNguoiDungNestedInput
+}
+
+export type NguoiDungUncheckedUpdateWithoutThanhToanInput = {
+  id?: Prisma.IntFieldUpdateOperationsInput | number
+  name?: Prisma.StringFieldUpdateOperationsInput | string
+  email?: Prisma.StringFieldUpdateOperationsInput | string
+  pass_word?: Prisma.StringFieldUpdateOperationsInput | string
+  phone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  birth_day?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  gender?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  roleId?: Prisma.IntFieldUpdateOperationsInput | number
+  deletedBy?: Prisma.IntFieldUpdateOperationsInput | number
+  isDeleted?: Prisma.BoolFieldUpdateOperationsInput | boolean
+  deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  avatar?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  BinhLuan?: Prisma.BinhLuanUncheckedUpdateManyWithoutNguoiDungNestedInput
+  DangKyChuPhong?: Prisma.DangKyChuPhongUncheckedUpdateManyWithoutNguoiDungNestedInput
+  DatPhong?: Prisma.DatPhongUncheckedUpdateManyWithoutNguoiDungNestedInput
+  DatPhong_DatPhong_nguoi_huy_idToNguoiDung?: Prisma.DatPhongUncheckedUpdateManyWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungNestedInput
+  HoanTien_HoanTien_nguoi_xu_ly_idToNguoiDung?: Prisma.HoanTienUncheckedUpdateManyWithoutNguoiDung_HoanTien_nguoi_xu_ly_idToNguoiDungNestedInput
+  HoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDung?: Prisma.HoanTienUncheckedUpdateManyWithoutNguoiDung_HoanTien_ma_nguoi_yeu_cauToNguoiDungNestedInput
+  LichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDung?: Prisma.LichSuHangVipUncheckedUpdateManyWithoutNguoiDung_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungNestedInput
+  LichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDung?: Prisma.LichSuHangVipUncheckedUpdateManyWithoutNguoiDung_LichSuHangVip_ma_nguoi_dungToNguoiDungNestedInput
+  Phong?: Prisma.PhongUncheckedUpdateManyWithoutNguoiDungNestedInput
+  ThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDung?: Prisma.ThanhVienVipUncheckedUpdateManyWithoutNguoiDung_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungNestedInput
+  ThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDung?: Prisma.ThanhVienVipUncheckedUpdateOneWithoutNguoiDung_ThanhVienVip_ma_nguoi_dungToNguoiDungNestedInput
+  ThongBao?: Prisma.ThongBaoUncheckedUpdateManyWithoutNguoiDungNestedInput
+  Voucher?: Prisma.VoucherUncheckedUpdateManyWithoutNguoiDungNestedInput
+  VoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDung?: Prisma.VoucherKhachHangUncheckedUpdateManyWithoutNguoiDung_VoucherKhachHang_nguoi_cap_idToNguoiDungNestedInput
+  VoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDung?: Prisma.VoucherKhachHangUncheckedUpdateManyWithoutNguoiDung_VoucherKhachHang_ma_nguoi_dungToNguoiDungNestedInput
+  YeuThich?: Prisma.YeuThichUncheckedUpdateManyWithoutNguoiDungNestedInput
+}
+
+export type NguoiDungCreateWithoutDangKyChuPhongInput = {
+  name: string
+  email: string
+  pass_word: string
+  phone?: string | null
+  birth_day?: Date | string | null
+  gender?: boolean | null
+  deletedBy?: number
+  isDeleted?: boolean
+  deletedAt?: Date | string | null
+  createdAt?: Date | string
+  updatedAt?: Date | string
+  avatar?: string | null
+  BinhLuan?: Prisma.BinhLuanCreateNestedManyWithoutNguoiDungInput
+  DatPhong?: Prisma.DatPhongCreateNestedManyWithoutNguoiDungInput
+  DatPhong_DatPhong_nguoi_huy_idToNguoiDung?: Prisma.DatPhongCreateNestedManyWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungInput
+  HoanTien_HoanTien_nguoi_xu_ly_idToNguoiDung?: Prisma.HoanTienCreateNestedManyWithoutNguoiDung_HoanTien_nguoi_xu_ly_idToNguoiDungInput
+  HoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDung?: Prisma.HoanTienCreateNestedManyWithoutNguoiDung_HoanTien_ma_nguoi_yeu_cauToNguoiDungInput
+  LichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDung?: Prisma.LichSuHangVipCreateNestedManyWithoutNguoiDung_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungInput
+  LichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDung?: Prisma.LichSuHangVipCreateNestedManyWithoutNguoiDung_LichSuHangVip_ma_nguoi_dungToNguoiDungInput
+  Roles?: Prisma.RolesCreateNestedOneWithoutNguoiDungInput
+  Phong?: Prisma.PhongCreateNestedManyWithoutNguoiDungInput
+  ThanhToan?: Prisma.ThanhToanCreateNestedManyWithoutNguoiDungInput
+  ThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDung?: Prisma.ThanhVienVipCreateNestedManyWithoutNguoiDung_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungInput
+  ThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDung?: Prisma.ThanhVienVipCreateNestedOneWithoutNguoiDung_ThanhVienVip_ma_nguoi_dungToNguoiDungInput
+  ThongBao?: Prisma.ThongBaoCreateNestedManyWithoutNguoiDungInput
+  Voucher?: Prisma.VoucherCreateNestedManyWithoutNguoiDungInput
+  VoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDung?: Prisma.VoucherKhachHangCreateNestedManyWithoutNguoiDung_VoucherKhachHang_nguoi_cap_idToNguoiDungInput
+  VoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDung?: Prisma.VoucherKhachHangCreateNestedManyWithoutNguoiDung_VoucherKhachHang_ma_nguoi_dungToNguoiDungInput
+  YeuThich?: Prisma.YeuThichCreateNestedManyWithoutNguoiDungInput
+}
+
+export type NguoiDungUncheckedCreateWithoutDangKyChuPhongInput = {
+  id?: number
+  name: string
+  email: string
+  pass_word: string
+  phone?: string | null
+  birth_day?: Date | string | null
+  gender?: boolean | null
+  roleId?: number
+  deletedBy?: number
+  isDeleted?: boolean
+  deletedAt?: Date | string | null
+  createdAt?: Date | string
+  updatedAt?: Date | string
+  avatar?: string | null
+  BinhLuan?: Prisma.BinhLuanUncheckedCreateNestedManyWithoutNguoiDungInput
+  DatPhong?: Prisma.DatPhongUncheckedCreateNestedManyWithoutNguoiDungInput
+  DatPhong_DatPhong_nguoi_huy_idToNguoiDung?: Prisma.DatPhongUncheckedCreateNestedManyWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungInput
+  HoanTien_HoanTien_nguoi_xu_ly_idToNguoiDung?: Prisma.HoanTienUncheckedCreateNestedManyWithoutNguoiDung_HoanTien_nguoi_xu_ly_idToNguoiDungInput
+  HoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDung?: Prisma.HoanTienUncheckedCreateNestedManyWithoutNguoiDung_HoanTien_ma_nguoi_yeu_cauToNguoiDungInput
+  LichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDung?: Prisma.LichSuHangVipUncheckedCreateNestedManyWithoutNguoiDung_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungInput
+  LichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDung?: Prisma.LichSuHangVipUncheckedCreateNestedManyWithoutNguoiDung_LichSuHangVip_ma_nguoi_dungToNguoiDungInput
+  Phong?: Prisma.PhongUncheckedCreateNestedManyWithoutNguoiDungInput
+  ThanhToan?: Prisma.ThanhToanUncheckedCreateNestedManyWithoutNguoiDungInput
+  ThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDung?: Prisma.ThanhVienVipUncheckedCreateNestedManyWithoutNguoiDung_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungInput
+  ThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDung?: Prisma.ThanhVienVipUncheckedCreateNestedOneWithoutNguoiDung_ThanhVienVip_ma_nguoi_dungToNguoiDungInput
+  ThongBao?: Prisma.ThongBaoUncheckedCreateNestedManyWithoutNguoiDungInput
+  Voucher?: Prisma.VoucherUncheckedCreateNestedManyWithoutNguoiDungInput
+  VoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDung?: Prisma.VoucherKhachHangUncheckedCreateNestedManyWithoutNguoiDung_VoucherKhachHang_nguoi_cap_idToNguoiDungInput
+  VoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDung?: Prisma.VoucherKhachHangUncheckedCreateNestedManyWithoutNguoiDung_VoucherKhachHang_ma_nguoi_dungToNguoiDungInput
+  YeuThich?: Prisma.YeuThichUncheckedCreateNestedManyWithoutNguoiDungInput
+}
+
+export type NguoiDungCreateOrConnectWithoutDangKyChuPhongInput = {
+  where: Prisma.NguoiDungWhereUniqueInput
+  create: Prisma.XOR<Prisma.NguoiDungCreateWithoutDangKyChuPhongInput, Prisma.NguoiDungUncheckedCreateWithoutDangKyChuPhongInput>
+}
+
+export type NguoiDungUpsertWithoutDangKyChuPhongInput = {
+  update: Prisma.XOR<Prisma.NguoiDungUpdateWithoutDangKyChuPhongInput, Prisma.NguoiDungUncheckedUpdateWithoutDangKyChuPhongInput>
+  create: Prisma.XOR<Prisma.NguoiDungCreateWithoutDangKyChuPhongInput, Prisma.NguoiDungUncheckedCreateWithoutDangKyChuPhongInput>
+  where?: Prisma.NguoiDungWhereInput
+}
+
+export type NguoiDungUpdateToOneWithWhereWithoutDangKyChuPhongInput = {
+  where?: Prisma.NguoiDungWhereInput
+  data: Prisma.XOR<Prisma.NguoiDungUpdateWithoutDangKyChuPhongInput, Prisma.NguoiDungUncheckedUpdateWithoutDangKyChuPhongInput>
+}
+
+export type NguoiDungUpdateWithoutDangKyChuPhongInput = {
+  name?: Prisma.StringFieldUpdateOperationsInput | string
+  email?: Prisma.StringFieldUpdateOperationsInput | string
+  pass_word?: Prisma.StringFieldUpdateOperationsInput | string
+  phone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  birth_day?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  gender?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  deletedBy?: Prisma.IntFieldUpdateOperationsInput | number
+  isDeleted?: Prisma.BoolFieldUpdateOperationsInput | boolean
+  deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  avatar?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  BinhLuan?: Prisma.BinhLuanUpdateManyWithoutNguoiDungNestedInput
+  DatPhong?: Prisma.DatPhongUpdateManyWithoutNguoiDungNestedInput
+  DatPhong_DatPhong_nguoi_huy_idToNguoiDung?: Prisma.DatPhongUpdateManyWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungNestedInput
+  HoanTien_HoanTien_nguoi_xu_ly_idToNguoiDung?: Prisma.HoanTienUpdateManyWithoutNguoiDung_HoanTien_nguoi_xu_ly_idToNguoiDungNestedInput
+  HoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDung?: Prisma.HoanTienUpdateManyWithoutNguoiDung_HoanTien_ma_nguoi_yeu_cauToNguoiDungNestedInput
+  LichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDung?: Prisma.LichSuHangVipUpdateManyWithoutNguoiDung_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungNestedInput
+  LichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDung?: Prisma.LichSuHangVipUpdateManyWithoutNguoiDung_LichSuHangVip_ma_nguoi_dungToNguoiDungNestedInput
+  Roles?: Prisma.RolesUpdateOneRequiredWithoutNguoiDungNestedInput
+  Phong?: Prisma.PhongUpdateManyWithoutNguoiDungNestedInput
+  ThanhToan?: Prisma.ThanhToanUpdateManyWithoutNguoiDungNestedInput
+  ThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDung?: Prisma.ThanhVienVipUpdateManyWithoutNguoiDung_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungNestedInput
+  ThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDung?: Prisma.ThanhVienVipUpdateOneWithoutNguoiDung_ThanhVienVip_ma_nguoi_dungToNguoiDungNestedInput
+  ThongBao?: Prisma.ThongBaoUpdateManyWithoutNguoiDungNestedInput
+  Voucher?: Prisma.VoucherUpdateManyWithoutNguoiDungNestedInput
+  VoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDung?: Prisma.VoucherKhachHangUpdateManyWithoutNguoiDung_VoucherKhachHang_nguoi_cap_idToNguoiDungNestedInput
+  VoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDung?: Prisma.VoucherKhachHangUpdateManyWithoutNguoiDung_VoucherKhachHang_ma_nguoi_dungToNguoiDungNestedInput
+  YeuThich?: Prisma.YeuThichUpdateManyWithoutNguoiDungNestedInput
+}
+
+export type NguoiDungUncheckedUpdateWithoutDangKyChuPhongInput = {
+  id?: Prisma.IntFieldUpdateOperationsInput | number
+  name?: Prisma.StringFieldUpdateOperationsInput | string
+  email?: Prisma.StringFieldUpdateOperationsInput | string
+  pass_word?: Prisma.StringFieldUpdateOperationsInput | string
+  phone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  birth_day?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  gender?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  roleId?: Prisma.IntFieldUpdateOperationsInput | number
+  deletedBy?: Prisma.IntFieldUpdateOperationsInput | number
+  isDeleted?: Prisma.BoolFieldUpdateOperationsInput | boolean
+  deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  avatar?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  BinhLuan?: Prisma.BinhLuanUncheckedUpdateManyWithoutNguoiDungNestedInput
+  DatPhong?: Prisma.DatPhongUncheckedUpdateManyWithoutNguoiDungNestedInput
+  DatPhong_DatPhong_nguoi_huy_idToNguoiDung?: Prisma.DatPhongUncheckedUpdateManyWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungNestedInput
+  HoanTien_HoanTien_nguoi_xu_ly_idToNguoiDung?: Prisma.HoanTienUncheckedUpdateManyWithoutNguoiDung_HoanTien_nguoi_xu_ly_idToNguoiDungNestedInput
+  HoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDung?: Prisma.HoanTienUncheckedUpdateManyWithoutNguoiDung_HoanTien_ma_nguoi_yeu_cauToNguoiDungNestedInput
+  LichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDung?: Prisma.LichSuHangVipUncheckedUpdateManyWithoutNguoiDung_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungNestedInput
+  LichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDung?: Prisma.LichSuHangVipUncheckedUpdateManyWithoutNguoiDung_LichSuHangVip_ma_nguoi_dungToNguoiDungNestedInput
+  Phong?: Prisma.PhongUncheckedUpdateManyWithoutNguoiDungNestedInput
+  ThanhToan?: Prisma.ThanhToanUncheckedUpdateManyWithoutNguoiDungNestedInput
+  ThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDung?: Prisma.ThanhVienVipUncheckedUpdateManyWithoutNguoiDung_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungNestedInput
+  ThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDung?: Prisma.ThanhVienVipUncheckedUpdateOneWithoutNguoiDung_ThanhVienVip_ma_nguoi_dungToNguoiDungNestedInput
+  ThongBao?: Prisma.ThongBaoUncheckedUpdateManyWithoutNguoiDungNestedInput
+  Voucher?: Prisma.VoucherUncheckedUpdateManyWithoutNguoiDungNestedInput
+  VoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDung?: Prisma.VoucherKhachHangUncheckedUpdateManyWithoutNguoiDung_VoucherKhachHang_nguoi_cap_idToNguoiDungNestedInput
+  VoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDung?: Prisma.VoucherKhachHangUncheckedUpdateManyWithoutNguoiDung_VoucherKhachHang_ma_nguoi_dungToNguoiDungNestedInput
+  YeuThich?: Prisma.YeuThichUncheckedUpdateManyWithoutNguoiDungNestedInput
+}
+
+export type NguoiDungCreateWithoutThongBaoInput = {
+  name: string
+  email: string
+  pass_word: string
+  phone?: string | null
+  birth_day?: Date | string | null
+  gender?: boolean | null
+  deletedBy?: number
+  isDeleted?: boolean
+  deletedAt?: Date | string | null
+  createdAt?: Date | string
+  updatedAt?: Date | string
+  avatar?: string | null
+  BinhLuan?: Prisma.BinhLuanCreateNestedManyWithoutNguoiDungInput
+  DangKyChuPhong?: Prisma.DangKyChuPhongCreateNestedManyWithoutNguoiDungInput
+  DatPhong?: Prisma.DatPhongCreateNestedManyWithoutNguoiDungInput
+  DatPhong_DatPhong_nguoi_huy_idToNguoiDung?: Prisma.DatPhongCreateNestedManyWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungInput
+  HoanTien_HoanTien_nguoi_xu_ly_idToNguoiDung?: Prisma.HoanTienCreateNestedManyWithoutNguoiDung_HoanTien_nguoi_xu_ly_idToNguoiDungInput
+  HoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDung?: Prisma.HoanTienCreateNestedManyWithoutNguoiDung_HoanTien_ma_nguoi_yeu_cauToNguoiDungInput
+  LichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDung?: Prisma.LichSuHangVipCreateNestedManyWithoutNguoiDung_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungInput
+  LichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDung?: Prisma.LichSuHangVipCreateNestedManyWithoutNguoiDung_LichSuHangVip_ma_nguoi_dungToNguoiDungInput
+  Roles?: Prisma.RolesCreateNestedOneWithoutNguoiDungInput
+  Phong?: Prisma.PhongCreateNestedManyWithoutNguoiDungInput
+  ThanhToan?: Prisma.ThanhToanCreateNestedManyWithoutNguoiDungInput
+  ThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDung?: Prisma.ThanhVienVipCreateNestedManyWithoutNguoiDung_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungInput
+  ThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDung?: Prisma.ThanhVienVipCreateNestedOneWithoutNguoiDung_ThanhVienVip_ma_nguoi_dungToNguoiDungInput
+  Voucher?: Prisma.VoucherCreateNestedManyWithoutNguoiDungInput
+  VoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDung?: Prisma.VoucherKhachHangCreateNestedManyWithoutNguoiDung_VoucherKhachHang_nguoi_cap_idToNguoiDungInput
+  VoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDung?: Prisma.VoucherKhachHangCreateNestedManyWithoutNguoiDung_VoucherKhachHang_ma_nguoi_dungToNguoiDungInput
+  YeuThich?: Prisma.YeuThichCreateNestedManyWithoutNguoiDungInput
+}
+
+export type NguoiDungUncheckedCreateWithoutThongBaoInput = {
+  id?: number
+  name: string
+  email: string
+  pass_word: string
+  phone?: string | null
+  birth_day?: Date | string | null
+  gender?: boolean | null
+  roleId?: number
+  deletedBy?: number
+  isDeleted?: boolean
+  deletedAt?: Date | string | null
+  createdAt?: Date | string
+  updatedAt?: Date | string
+  avatar?: string | null
+  BinhLuan?: Prisma.BinhLuanUncheckedCreateNestedManyWithoutNguoiDungInput
+  DangKyChuPhong?: Prisma.DangKyChuPhongUncheckedCreateNestedManyWithoutNguoiDungInput
+  DatPhong?: Prisma.DatPhongUncheckedCreateNestedManyWithoutNguoiDungInput
+  DatPhong_DatPhong_nguoi_huy_idToNguoiDung?: Prisma.DatPhongUncheckedCreateNestedManyWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungInput
+  HoanTien_HoanTien_nguoi_xu_ly_idToNguoiDung?: Prisma.HoanTienUncheckedCreateNestedManyWithoutNguoiDung_HoanTien_nguoi_xu_ly_idToNguoiDungInput
+  HoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDung?: Prisma.HoanTienUncheckedCreateNestedManyWithoutNguoiDung_HoanTien_ma_nguoi_yeu_cauToNguoiDungInput
+  LichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDung?: Prisma.LichSuHangVipUncheckedCreateNestedManyWithoutNguoiDung_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungInput
+  LichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDung?: Prisma.LichSuHangVipUncheckedCreateNestedManyWithoutNguoiDung_LichSuHangVip_ma_nguoi_dungToNguoiDungInput
+  Phong?: Prisma.PhongUncheckedCreateNestedManyWithoutNguoiDungInput
+  ThanhToan?: Prisma.ThanhToanUncheckedCreateNestedManyWithoutNguoiDungInput
+  ThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDung?: Prisma.ThanhVienVipUncheckedCreateNestedManyWithoutNguoiDung_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungInput
+  ThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDung?: Prisma.ThanhVienVipUncheckedCreateNestedOneWithoutNguoiDung_ThanhVienVip_ma_nguoi_dungToNguoiDungInput
+  Voucher?: Prisma.VoucherUncheckedCreateNestedManyWithoutNguoiDungInput
+  VoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDung?: Prisma.VoucherKhachHangUncheckedCreateNestedManyWithoutNguoiDung_VoucherKhachHang_nguoi_cap_idToNguoiDungInput
+  VoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDung?: Prisma.VoucherKhachHangUncheckedCreateNestedManyWithoutNguoiDung_VoucherKhachHang_ma_nguoi_dungToNguoiDungInput
+  YeuThich?: Prisma.YeuThichUncheckedCreateNestedManyWithoutNguoiDungInput
+}
+
+export type NguoiDungCreateOrConnectWithoutThongBaoInput = {
+  where: Prisma.NguoiDungWhereUniqueInput
+  create: Prisma.XOR<Prisma.NguoiDungCreateWithoutThongBaoInput, Prisma.NguoiDungUncheckedCreateWithoutThongBaoInput>
+}
+
+export type NguoiDungUpsertWithoutThongBaoInput = {
+  update: Prisma.XOR<Prisma.NguoiDungUpdateWithoutThongBaoInput, Prisma.NguoiDungUncheckedUpdateWithoutThongBaoInput>
+  create: Prisma.XOR<Prisma.NguoiDungCreateWithoutThongBaoInput, Prisma.NguoiDungUncheckedCreateWithoutThongBaoInput>
+  where?: Prisma.NguoiDungWhereInput
+}
+
+export type NguoiDungUpdateToOneWithWhereWithoutThongBaoInput = {
+  where?: Prisma.NguoiDungWhereInput
+  data: Prisma.XOR<Prisma.NguoiDungUpdateWithoutThongBaoInput, Prisma.NguoiDungUncheckedUpdateWithoutThongBaoInput>
+}
+
+export type NguoiDungUpdateWithoutThongBaoInput = {
+  name?: Prisma.StringFieldUpdateOperationsInput | string
+  email?: Prisma.StringFieldUpdateOperationsInput | string
+  pass_word?: Prisma.StringFieldUpdateOperationsInput | string
+  phone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  birth_day?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  gender?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  deletedBy?: Prisma.IntFieldUpdateOperationsInput | number
+  isDeleted?: Prisma.BoolFieldUpdateOperationsInput | boolean
+  deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  avatar?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  BinhLuan?: Prisma.BinhLuanUpdateManyWithoutNguoiDungNestedInput
+  DangKyChuPhong?: Prisma.DangKyChuPhongUpdateManyWithoutNguoiDungNestedInput
+  DatPhong?: Prisma.DatPhongUpdateManyWithoutNguoiDungNestedInput
+  DatPhong_DatPhong_nguoi_huy_idToNguoiDung?: Prisma.DatPhongUpdateManyWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungNestedInput
+  HoanTien_HoanTien_nguoi_xu_ly_idToNguoiDung?: Prisma.HoanTienUpdateManyWithoutNguoiDung_HoanTien_nguoi_xu_ly_idToNguoiDungNestedInput
+  HoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDung?: Prisma.HoanTienUpdateManyWithoutNguoiDung_HoanTien_ma_nguoi_yeu_cauToNguoiDungNestedInput
+  LichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDung?: Prisma.LichSuHangVipUpdateManyWithoutNguoiDung_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungNestedInput
+  LichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDung?: Prisma.LichSuHangVipUpdateManyWithoutNguoiDung_LichSuHangVip_ma_nguoi_dungToNguoiDungNestedInput
+  Roles?: Prisma.RolesUpdateOneRequiredWithoutNguoiDungNestedInput
+  Phong?: Prisma.PhongUpdateManyWithoutNguoiDungNestedInput
+  ThanhToan?: Prisma.ThanhToanUpdateManyWithoutNguoiDungNestedInput
+  ThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDung?: Prisma.ThanhVienVipUpdateManyWithoutNguoiDung_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungNestedInput
+  ThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDung?: Prisma.ThanhVienVipUpdateOneWithoutNguoiDung_ThanhVienVip_ma_nguoi_dungToNguoiDungNestedInput
+  Voucher?: Prisma.VoucherUpdateManyWithoutNguoiDungNestedInput
+  VoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDung?: Prisma.VoucherKhachHangUpdateManyWithoutNguoiDung_VoucherKhachHang_nguoi_cap_idToNguoiDungNestedInput
+  VoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDung?: Prisma.VoucherKhachHangUpdateManyWithoutNguoiDung_VoucherKhachHang_ma_nguoi_dungToNguoiDungNestedInput
+  YeuThich?: Prisma.YeuThichUpdateManyWithoutNguoiDungNestedInput
+}
+
+export type NguoiDungUncheckedUpdateWithoutThongBaoInput = {
+  id?: Prisma.IntFieldUpdateOperationsInput | number
+  name?: Prisma.StringFieldUpdateOperationsInput | string
+  email?: Prisma.StringFieldUpdateOperationsInput | string
+  pass_word?: Prisma.StringFieldUpdateOperationsInput | string
+  phone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  birth_day?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  gender?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  roleId?: Prisma.IntFieldUpdateOperationsInput | number
+  deletedBy?: Prisma.IntFieldUpdateOperationsInput | number
+  isDeleted?: Prisma.BoolFieldUpdateOperationsInput | boolean
+  deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  avatar?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  BinhLuan?: Prisma.BinhLuanUncheckedUpdateManyWithoutNguoiDungNestedInput
+  DangKyChuPhong?: Prisma.DangKyChuPhongUncheckedUpdateManyWithoutNguoiDungNestedInput
+  DatPhong?: Prisma.DatPhongUncheckedUpdateManyWithoutNguoiDungNestedInput
+  DatPhong_DatPhong_nguoi_huy_idToNguoiDung?: Prisma.DatPhongUncheckedUpdateManyWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungNestedInput
+  HoanTien_HoanTien_nguoi_xu_ly_idToNguoiDung?: Prisma.HoanTienUncheckedUpdateManyWithoutNguoiDung_HoanTien_nguoi_xu_ly_idToNguoiDungNestedInput
+  HoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDung?: Prisma.HoanTienUncheckedUpdateManyWithoutNguoiDung_HoanTien_ma_nguoi_yeu_cauToNguoiDungNestedInput
+  LichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDung?: Prisma.LichSuHangVipUncheckedUpdateManyWithoutNguoiDung_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungNestedInput
+  LichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDung?: Prisma.LichSuHangVipUncheckedUpdateManyWithoutNguoiDung_LichSuHangVip_ma_nguoi_dungToNguoiDungNestedInput
+  Phong?: Prisma.PhongUncheckedUpdateManyWithoutNguoiDungNestedInput
+  ThanhToan?: Prisma.ThanhToanUncheckedUpdateManyWithoutNguoiDungNestedInput
+  ThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDung?: Prisma.ThanhVienVipUncheckedUpdateManyWithoutNguoiDung_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungNestedInput
+  ThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDung?: Prisma.ThanhVienVipUncheckedUpdateOneWithoutNguoiDung_ThanhVienVip_ma_nguoi_dungToNguoiDungNestedInput
+  Voucher?: Prisma.VoucherUncheckedUpdateManyWithoutNguoiDungNestedInput
+  VoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDung?: Prisma.VoucherKhachHangUncheckedUpdateManyWithoutNguoiDung_VoucherKhachHang_nguoi_cap_idToNguoiDungNestedInput
+  VoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDung?: Prisma.VoucherKhachHangUncheckedUpdateManyWithoutNguoiDung_VoucherKhachHang_ma_nguoi_dungToNguoiDungNestedInput
+  YeuThich?: Prisma.YeuThichUncheckedUpdateManyWithoutNguoiDungNestedInput
+}
+
+export type NguoiDungCreateWithoutYeuThichInput = {
+  name: string
+  email: string
+  pass_word: string
+  phone?: string | null
+  birth_day?: Date | string | null
+  gender?: boolean | null
+  deletedBy?: number
+  isDeleted?: boolean
+  deletedAt?: Date | string | null
+  createdAt?: Date | string
+  updatedAt?: Date | string
+  avatar?: string | null
+  BinhLuan?: Prisma.BinhLuanCreateNestedManyWithoutNguoiDungInput
+  DangKyChuPhong?: Prisma.DangKyChuPhongCreateNestedManyWithoutNguoiDungInput
+  DatPhong?: Prisma.DatPhongCreateNestedManyWithoutNguoiDungInput
+  DatPhong_DatPhong_nguoi_huy_idToNguoiDung?: Prisma.DatPhongCreateNestedManyWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungInput
+  HoanTien_HoanTien_nguoi_xu_ly_idToNguoiDung?: Prisma.HoanTienCreateNestedManyWithoutNguoiDung_HoanTien_nguoi_xu_ly_idToNguoiDungInput
+  HoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDung?: Prisma.HoanTienCreateNestedManyWithoutNguoiDung_HoanTien_ma_nguoi_yeu_cauToNguoiDungInput
+  LichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDung?: Prisma.LichSuHangVipCreateNestedManyWithoutNguoiDung_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungInput
+  LichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDung?: Prisma.LichSuHangVipCreateNestedManyWithoutNguoiDung_LichSuHangVip_ma_nguoi_dungToNguoiDungInput
+  Roles?: Prisma.RolesCreateNestedOneWithoutNguoiDungInput
+  Phong?: Prisma.PhongCreateNestedManyWithoutNguoiDungInput
+  ThanhToan?: Prisma.ThanhToanCreateNestedManyWithoutNguoiDungInput
+  ThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDung?: Prisma.ThanhVienVipCreateNestedManyWithoutNguoiDung_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungInput
+  ThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDung?: Prisma.ThanhVienVipCreateNestedOneWithoutNguoiDung_ThanhVienVip_ma_nguoi_dungToNguoiDungInput
+  ThongBao?: Prisma.ThongBaoCreateNestedManyWithoutNguoiDungInput
+  Voucher?: Prisma.VoucherCreateNestedManyWithoutNguoiDungInput
+  VoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDung?: Prisma.VoucherKhachHangCreateNestedManyWithoutNguoiDung_VoucherKhachHang_nguoi_cap_idToNguoiDungInput
+  VoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDung?: Prisma.VoucherKhachHangCreateNestedManyWithoutNguoiDung_VoucherKhachHang_ma_nguoi_dungToNguoiDungInput
+}
+
+export type NguoiDungUncheckedCreateWithoutYeuThichInput = {
+  id?: number
+  name: string
+  email: string
+  pass_word: string
+  phone?: string | null
+  birth_day?: Date | string | null
+  gender?: boolean | null
+  roleId?: number
+  deletedBy?: number
+  isDeleted?: boolean
+  deletedAt?: Date | string | null
+  createdAt?: Date | string
+  updatedAt?: Date | string
+  avatar?: string | null
+  BinhLuan?: Prisma.BinhLuanUncheckedCreateNestedManyWithoutNguoiDungInput
+  DangKyChuPhong?: Prisma.DangKyChuPhongUncheckedCreateNestedManyWithoutNguoiDungInput
+  DatPhong?: Prisma.DatPhongUncheckedCreateNestedManyWithoutNguoiDungInput
+  DatPhong_DatPhong_nguoi_huy_idToNguoiDung?: Prisma.DatPhongUncheckedCreateNestedManyWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungInput
+  HoanTien_HoanTien_nguoi_xu_ly_idToNguoiDung?: Prisma.HoanTienUncheckedCreateNestedManyWithoutNguoiDung_HoanTien_nguoi_xu_ly_idToNguoiDungInput
+  HoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDung?: Prisma.HoanTienUncheckedCreateNestedManyWithoutNguoiDung_HoanTien_ma_nguoi_yeu_cauToNguoiDungInput
+  LichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDung?: Prisma.LichSuHangVipUncheckedCreateNestedManyWithoutNguoiDung_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungInput
+  LichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDung?: Prisma.LichSuHangVipUncheckedCreateNestedManyWithoutNguoiDung_LichSuHangVip_ma_nguoi_dungToNguoiDungInput
+  Phong?: Prisma.PhongUncheckedCreateNestedManyWithoutNguoiDungInput
+  ThanhToan?: Prisma.ThanhToanUncheckedCreateNestedManyWithoutNguoiDungInput
+  ThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDung?: Prisma.ThanhVienVipUncheckedCreateNestedManyWithoutNguoiDung_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungInput
+  ThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDung?: Prisma.ThanhVienVipUncheckedCreateNestedOneWithoutNguoiDung_ThanhVienVip_ma_nguoi_dungToNguoiDungInput
+  ThongBao?: Prisma.ThongBaoUncheckedCreateNestedManyWithoutNguoiDungInput
+  Voucher?: Prisma.VoucherUncheckedCreateNestedManyWithoutNguoiDungInput
+  VoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDung?: Prisma.VoucherKhachHangUncheckedCreateNestedManyWithoutNguoiDung_VoucherKhachHang_nguoi_cap_idToNguoiDungInput
+  VoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDung?: Prisma.VoucherKhachHangUncheckedCreateNestedManyWithoutNguoiDung_VoucherKhachHang_ma_nguoi_dungToNguoiDungInput
+}
+
+export type NguoiDungCreateOrConnectWithoutYeuThichInput = {
+  where: Prisma.NguoiDungWhereUniqueInput
+  create: Prisma.XOR<Prisma.NguoiDungCreateWithoutYeuThichInput, Prisma.NguoiDungUncheckedCreateWithoutYeuThichInput>
+}
+
+export type NguoiDungUpsertWithoutYeuThichInput = {
+  update: Prisma.XOR<Prisma.NguoiDungUpdateWithoutYeuThichInput, Prisma.NguoiDungUncheckedUpdateWithoutYeuThichInput>
+  create: Prisma.XOR<Prisma.NguoiDungCreateWithoutYeuThichInput, Prisma.NguoiDungUncheckedCreateWithoutYeuThichInput>
+  where?: Prisma.NguoiDungWhereInput
+}
+
+export type NguoiDungUpdateToOneWithWhereWithoutYeuThichInput = {
+  where?: Prisma.NguoiDungWhereInput
+  data: Prisma.XOR<Prisma.NguoiDungUpdateWithoutYeuThichInput, Prisma.NguoiDungUncheckedUpdateWithoutYeuThichInput>
+}
+
+export type NguoiDungUpdateWithoutYeuThichInput = {
+  name?: Prisma.StringFieldUpdateOperationsInput | string
+  email?: Prisma.StringFieldUpdateOperationsInput | string
+  pass_word?: Prisma.StringFieldUpdateOperationsInput | string
+  phone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  birth_day?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  gender?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  deletedBy?: Prisma.IntFieldUpdateOperationsInput | number
+  isDeleted?: Prisma.BoolFieldUpdateOperationsInput | boolean
+  deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  avatar?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  BinhLuan?: Prisma.BinhLuanUpdateManyWithoutNguoiDungNestedInput
+  DangKyChuPhong?: Prisma.DangKyChuPhongUpdateManyWithoutNguoiDungNestedInput
+  DatPhong?: Prisma.DatPhongUpdateManyWithoutNguoiDungNestedInput
+  DatPhong_DatPhong_nguoi_huy_idToNguoiDung?: Prisma.DatPhongUpdateManyWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungNestedInput
+  HoanTien_HoanTien_nguoi_xu_ly_idToNguoiDung?: Prisma.HoanTienUpdateManyWithoutNguoiDung_HoanTien_nguoi_xu_ly_idToNguoiDungNestedInput
+  HoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDung?: Prisma.HoanTienUpdateManyWithoutNguoiDung_HoanTien_ma_nguoi_yeu_cauToNguoiDungNestedInput
+  LichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDung?: Prisma.LichSuHangVipUpdateManyWithoutNguoiDung_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungNestedInput
+  LichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDung?: Prisma.LichSuHangVipUpdateManyWithoutNguoiDung_LichSuHangVip_ma_nguoi_dungToNguoiDungNestedInput
+  Roles?: Prisma.RolesUpdateOneRequiredWithoutNguoiDungNestedInput
+  Phong?: Prisma.PhongUpdateManyWithoutNguoiDungNestedInput
+  ThanhToan?: Prisma.ThanhToanUpdateManyWithoutNguoiDungNestedInput
+  ThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDung?: Prisma.ThanhVienVipUpdateManyWithoutNguoiDung_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungNestedInput
+  ThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDung?: Prisma.ThanhVienVipUpdateOneWithoutNguoiDung_ThanhVienVip_ma_nguoi_dungToNguoiDungNestedInput
+  ThongBao?: Prisma.ThongBaoUpdateManyWithoutNguoiDungNestedInput
+  Voucher?: Prisma.VoucherUpdateManyWithoutNguoiDungNestedInput
+  VoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDung?: Prisma.VoucherKhachHangUpdateManyWithoutNguoiDung_VoucherKhachHang_nguoi_cap_idToNguoiDungNestedInput
+  VoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDung?: Prisma.VoucherKhachHangUpdateManyWithoutNguoiDung_VoucherKhachHang_ma_nguoi_dungToNguoiDungNestedInput
+}
+
+export type NguoiDungUncheckedUpdateWithoutYeuThichInput = {
+  id?: Prisma.IntFieldUpdateOperationsInput | number
+  name?: Prisma.StringFieldUpdateOperationsInput | string
+  email?: Prisma.StringFieldUpdateOperationsInput | string
+  pass_word?: Prisma.StringFieldUpdateOperationsInput | string
+  phone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  birth_day?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  gender?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  roleId?: Prisma.IntFieldUpdateOperationsInput | number
+  deletedBy?: Prisma.IntFieldUpdateOperationsInput | number
+  isDeleted?: Prisma.BoolFieldUpdateOperationsInput | boolean
+  deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  avatar?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  BinhLuan?: Prisma.BinhLuanUncheckedUpdateManyWithoutNguoiDungNestedInput
+  DangKyChuPhong?: Prisma.DangKyChuPhongUncheckedUpdateManyWithoutNguoiDungNestedInput
+  DatPhong?: Prisma.DatPhongUncheckedUpdateManyWithoutNguoiDungNestedInput
+  DatPhong_DatPhong_nguoi_huy_idToNguoiDung?: Prisma.DatPhongUncheckedUpdateManyWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungNestedInput
+  HoanTien_HoanTien_nguoi_xu_ly_idToNguoiDung?: Prisma.HoanTienUncheckedUpdateManyWithoutNguoiDung_HoanTien_nguoi_xu_ly_idToNguoiDungNestedInput
+  HoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDung?: Prisma.HoanTienUncheckedUpdateManyWithoutNguoiDung_HoanTien_ma_nguoi_yeu_cauToNguoiDungNestedInput
+  LichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDung?: Prisma.LichSuHangVipUncheckedUpdateManyWithoutNguoiDung_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungNestedInput
+  LichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDung?: Prisma.LichSuHangVipUncheckedUpdateManyWithoutNguoiDung_LichSuHangVip_ma_nguoi_dungToNguoiDungNestedInput
+  Phong?: Prisma.PhongUncheckedUpdateManyWithoutNguoiDungNestedInput
+  ThanhToan?: Prisma.ThanhToanUncheckedUpdateManyWithoutNguoiDungNestedInput
+  ThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDung?: Prisma.ThanhVienVipUncheckedUpdateManyWithoutNguoiDung_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungNestedInput
+  ThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDung?: Prisma.ThanhVienVipUncheckedUpdateOneWithoutNguoiDung_ThanhVienVip_ma_nguoi_dungToNguoiDungNestedInput
+  ThongBao?: Prisma.ThongBaoUncheckedUpdateManyWithoutNguoiDungNestedInput
+  Voucher?: Prisma.VoucherUncheckedUpdateManyWithoutNguoiDungNestedInput
+  VoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDung?: Prisma.VoucherKhachHangUncheckedUpdateManyWithoutNguoiDung_VoucherKhachHang_nguoi_cap_idToNguoiDungNestedInput
+  VoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDung?: Prisma.VoucherKhachHangUncheckedUpdateManyWithoutNguoiDung_VoucherKhachHang_ma_nguoi_dungToNguoiDungNestedInput
+}
+
+export type NguoiDungCreateWithoutHoanTien_HoanTien_nguoi_xu_ly_idToNguoiDungInput = {
+  name: string
+  email: string
+  pass_word: string
+  phone?: string | null
+  birth_day?: Date | string | null
+  gender?: boolean | null
+  deletedBy?: number
+  isDeleted?: boolean
+  deletedAt?: Date | string | null
+  createdAt?: Date | string
+  updatedAt?: Date | string
+  avatar?: string | null
+  BinhLuan?: Prisma.BinhLuanCreateNestedManyWithoutNguoiDungInput
+  DangKyChuPhong?: Prisma.DangKyChuPhongCreateNestedManyWithoutNguoiDungInput
+  DatPhong?: Prisma.DatPhongCreateNestedManyWithoutNguoiDungInput
+  DatPhong_DatPhong_nguoi_huy_idToNguoiDung?: Prisma.DatPhongCreateNestedManyWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungInput
+  HoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDung?: Prisma.HoanTienCreateNestedManyWithoutNguoiDung_HoanTien_ma_nguoi_yeu_cauToNguoiDungInput
+  LichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDung?: Prisma.LichSuHangVipCreateNestedManyWithoutNguoiDung_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungInput
+  LichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDung?: Prisma.LichSuHangVipCreateNestedManyWithoutNguoiDung_LichSuHangVip_ma_nguoi_dungToNguoiDungInput
+  Roles?: Prisma.RolesCreateNestedOneWithoutNguoiDungInput
+  Phong?: Prisma.PhongCreateNestedManyWithoutNguoiDungInput
+  ThanhToan?: Prisma.ThanhToanCreateNestedManyWithoutNguoiDungInput
+  ThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDung?: Prisma.ThanhVienVipCreateNestedManyWithoutNguoiDung_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungInput
+  ThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDung?: Prisma.ThanhVienVipCreateNestedOneWithoutNguoiDung_ThanhVienVip_ma_nguoi_dungToNguoiDungInput
+  ThongBao?: Prisma.ThongBaoCreateNestedManyWithoutNguoiDungInput
+  Voucher?: Prisma.VoucherCreateNestedManyWithoutNguoiDungInput
+  VoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDung?: Prisma.VoucherKhachHangCreateNestedManyWithoutNguoiDung_VoucherKhachHang_nguoi_cap_idToNguoiDungInput
+  VoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDung?: Prisma.VoucherKhachHangCreateNestedManyWithoutNguoiDung_VoucherKhachHang_ma_nguoi_dungToNguoiDungInput
+  YeuThich?: Prisma.YeuThichCreateNestedManyWithoutNguoiDungInput
+}
+
+export type NguoiDungUncheckedCreateWithoutHoanTien_HoanTien_nguoi_xu_ly_idToNguoiDungInput = {
+  id?: number
+  name: string
+  email: string
+  pass_word: string
+  phone?: string | null
+  birth_day?: Date | string | null
+  gender?: boolean | null
+  roleId?: number
+  deletedBy?: number
+  isDeleted?: boolean
+  deletedAt?: Date | string | null
+  createdAt?: Date | string
+  updatedAt?: Date | string
+  avatar?: string | null
+  BinhLuan?: Prisma.BinhLuanUncheckedCreateNestedManyWithoutNguoiDungInput
+  DangKyChuPhong?: Prisma.DangKyChuPhongUncheckedCreateNestedManyWithoutNguoiDungInput
+  DatPhong?: Prisma.DatPhongUncheckedCreateNestedManyWithoutNguoiDungInput
+  DatPhong_DatPhong_nguoi_huy_idToNguoiDung?: Prisma.DatPhongUncheckedCreateNestedManyWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungInput
+  HoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDung?: Prisma.HoanTienUncheckedCreateNestedManyWithoutNguoiDung_HoanTien_ma_nguoi_yeu_cauToNguoiDungInput
+  LichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDung?: Prisma.LichSuHangVipUncheckedCreateNestedManyWithoutNguoiDung_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungInput
+  LichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDung?: Prisma.LichSuHangVipUncheckedCreateNestedManyWithoutNguoiDung_LichSuHangVip_ma_nguoi_dungToNguoiDungInput
+  Phong?: Prisma.PhongUncheckedCreateNestedManyWithoutNguoiDungInput
+  ThanhToan?: Prisma.ThanhToanUncheckedCreateNestedManyWithoutNguoiDungInput
+  ThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDung?: Prisma.ThanhVienVipUncheckedCreateNestedManyWithoutNguoiDung_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungInput
+  ThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDung?: Prisma.ThanhVienVipUncheckedCreateNestedOneWithoutNguoiDung_ThanhVienVip_ma_nguoi_dungToNguoiDungInput
+  ThongBao?: Prisma.ThongBaoUncheckedCreateNestedManyWithoutNguoiDungInput
+  Voucher?: Prisma.VoucherUncheckedCreateNestedManyWithoutNguoiDungInput
+  VoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDung?: Prisma.VoucherKhachHangUncheckedCreateNestedManyWithoutNguoiDung_VoucherKhachHang_nguoi_cap_idToNguoiDungInput
+  VoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDung?: Prisma.VoucherKhachHangUncheckedCreateNestedManyWithoutNguoiDung_VoucherKhachHang_ma_nguoi_dungToNguoiDungInput
+  YeuThich?: Prisma.YeuThichUncheckedCreateNestedManyWithoutNguoiDungInput
+}
+
+export type NguoiDungCreateOrConnectWithoutHoanTien_HoanTien_nguoi_xu_ly_idToNguoiDungInput = {
+  where: Prisma.NguoiDungWhereUniqueInput
+  create: Prisma.XOR<Prisma.NguoiDungCreateWithoutHoanTien_HoanTien_nguoi_xu_ly_idToNguoiDungInput, Prisma.NguoiDungUncheckedCreateWithoutHoanTien_HoanTien_nguoi_xu_ly_idToNguoiDungInput>
+}
+
+export type NguoiDungCreateWithoutHoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDungInput = {
+  name: string
+  email: string
+  pass_word: string
+  phone?: string | null
+  birth_day?: Date | string | null
+  gender?: boolean | null
+  deletedBy?: number
+  isDeleted?: boolean
+  deletedAt?: Date | string | null
+  createdAt?: Date | string
+  updatedAt?: Date | string
+  avatar?: string | null
+  BinhLuan?: Prisma.BinhLuanCreateNestedManyWithoutNguoiDungInput
+  DangKyChuPhong?: Prisma.DangKyChuPhongCreateNestedManyWithoutNguoiDungInput
+  DatPhong?: Prisma.DatPhongCreateNestedManyWithoutNguoiDungInput
+  DatPhong_DatPhong_nguoi_huy_idToNguoiDung?: Prisma.DatPhongCreateNestedManyWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungInput
+  HoanTien_HoanTien_nguoi_xu_ly_idToNguoiDung?: Prisma.HoanTienCreateNestedManyWithoutNguoiDung_HoanTien_nguoi_xu_ly_idToNguoiDungInput
+  LichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDung?: Prisma.LichSuHangVipCreateNestedManyWithoutNguoiDung_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungInput
+  LichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDung?: Prisma.LichSuHangVipCreateNestedManyWithoutNguoiDung_LichSuHangVip_ma_nguoi_dungToNguoiDungInput
+  Roles?: Prisma.RolesCreateNestedOneWithoutNguoiDungInput
+  Phong?: Prisma.PhongCreateNestedManyWithoutNguoiDungInput
+  ThanhToan?: Prisma.ThanhToanCreateNestedManyWithoutNguoiDungInput
+  ThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDung?: Prisma.ThanhVienVipCreateNestedManyWithoutNguoiDung_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungInput
+  ThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDung?: Prisma.ThanhVienVipCreateNestedOneWithoutNguoiDung_ThanhVienVip_ma_nguoi_dungToNguoiDungInput
+  ThongBao?: Prisma.ThongBaoCreateNestedManyWithoutNguoiDungInput
+  Voucher?: Prisma.VoucherCreateNestedManyWithoutNguoiDungInput
+  VoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDung?: Prisma.VoucherKhachHangCreateNestedManyWithoutNguoiDung_VoucherKhachHang_nguoi_cap_idToNguoiDungInput
+  VoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDung?: Prisma.VoucherKhachHangCreateNestedManyWithoutNguoiDung_VoucherKhachHang_ma_nguoi_dungToNguoiDungInput
+  YeuThich?: Prisma.YeuThichCreateNestedManyWithoutNguoiDungInput
+}
+
+export type NguoiDungUncheckedCreateWithoutHoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDungInput = {
+  id?: number
+  name: string
+  email: string
+  pass_word: string
+  phone?: string | null
+  birth_day?: Date | string | null
+  gender?: boolean | null
+  roleId?: number
+  deletedBy?: number
+  isDeleted?: boolean
+  deletedAt?: Date | string | null
+  createdAt?: Date | string
+  updatedAt?: Date | string
+  avatar?: string | null
+  BinhLuan?: Prisma.BinhLuanUncheckedCreateNestedManyWithoutNguoiDungInput
+  DangKyChuPhong?: Prisma.DangKyChuPhongUncheckedCreateNestedManyWithoutNguoiDungInput
+  DatPhong?: Prisma.DatPhongUncheckedCreateNestedManyWithoutNguoiDungInput
+  DatPhong_DatPhong_nguoi_huy_idToNguoiDung?: Prisma.DatPhongUncheckedCreateNestedManyWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungInput
+  HoanTien_HoanTien_nguoi_xu_ly_idToNguoiDung?: Prisma.HoanTienUncheckedCreateNestedManyWithoutNguoiDung_HoanTien_nguoi_xu_ly_idToNguoiDungInput
+  LichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDung?: Prisma.LichSuHangVipUncheckedCreateNestedManyWithoutNguoiDung_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungInput
+  LichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDung?: Prisma.LichSuHangVipUncheckedCreateNestedManyWithoutNguoiDung_LichSuHangVip_ma_nguoi_dungToNguoiDungInput
+  Phong?: Prisma.PhongUncheckedCreateNestedManyWithoutNguoiDungInput
+  ThanhToan?: Prisma.ThanhToanUncheckedCreateNestedManyWithoutNguoiDungInput
+  ThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDung?: Prisma.ThanhVienVipUncheckedCreateNestedManyWithoutNguoiDung_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungInput
+  ThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDung?: Prisma.ThanhVienVipUncheckedCreateNestedOneWithoutNguoiDung_ThanhVienVip_ma_nguoi_dungToNguoiDungInput
+  ThongBao?: Prisma.ThongBaoUncheckedCreateNestedManyWithoutNguoiDungInput
+  Voucher?: Prisma.VoucherUncheckedCreateNestedManyWithoutNguoiDungInput
+  VoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDung?: Prisma.VoucherKhachHangUncheckedCreateNestedManyWithoutNguoiDung_VoucherKhachHang_nguoi_cap_idToNguoiDungInput
+  VoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDung?: Prisma.VoucherKhachHangUncheckedCreateNestedManyWithoutNguoiDung_VoucherKhachHang_ma_nguoi_dungToNguoiDungInput
+  YeuThich?: Prisma.YeuThichUncheckedCreateNestedManyWithoutNguoiDungInput
+}
+
+export type NguoiDungCreateOrConnectWithoutHoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDungInput = {
+  where: Prisma.NguoiDungWhereUniqueInput
+  create: Prisma.XOR<Prisma.NguoiDungCreateWithoutHoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDungInput, Prisma.NguoiDungUncheckedCreateWithoutHoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDungInput>
+}
+
+export type NguoiDungUpsertWithoutHoanTien_HoanTien_nguoi_xu_ly_idToNguoiDungInput = {
+  update: Prisma.XOR<Prisma.NguoiDungUpdateWithoutHoanTien_HoanTien_nguoi_xu_ly_idToNguoiDungInput, Prisma.NguoiDungUncheckedUpdateWithoutHoanTien_HoanTien_nguoi_xu_ly_idToNguoiDungInput>
+  create: Prisma.XOR<Prisma.NguoiDungCreateWithoutHoanTien_HoanTien_nguoi_xu_ly_idToNguoiDungInput, Prisma.NguoiDungUncheckedCreateWithoutHoanTien_HoanTien_nguoi_xu_ly_idToNguoiDungInput>
+  where?: Prisma.NguoiDungWhereInput
+}
+
+export type NguoiDungUpdateToOneWithWhereWithoutHoanTien_HoanTien_nguoi_xu_ly_idToNguoiDungInput = {
+  where?: Prisma.NguoiDungWhereInput
+  data: Prisma.XOR<Prisma.NguoiDungUpdateWithoutHoanTien_HoanTien_nguoi_xu_ly_idToNguoiDungInput, Prisma.NguoiDungUncheckedUpdateWithoutHoanTien_HoanTien_nguoi_xu_ly_idToNguoiDungInput>
+}
+
+export type NguoiDungUpdateWithoutHoanTien_HoanTien_nguoi_xu_ly_idToNguoiDungInput = {
+  name?: Prisma.StringFieldUpdateOperationsInput | string
+  email?: Prisma.StringFieldUpdateOperationsInput | string
+  pass_word?: Prisma.StringFieldUpdateOperationsInput | string
+  phone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  birth_day?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  gender?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  deletedBy?: Prisma.IntFieldUpdateOperationsInput | number
+  isDeleted?: Prisma.BoolFieldUpdateOperationsInput | boolean
+  deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  avatar?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  BinhLuan?: Prisma.BinhLuanUpdateManyWithoutNguoiDungNestedInput
+  DangKyChuPhong?: Prisma.DangKyChuPhongUpdateManyWithoutNguoiDungNestedInput
+  DatPhong?: Prisma.DatPhongUpdateManyWithoutNguoiDungNestedInput
+  DatPhong_DatPhong_nguoi_huy_idToNguoiDung?: Prisma.DatPhongUpdateManyWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungNestedInput
+  HoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDung?: Prisma.HoanTienUpdateManyWithoutNguoiDung_HoanTien_ma_nguoi_yeu_cauToNguoiDungNestedInput
+  LichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDung?: Prisma.LichSuHangVipUpdateManyWithoutNguoiDung_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungNestedInput
+  LichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDung?: Prisma.LichSuHangVipUpdateManyWithoutNguoiDung_LichSuHangVip_ma_nguoi_dungToNguoiDungNestedInput
+  Roles?: Prisma.RolesUpdateOneRequiredWithoutNguoiDungNestedInput
+  Phong?: Prisma.PhongUpdateManyWithoutNguoiDungNestedInput
+  ThanhToan?: Prisma.ThanhToanUpdateManyWithoutNguoiDungNestedInput
+  ThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDung?: Prisma.ThanhVienVipUpdateManyWithoutNguoiDung_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungNestedInput
+  ThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDung?: Prisma.ThanhVienVipUpdateOneWithoutNguoiDung_ThanhVienVip_ma_nguoi_dungToNguoiDungNestedInput
+  ThongBao?: Prisma.ThongBaoUpdateManyWithoutNguoiDungNestedInput
+  Voucher?: Prisma.VoucherUpdateManyWithoutNguoiDungNestedInput
+  VoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDung?: Prisma.VoucherKhachHangUpdateManyWithoutNguoiDung_VoucherKhachHang_nguoi_cap_idToNguoiDungNestedInput
+  VoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDung?: Prisma.VoucherKhachHangUpdateManyWithoutNguoiDung_VoucherKhachHang_ma_nguoi_dungToNguoiDungNestedInput
+  YeuThich?: Prisma.YeuThichUpdateManyWithoutNguoiDungNestedInput
+}
+
+export type NguoiDungUncheckedUpdateWithoutHoanTien_HoanTien_nguoi_xu_ly_idToNguoiDungInput = {
+  id?: Prisma.IntFieldUpdateOperationsInput | number
+  name?: Prisma.StringFieldUpdateOperationsInput | string
+  email?: Prisma.StringFieldUpdateOperationsInput | string
+  pass_word?: Prisma.StringFieldUpdateOperationsInput | string
+  phone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  birth_day?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  gender?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  roleId?: Prisma.IntFieldUpdateOperationsInput | number
+  deletedBy?: Prisma.IntFieldUpdateOperationsInput | number
+  isDeleted?: Prisma.BoolFieldUpdateOperationsInput | boolean
+  deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  avatar?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  BinhLuan?: Prisma.BinhLuanUncheckedUpdateManyWithoutNguoiDungNestedInput
+  DangKyChuPhong?: Prisma.DangKyChuPhongUncheckedUpdateManyWithoutNguoiDungNestedInput
+  DatPhong?: Prisma.DatPhongUncheckedUpdateManyWithoutNguoiDungNestedInput
+  DatPhong_DatPhong_nguoi_huy_idToNguoiDung?: Prisma.DatPhongUncheckedUpdateManyWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungNestedInput
+  HoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDung?: Prisma.HoanTienUncheckedUpdateManyWithoutNguoiDung_HoanTien_ma_nguoi_yeu_cauToNguoiDungNestedInput
+  LichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDung?: Prisma.LichSuHangVipUncheckedUpdateManyWithoutNguoiDung_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungNestedInput
+  LichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDung?: Prisma.LichSuHangVipUncheckedUpdateManyWithoutNguoiDung_LichSuHangVip_ma_nguoi_dungToNguoiDungNestedInput
+  Phong?: Prisma.PhongUncheckedUpdateManyWithoutNguoiDungNestedInput
+  ThanhToan?: Prisma.ThanhToanUncheckedUpdateManyWithoutNguoiDungNestedInput
+  ThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDung?: Prisma.ThanhVienVipUncheckedUpdateManyWithoutNguoiDung_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungNestedInput
+  ThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDung?: Prisma.ThanhVienVipUncheckedUpdateOneWithoutNguoiDung_ThanhVienVip_ma_nguoi_dungToNguoiDungNestedInput
+  ThongBao?: Prisma.ThongBaoUncheckedUpdateManyWithoutNguoiDungNestedInput
+  Voucher?: Prisma.VoucherUncheckedUpdateManyWithoutNguoiDungNestedInput
+  VoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDung?: Prisma.VoucherKhachHangUncheckedUpdateManyWithoutNguoiDung_VoucherKhachHang_nguoi_cap_idToNguoiDungNestedInput
+  VoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDung?: Prisma.VoucherKhachHangUncheckedUpdateManyWithoutNguoiDung_VoucherKhachHang_ma_nguoi_dungToNguoiDungNestedInput
+  YeuThich?: Prisma.YeuThichUncheckedUpdateManyWithoutNguoiDungNestedInput
+}
+
+export type NguoiDungUpsertWithoutHoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDungInput = {
+  update: Prisma.XOR<Prisma.NguoiDungUpdateWithoutHoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDungInput, Prisma.NguoiDungUncheckedUpdateWithoutHoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDungInput>
+  create: Prisma.XOR<Prisma.NguoiDungCreateWithoutHoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDungInput, Prisma.NguoiDungUncheckedCreateWithoutHoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDungInput>
+  where?: Prisma.NguoiDungWhereInput
+}
+
+export type NguoiDungUpdateToOneWithWhereWithoutHoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDungInput = {
+  where?: Prisma.NguoiDungWhereInput
+  data: Prisma.XOR<Prisma.NguoiDungUpdateWithoutHoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDungInput, Prisma.NguoiDungUncheckedUpdateWithoutHoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDungInput>
+}
+
+export type NguoiDungUpdateWithoutHoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDungInput = {
+  name?: Prisma.StringFieldUpdateOperationsInput | string
+  email?: Prisma.StringFieldUpdateOperationsInput | string
+  pass_word?: Prisma.StringFieldUpdateOperationsInput | string
+  phone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  birth_day?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  gender?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  deletedBy?: Prisma.IntFieldUpdateOperationsInput | number
+  isDeleted?: Prisma.BoolFieldUpdateOperationsInput | boolean
+  deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  avatar?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  BinhLuan?: Prisma.BinhLuanUpdateManyWithoutNguoiDungNestedInput
+  DangKyChuPhong?: Prisma.DangKyChuPhongUpdateManyWithoutNguoiDungNestedInput
+  DatPhong?: Prisma.DatPhongUpdateManyWithoutNguoiDungNestedInput
+  DatPhong_DatPhong_nguoi_huy_idToNguoiDung?: Prisma.DatPhongUpdateManyWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungNestedInput
+  HoanTien_HoanTien_nguoi_xu_ly_idToNguoiDung?: Prisma.HoanTienUpdateManyWithoutNguoiDung_HoanTien_nguoi_xu_ly_idToNguoiDungNestedInput
+  LichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDung?: Prisma.LichSuHangVipUpdateManyWithoutNguoiDung_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungNestedInput
+  LichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDung?: Prisma.LichSuHangVipUpdateManyWithoutNguoiDung_LichSuHangVip_ma_nguoi_dungToNguoiDungNestedInput
+  Roles?: Prisma.RolesUpdateOneRequiredWithoutNguoiDungNestedInput
+  Phong?: Prisma.PhongUpdateManyWithoutNguoiDungNestedInput
+  ThanhToan?: Prisma.ThanhToanUpdateManyWithoutNguoiDungNestedInput
+  ThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDung?: Prisma.ThanhVienVipUpdateManyWithoutNguoiDung_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungNestedInput
+  ThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDung?: Prisma.ThanhVienVipUpdateOneWithoutNguoiDung_ThanhVienVip_ma_nguoi_dungToNguoiDungNestedInput
+  ThongBao?: Prisma.ThongBaoUpdateManyWithoutNguoiDungNestedInput
+  Voucher?: Prisma.VoucherUpdateManyWithoutNguoiDungNestedInput
+  VoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDung?: Prisma.VoucherKhachHangUpdateManyWithoutNguoiDung_VoucherKhachHang_nguoi_cap_idToNguoiDungNestedInput
+  VoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDung?: Prisma.VoucherKhachHangUpdateManyWithoutNguoiDung_VoucherKhachHang_ma_nguoi_dungToNguoiDungNestedInput
+  YeuThich?: Prisma.YeuThichUpdateManyWithoutNguoiDungNestedInput
+}
+
+export type NguoiDungUncheckedUpdateWithoutHoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDungInput = {
+  id?: Prisma.IntFieldUpdateOperationsInput | number
+  name?: Prisma.StringFieldUpdateOperationsInput | string
+  email?: Prisma.StringFieldUpdateOperationsInput | string
+  pass_word?: Prisma.StringFieldUpdateOperationsInput | string
+  phone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  birth_day?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  gender?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  roleId?: Prisma.IntFieldUpdateOperationsInput | number
+  deletedBy?: Prisma.IntFieldUpdateOperationsInput | number
+  isDeleted?: Prisma.BoolFieldUpdateOperationsInput | boolean
+  deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  avatar?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  BinhLuan?: Prisma.BinhLuanUncheckedUpdateManyWithoutNguoiDungNestedInput
+  DangKyChuPhong?: Prisma.DangKyChuPhongUncheckedUpdateManyWithoutNguoiDungNestedInput
+  DatPhong?: Prisma.DatPhongUncheckedUpdateManyWithoutNguoiDungNestedInput
+  DatPhong_DatPhong_nguoi_huy_idToNguoiDung?: Prisma.DatPhongUncheckedUpdateManyWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungNestedInput
+  HoanTien_HoanTien_nguoi_xu_ly_idToNguoiDung?: Prisma.HoanTienUncheckedUpdateManyWithoutNguoiDung_HoanTien_nguoi_xu_ly_idToNguoiDungNestedInput
+  LichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDung?: Prisma.LichSuHangVipUncheckedUpdateManyWithoutNguoiDung_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungNestedInput
+  LichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDung?: Prisma.LichSuHangVipUncheckedUpdateManyWithoutNguoiDung_LichSuHangVip_ma_nguoi_dungToNguoiDungNestedInput
+  Phong?: Prisma.PhongUncheckedUpdateManyWithoutNguoiDungNestedInput
+  ThanhToan?: Prisma.ThanhToanUncheckedUpdateManyWithoutNguoiDungNestedInput
+  ThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDung?: Prisma.ThanhVienVipUncheckedUpdateManyWithoutNguoiDung_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungNestedInput
+  ThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDung?: Prisma.ThanhVienVipUncheckedUpdateOneWithoutNguoiDung_ThanhVienVip_ma_nguoi_dungToNguoiDungNestedInput
+  ThongBao?: Prisma.ThongBaoUncheckedUpdateManyWithoutNguoiDungNestedInput
+  Voucher?: Prisma.VoucherUncheckedUpdateManyWithoutNguoiDungNestedInput
+  VoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDung?: Prisma.VoucherKhachHangUncheckedUpdateManyWithoutNguoiDung_VoucherKhachHang_nguoi_cap_idToNguoiDungNestedInput
+  VoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDung?: Prisma.VoucherKhachHangUncheckedUpdateManyWithoutNguoiDung_VoucherKhachHang_ma_nguoi_dungToNguoiDungNestedInput
+  YeuThich?: Prisma.YeuThichUncheckedUpdateManyWithoutNguoiDungNestedInput
+}
+
+export type NguoiDungCreateWithoutLichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungInput = {
+  name: string
+  email: string
+  pass_word: string
+  phone?: string | null
+  birth_day?: Date | string | null
+  gender?: boolean | null
+  deletedBy?: number
+  isDeleted?: boolean
+  deletedAt?: Date | string | null
+  createdAt?: Date | string
+  updatedAt?: Date | string
+  avatar?: string | null
+  BinhLuan?: Prisma.BinhLuanCreateNestedManyWithoutNguoiDungInput
+  DangKyChuPhong?: Prisma.DangKyChuPhongCreateNestedManyWithoutNguoiDungInput
+  DatPhong?: Prisma.DatPhongCreateNestedManyWithoutNguoiDungInput
+  DatPhong_DatPhong_nguoi_huy_idToNguoiDung?: Prisma.DatPhongCreateNestedManyWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungInput
+  HoanTien_HoanTien_nguoi_xu_ly_idToNguoiDung?: Prisma.HoanTienCreateNestedManyWithoutNguoiDung_HoanTien_nguoi_xu_ly_idToNguoiDungInput
+  HoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDung?: Prisma.HoanTienCreateNestedManyWithoutNguoiDung_HoanTien_ma_nguoi_yeu_cauToNguoiDungInput
+  LichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDung?: Prisma.LichSuHangVipCreateNestedManyWithoutNguoiDung_LichSuHangVip_ma_nguoi_dungToNguoiDungInput
+  Roles?: Prisma.RolesCreateNestedOneWithoutNguoiDungInput
+  Phong?: Prisma.PhongCreateNestedManyWithoutNguoiDungInput
+  ThanhToan?: Prisma.ThanhToanCreateNestedManyWithoutNguoiDungInput
+  ThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDung?: Prisma.ThanhVienVipCreateNestedManyWithoutNguoiDung_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungInput
+  ThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDung?: Prisma.ThanhVienVipCreateNestedOneWithoutNguoiDung_ThanhVienVip_ma_nguoi_dungToNguoiDungInput
+  ThongBao?: Prisma.ThongBaoCreateNestedManyWithoutNguoiDungInput
+  Voucher?: Prisma.VoucherCreateNestedManyWithoutNguoiDungInput
+  VoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDung?: Prisma.VoucherKhachHangCreateNestedManyWithoutNguoiDung_VoucherKhachHang_nguoi_cap_idToNguoiDungInput
+  VoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDung?: Prisma.VoucherKhachHangCreateNestedManyWithoutNguoiDung_VoucherKhachHang_ma_nguoi_dungToNguoiDungInput
+  YeuThich?: Prisma.YeuThichCreateNestedManyWithoutNguoiDungInput
+}
+
+export type NguoiDungUncheckedCreateWithoutLichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungInput = {
+  id?: number
+  name: string
+  email: string
+  pass_word: string
+  phone?: string | null
+  birth_day?: Date | string | null
+  gender?: boolean | null
+  roleId?: number
+  deletedBy?: number
+  isDeleted?: boolean
+  deletedAt?: Date | string | null
+  createdAt?: Date | string
+  updatedAt?: Date | string
+  avatar?: string | null
+  BinhLuan?: Prisma.BinhLuanUncheckedCreateNestedManyWithoutNguoiDungInput
+  DangKyChuPhong?: Prisma.DangKyChuPhongUncheckedCreateNestedManyWithoutNguoiDungInput
+  DatPhong?: Prisma.DatPhongUncheckedCreateNestedManyWithoutNguoiDungInput
+  DatPhong_DatPhong_nguoi_huy_idToNguoiDung?: Prisma.DatPhongUncheckedCreateNestedManyWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungInput
+  HoanTien_HoanTien_nguoi_xu_ly_idToNguoiDung?: Prisma.HoanTienUncheckedCreateNestedManyWithoutNguoiDung_HoanTien_nguoi_xu_ly_idToNguoiDungInput
+  HoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDung?: Prisma.HoanTienUncheckedCreateNestedManyWithoutNguoiDung_HoanTien_ma_nguoi_yeu_cauToNguoiDungInput
+  LichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDung?: Prisma.LichSuHangVipUncheckedCreateNestedManyWithoutNguoiDung_LichSuHangVip_ma_nguoi_dungToNguoiDungInput
+  Phong?: Prisma.PhongUncheckedCreateNestedManyWithoutNguoiDungInput
+  ThanhToan?: Prisma.ThanhToanUncheckedCreateNestedManyWithoutNguoiDungInput
+  ThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDung?: Prisma.ThanhVienVipUncheckedCreateNestedManyWithoutNguoiDung_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungInput
+  ThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDung?: Prisma.ThanhVienVipUncheckedCreateNestedOneWithoutNguoiDung_ThanhVienVip_ma_nguoi_dungToNguoiDungInput
+  ThongBao?: Prisma.ThongBaoUncheckedCreateNestedManyWithoutNguoiDungInput
+  Voucher?: Prisma.VoucherUncheckedCreateNestedManyWithoutNguoiDungInput
+  VoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDung?: Prisma.VoucherKhachHangUncheckedCreateNestedManyWithoutNguoiDung_VoucherKhachHang_nguoi_cap_idToNguoiDungInput
+  VoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDung?: Prisma.VoucherKhachHangUncheckedCreateNestedManyWithoutNguoiDung_VoucherKhachHang_ma_nguoi_dungToNguoiDungInput
+  YeuThich?: Prisma.YeuThichUncheckedCreateNestedManyWithoutNguoiDungInput
+}
+
+export type NguoiDungCreateOrConnectWithoutLichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungInput = {
+  where: Prisma.NguoiDungWhereUniqueInput
+  create: Prisma.XOR<Prisma.NguoiDungCreateWithoutLichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungInput, Prisma.NguoiDungUncheckedCreateWithoutLichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungInput>
+}
+
+export type NguoiDungCreateWithoutLichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDungInput = {
+  name: string
+  email: string
+  pass_word: string
+  phone?: string | null
+  birth_day?: Date | string | null
+  gender?: boolean | null
+  deletedBy?: number
+  isDeleted?: boolean
+  deletedAt?: Date | string | null
+  createdAt?: Date | string
+  updatedAt?: Date | string
+  avatar?: string | null
+  BinhLuan?: Prisma.BinhLuanCreateNestedManyWithoutNguoiDungInput
+  DangKyChuPhong?: Prisma.DangKyChuPhongCreateNestedManyWithoutNguoiDungInput
+  DatPhong?: Prisma.DatPhongCreateNestedManyWithoutNguoiDungInput
+  DatPhong_DatPhong_nguoi_huy_idToNguoiDung?: Prisma.DatPhongCreateNestedManyWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungInput
+  HoanTien_HoanTien_nguoi_xu_ly_idToNguoiDung?: Prisma.HoanTienCreateNestedManyWithoutNguoiDung_HoanTien_nguoi_xu_ly_idToNguoiDungInput
+  HoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDung?: Prisma.HoanTienCreateNestedManyWithoutNguoiDung_HoanTien_ma_nguoi_yeu_cauToNguoiDungInput
+  LichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDung?: Prisma.LichSuHangVipCreateNestedManyWithoutNguoiDung_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungInput
+  Roles?: Prisma.RolesCreateNestedOneWithoutNguoiDungInput
+  Phong?: Prisma.PhongCreateNestedManyWithoutNguoiDungInput
+  ThanhToan?: Prisma.ThanhToanCreateNestedManyWithoutNguoiDungInput
+  ThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDung?: Prisma.ThanhVienVipCreateNestedManyWithoutNguoiDung_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungInput
+  ThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDung?: Prisma.ThanhVienVipCreateNestedOneWithoutNguoiDung_ThanhVienVip_ma_nguoi_dungToNguoiDungInput
+  ThongBao?: Prisma.ThongBaoCreateNestedManyWithoutNguoiDungInput
+  Voucher?: Prisma.VoucherCreateNestedManyWithoutNguoiDungInput
+  VoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDung?: Prisma.VoucherKhachHangCreateNestedManyWithoutNguoiDung_VoucherKhachHang_nguoi_cap_idToNguoiDungInput
+  VoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDung?: Prisma.VoucherKhachHangCreateNestedManyWithoutNguoiDung_VoucherKhachHang_ma_nguoi_dungToNguoiDungInput
+  YeuThich?: Prisma.YeuThichCreateNestedManyWithoutNguoiDungInput
+}
+
+export type NguoiDungUncheckedCreateWithoutLichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDungInput = {
+  id?: number
+  name: string
+  email: string
+  pass_word: string
+  phone?: string | null
+  birth_day?: Date | string | null
+  gender?: boolean | null
+  roleId?: number
+  deletedBy?: number
+  isDeleted?: boolean
+  deletedAt?: Date | string | null
+  createdAt?: Date | string
+  updatedAt?: Date | string
+  avatar?: string | null
+  BinhLuan?: Prisma.BinhLuanUncheckedCreateNestedManyWithoutNguoiDungInput
+  DangKyChuPhong?: Prisma.DangKyChuPhongUncheckedCreateNestedManyWithoutNguoiDungInput
+  DatPhong?: Prisma.DatPhongUncheckedCreateNestedManyWithoutNguoiDungInput
+  DatPhong_DatPhong_nguoi_huy_idToNguoiDung?: Prisma.DatPhongUncheckedCreateNestedManyWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungInput
+  HoanTien_HoanTien_nguoi_xu_ly_idToNguoiDung?: Prisma.HoanTienUncheckedCreateNestedManyWithoutNguoiDung_HoanTien_nguoi_xu_ly_idToNguoiDungInput
+  HoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDung?: Prisma.HoanTienUncheckedCreateNestedManyWithoutNguoiDung_HoanTien_ma_nguoi_yeu_cauToNguoiDungInput
+  LichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDung?: Prisma.LichSuHangVipUncheckedCreateNestedManyWithoutNguoiDung_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungInput
+  Phong?: Prisma.PhongUncheckedCreateNestedManyWithoutNguoiDungInput
+  ThanhToan?: Prisma.ThanhToanUncheckedCreateNestedManyWithoutNguoiDungInput
+  ThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDung?: Prisma.ThanhVienVipUncheckedCreateNestedManyWithoutNguoiDung_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungInput
+  ThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDung?: Prisma.ThanhVienVipUncheckedCreateNestedOneWithoutNguoiDung_ThanhVienVip_ma_nguoi_dungToNguoiDungInput
+  ThongBao?: Prisma.ThongBaoUncheckedCreateNestedManyWithoutNguoiDungInput
+  Voucher?: Prisma.VoucherUncheckedCreateNestedManyWithoutNguoiDungInput
+  VoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDung?: Prisma.VoucherKhachHangUncheckedCreateNestedManyWithoutNguoiDung_VoucherKhachHang_nguoi_cap_idToNguoiDungInput
+  VoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDung?: Prisma.VoucherKhachHangUncheckedCreateNestedManyWithoutNguoiDung_VoucherKhachHang_ma_nguoi_dungToNguoiDungInput
+  YeuThich?: Prisma.YeuThichUncheckedCreateNestedManyWithoutNguoiDungInput
+}
+
+export type NguoiDungCreateOrConnectWithoutLichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDungInput = {
+  where: Prisma.NguoiDungWhereUniqueInput
+  create: Prisma.XOR<Prisma.NguoiDungCreateWithoutLichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDungInput, Prisma.NguoiDungUncheckedCreateWithoutLichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDungInput>
+}
+
+export type NguoiDungUpsertWithoutLichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungInput = {
+  update: Prisma.XOR<Prisma.NguoiDungUpdateWithoutLichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungInput, Prisma.NguoiDungUncheckedUpdateWithoutLichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungInput>
+  create: Prisma.XOR<Prisma.NguoiDungCreateWithoutLichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungInput, Prisma.NguoiDungUncheckedCreateWithoutLichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungInput>
+  where?: Prisma.NguoiDungWhereInput
+}
+
+export type NguoiDungUpdateToOneWithWhereWithoutLichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungInput = {
+  where?: Prisma.NguoiDungWhereInput
+  data: Prisma.XOR<Prisma.NguoiDungUpdateWithoutLichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungInput, Prisma.NguoiDungUncheckedUpdateWithoutLichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungInput>
+}
+
+export type NguoiDungUpdateWithoutLichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungInput = {
+  name?: Prisma.StringFieldUpdateOperationsInput | string
+  email?: Prisma.StringFieldUpdateOperationsInput | string
+  pass_word?: Prisma.StringFieldUpdateOperationsInput | string
+  phone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  birth_day?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  gender?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  deletedBy?: Prisma.IntFieldUpdateOperationsInput | number
+  isDeleted?: Prisma.BoolFieldUpdateOperationsInput | boolean
+  deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  avatar?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  BinhLuan?: Prisma.BinhLuanUpdateManyWithoutNguoiDungNestedInput
+  DangKyChuPhong?: Prisma.DangKyChuPhongUpdateManyWithoutNguoiDungNestedInput
+  DatPhong?: Prisma.DatPhongUpdateManyWithoutNguoiDungNestedInput
+  DatPhong_DatPhong_nguoi_huy_idToNguoiDung?: Prisma.DatPhongUpdateManyWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungNestedInput
+  HoanTien_HoanTien_nguoi_xu_ly_idToNguoiDung?: Prisma.HoanTienUpdateManyWithoutNguoiDung_HoanTien_nguoi_xu_ly_idToNguoiDungNestedInput
+  HoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDung?: Prisma.HoanTienUpdateManyWithoutNguoiDung_HoanTien_ma_nguoi_yeu_cauToNguoiDungNestedInput
+  LichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDung?: Prisma.LichSuHangVipUpdateManyWithoutNguoiDung_LichSuHangVip_ma_nguoi_dungToNguoiDungNestedInput
+  Roles?: Prisma.RolesUpdateOneRequiredWithoutNguoiDungNestedInput
+  Phong?: Prisma.PhongUpdateManyWithoutNguoiDungNestedInput
+  ThanhToan?: Prisma.ThanhToanUpdateManyWithoutNguoiDungNestedInput
+  ThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDung?: Prisma.ThanhVienVipUpdateManyWithoutNguoiDung_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungNestedInput
+  ThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDung?: Prisma.ThanhVienVipUpdateOneWithoutNguoiDung_ThanhVienVip_ma_nguoi_dungToNguoiDungNestedInput
+  ThongBao?: Prisma.ThongBaoUpdateManyWithoutNguoiDungNestedInput
+  Voucher?: Prisma.VoucherUpdateManyWithoutNguoiDungNestedInput
+  VoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDung?: Prisma.VoucherKhachHangUpdateManyWithoutNguoiDung_VoucherKhachHang_nguoi_cap_idToNguoiDungNestedInput
+  VoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDung?: Prisma.VoucherKhachHangUpdateManyWithoutNguoiDung_VoucherKhachHang_ma_nguoi_dungToNguoiDungNestedInput
+  YeuThich?: Prisma.YeuThichUpdateManyWithoutNguoiDungNestedInput
+}
+
+export type NguoiDungUncheckedUpdateWithoutLichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungInput = {
+  id?: Prisma.IntFieldUpdateOperationsInput | number
+  name?: Prisma.StringFieldUpdateOperationsInput | string
+  email?: Prisma.StringFieldUpdateOperationsInput | string
+  pass_word?: Prisma.StringFieldUpdateOperationsInput | string
+  phone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  birth_day?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  gender?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  roleId?: Prisma.IntFieldUpdateOperationsInput | number
+  deletedBy?: Prisma.IntFieldUpdateOperationsInput | number
+  isDeleted?: Prisma.BoolFieldUpdateOperationsInput | boolean
+  deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  avatar?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  BinhLuan?: Prisma.BinhLuanUncheckedUpdateManyWithoutNguoiDungNestedInput
+  DangKyChuPhong?: Prisma.DangKyChuPhongUncheckedUpdateManyWithoutNguoiDungNestedInput
+  DatPhong?: Prisma.DatPhongUncheckedUpdateManyWithoutNguoiDungNestedInput
+  DatPhong_DatPhong_nguoi_huy_idToNguoiDung?: Prisma.DatPhongUncheckedUpdateManyWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungNestedInput
+  HoanTien_HoanTien_nguoi_xu_ly_idToNguoiDung?: Prisma.HoanTienUncheckedUpdateManyWithoutNguoiDung_HoanTien_nguoi_xu_ly_idToNguoiDungNestedInput
+  HoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDung?: Prisma.HoanTienUncheckedUpdateManyWithoutNguoiDung_HoanTien_ma_nguoi_yeu_cauToNguoiDungNestedInput
+  LichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDung?: Prisma.LichSuHangVipUncheckedUpdateManyWithoutNguoiDung_LichSuHangVip_ma_nguoi_dungToNguoiDungNestedInput
+  Phong?: Prisma.PhongUncheckedUpdateManyWithoutNguoiDungNestedInput
+  ThanhToan?: Prisma.ThanhToanUncheckedUpdateManyWithoutNguoiDungNestedInput
+  ThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDung?: Prisma.ThanhVienVipUncheckedUpdateManyWithoutNguoiDung_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungNestedInput
+  ThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDung?: Prisma.ThanhVienVipUncheckedUpdateOneWithoutNguoiDung_ThanhVienVip_ma_nguoi_dungToNguoiDungNestedInput
+  ThongBao?: Prisma.ThongBaoUncheckedUpdateManyWithoutNguoiDungNestedInput
+  Voucher?: Prisma.VoucherUncheckedUpdateManyWithoutNguoiDungNestedInput
+  VoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDung?: Prisma.VoucherKhachHangUncheckedUpdateManyWithoutNguoiDung_VoucherKhachHang_nguoi_cap_idToNguoiDungNestedInput
+  VoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDung?: Prisma.VoucherKhachHangUncheckedUpdateManyWithoutNguoiDung_VoucherKhachHang_ma_nguoi_dungToNguoiDungNestedInput
+  YeuThich?: Prisma.YeuThichUncheckedUpdateManyWithoutNguoiDungNestedInput
+}
+
+export type NguoiDungUpsertWithoutLichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDungInput = {
+  update: Prisma.XOR<Prisma.NguoiDungUpdateWithoutLichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDungInput, Prisma.NguoiDungUncheckedUpdateWithoutLichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDungInput>
+  create: Prisma.XOR<Prisma.NguoiDungCreateWithoutLichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDungInput, Prisma.NguoiDungUncheckedCreateWithoutLichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDungInput>
+  where?: Prisma.NguoiDungWhereInput
+}
+
+export type NguoiDungUpdateToOneWithWhereWithoutLichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDungInput = {
+  where?: Prisma.NguoiDungWhereInput
+  data: Prisma.XOR<Prisma.NguoiDungUpdateWithoutLichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDungInput, Prisma.NguoiDungUncheckedUpdateWithoutLichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDungInput>
+}
+
+export type NguoiDungUpdateWithoutLichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDungInput = {
+  name?: Prisma.StringFieldUpdateOperationsInput | string
+  email?: Prisma.StringFieldUpdateOperationsInput | string
+  pass_word?: Prisma.StringFieldUpdateOperationsInput | string
+  phone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  birth_day?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  gender?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  deletedBy?: Prisma.IntFieldUpdateOperationsInput | number
+  isDeleted?: Prisma.BoolFieldUpdateOperationsInput | boolean
+  deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  avatar?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  BinhLuan?: Prisma.BinhLuanUpdateManyWithoutNguoiDungNestedInput
+  DangKyChuPhong?: Prisma.DangKyChuPhongUpdateManyWithoutNguoiDungNestedInput
+  DatPhong?: Prisma.DatPhongUpdateManyWithoutNguoiDungNestedInput
+  DatPhong_DatPhong_nguoi_huy_idToNguoiDung?: Prisma.DatPhongUpdateManyWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungNestedInput
+  HoanTien_HoanTien_nguoi_xu_ly_idToNguoiDung?: Prisma.HoanTienUpdateManyWithoutNguoiDung_HoanTien_nguoi_xu_ly_idToNguoiDungNestedInput
+  HoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDung?: Prisma.HoanTienUpdateManyWithoutNguoiDung_HoanTien_ma_nguoi_yeu_cauToNguoiDungNestedInput
+  LichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDung?: Prisma.LichSuHangVipUpdateManyWithoutNguoiDung_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungNestedInput
+  Roles?: Prisma.RolesUpdateOneRequiredWithoutNguoiDungNestedInput
+  Phong?: Prisma.PhongUpdateManyWithoutNguoiDungNestedInput
+  ThanhToan?: Prisma.ThanhToanUpdateManyWithoutNguoiDungNestedInput
+  ThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDung?: Prisma.ThanhVienVipUpdateManyWithoutNguoiDung_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungNestedInput
+  ThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDung?: Prisma.ThanhVienVipUpdateOneWithoutNguoiDung_ThanhVienVip_ma_nguoi_dungToNguoiDungNestedInput
+  ThongBao?: Prisma.ThongBaoUpdateManyWithoutNguoiDungNestedInput
+  Voucher?: Prisma.VoucherUpdateManyWithoutNguoiDungNestedInput
+  VoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDung?: Prisma.VoucherKhachHangUpdateManyWithoutNguoiDung_VoucherKhachHang_nguoi_cap_idToNguoiDungNestedInput
+  VoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDung?: Prisma.VoucherKhachHangUpdateManyWithoutNguoiDung_VoucherKhachHang_ma_nguoi_dungToNguoiDungNestedInput
+  YeuThich?: Prisma.YeuThichUpdateManyWithoutNguoiDungNestedInput
+}
+
+export type NguoiDungUncheckedUpdateWithoutLichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDungInput = {
+  id?: Prisma.IntFieldUpdateOperationsInput | number
+  name?: Prisma.StringFieldUpdateOperationsInput | string
+  email?: Prisma.StringFieldUpdateOperationsInput | string
+  pass_word?: Prisma.StringFieldUpdateOperationsInput | string
+  phone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  birth_day?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  gender?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  roleId?: Prisma.IntFieldUpdateOperationsInput | number
+  deletedBy?: Prisma.IntFieldUpdateOperationsInput | number
+  isDeleted?: Prisma.BoolFieldUpdateOperationsInput | boolean
+  deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  avatar?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  BinhLuan?: Prisma.BinhLuanUncheckedUpdateManyWithoutNguoiDungNestedInput
+  DangKyChuPhong?: Prisma.DangKyChuPhongUncheckedUpdateManyWithoutNguoiDungNestedInput
+  DatPhong?: Prisma.DatPhongUncheckedUpdateManyWithoutNguoiDungNestedInput
+  DatPhong_DatPhong_nguoi_huy_idToNguoiDung?: Prisma.DatPhongUncheckedUpdateManyWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungNestedInput
+  HoanTien_HoanTien_nguoi_xu_ly_idToNguoiDung?: Prisma.HoanTienUncheckedUpdateManyWithoutNguoiDung_HoanTien_nguoi_xu_ly_idToNguoiDungNestedInput
+  HoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDung?: Prisma.HoanTienUncheckedUpdateManyWithoutNguoiDung_HoanTien_ma_nguoi_yeu_cauToNguoiDungNestedInput
+  LichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDung?: Prisma.LichSuHangVipUncheckedUpdateManyWithoutNguoiDung_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungNestedInput
+  Phong?: Prisma.PhongUncheckedUpdateManyWithoutNguoiDungNestedInput
+  ThanhToan?: Prisma.ThanhToanUncheckedUpdateManyWithoutNguoiDungNestedInput
+  ThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDung?: Prisma.ThanhVienVipUncheckedUpdateManyWithoutNguoiDung_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungNestedInput
+  ThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDung?: Prisma.ThanhVienVipUncheckedUpdateOneWithoutNguoiDung_ThanhVienVip_ma_nguoi_dungToNguoiDungNestedInput
+  ThongBao?: Prisma.ThongBaoUncheckedUpdateManyWithoutNguoiDungNestedInput
+  Voucher?: Prisma.VoucherUncheckedUpdateManyWithoutNguoiDungNestedInput
+  VoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDung?: Prisma.VoucherKhachHangUncheckedUpdateManyWithoutNguoiDung_VoucherKhachHang_nguoi_cap_idToNguoiDungNestedInput
+  VoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDung?: Prisma.VoucherKhachHangUncheckedUpdateManyWithoutNguoiDung_VoucherKhachHang_ma_nguoi_dungToNguoiDungNestedInput
+  YeuThich?: Prisma.YeuThichUncheckedUpdateManyWithoutNguoiDungNestedInput
+}
+
+export type NguoiDungCreateWithoutThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungInput = {
+  name: string
+  email: string
+  pass_word: string
+  phone?: string | null
+  birth_day?: Date | string | null
+  gender?: boolean | null
+  deletedBy?: number
+  isDeleted?: boolean
+  deletedAt?: Date | string | null
+  createdAt?: Date | string
+  updatedAt?: Date | string
+  avatar?: string | null
+  BinhLuan?: Prisma.BinhLuanCreateNestedManyWithoutNguoiDungInput
+  DangKyChuPhong?: Prisma.DangKyChuPhongCreateNestedManyWithoutNguoiDungInput
+  DatPhong?: Prisma.DatPhongCreateNestedManyWithoutNguoiDungInput
+  DatPhong_DatPhong_nguoi_huy_idToNguoiDung?: Prisma.DatPhongCreateNestedManyWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungInput
+  HoanTien_HoanTien_nguoi_xu_ly_idToNguoiDung?: Prisma.HoanTienCreateNestedManyWithoutNguoiDung_HoanTien_nguoi_xu_ly_idToNguoiDungInput
+  HoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDung?: Prisma.HoanTienCreateNestedManyWithoutNguoiDung_HoanTien_ma_nguoi_yeu_cauToNguoiDungInput
+  LichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDung?: Prisma.LichSuHangVipCreateNestedManyWithoutNguoiDung_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungInput
+  LichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDung?: Prisma.LichSuHangVipCreateNestedManyWithoutNguoiDung_LichSuHangVip_ma_nguoi_dungToNguoiDungInput
+  Roles?: Prisma.RolesCreateNestedOneWithoutNguoiDungInput
+  Phong?: Prisma.PhongCreateNestedManyWithoutNguoiDungInput
+  ThanhToan?: Prisma.ThanhToanCreateNestedManyWithoutNguoiDungInput
+  ThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDung?: Prisma.ThanhVienVipCreateNestedOneWithoutNguoiDung_ThanhVienVip_ma_nguoi_dungToNguoiDungInput
+  ThongBao?: Prisma.ThongBaoCreateNestedManyWithoutNguoiDungInput
+  Voucher?: Prisma.VoucherCreateNestedManyWithoutNguoiDungInput
+  VoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDung?: Prisma.VoucherKhachHangCreateNestedManyWithoutNguoiDung_VoucherKhachHang_nguoi_cap_idToNguoiDungInput
+  VoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDung?: Prisma.VoucherKhachHangCreateNestedManyWithoutNguoiDung_VoucherKhachHang_ma_nguoi_dungToNguoiDungInput
+  YeuThich?: Prisma.YeuThichCreateNestedManyWithoutNguoiDungInput
+}
+
+export type NguoiDungUncheckedCreateWithoutThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungInput = {
+  id?: number
+  name: string
+  email: string
+  pass_word: string
+  phone?: string | null
+  birth_day?: Date | string | null
+  gender?: boolean | null
+  roleId?: number
+  deletedBy?: number
+  isDeleted?: boolean
+  deletedAt?: Date | string | null
+  createdAt?: Date | string
+  updatedAt?: Date | string
+  avatar?: string | null
+  BinhLuan?: Prisma.BinhLuanUncheckedCreateNestedManyWithoutNguoiDungInput
+  DangKyChuPhong?: Prisma.DangKyChuPhongUncheckedCreateNestedManyWithoutNguoiDungInput
+  DatPhong?: Prisma.DatPhongUncheckedCreateNestedManyWithoutNguoiDungInput
+  DatPhong_DatPhong_nguoi_huy_idToNguoiDung?: Prisma.DatPhongUncheckedCreateNestedManyWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungInput
+  HoanTien_HoanTien_nguoi_xu_ly_idToNguoiDung?: Prisma.HoanTienUncheckedCreateNestedManyWithoutNguoiDung_HoanTien_nguoi_xu_ly_idToNguoiDungInput
+  HoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDung?: Prisma.HoanTienUncheckedCreateNestedManyWithoutNguoiDung_HoanTien_ma_nguoi_yeu_cauToNguoiDungInput
+  LichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDung?: Prisma.LichSuHangVipUncheckedCreateNestedManyWithoutNguoiDung_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungInput
+  LichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDung?: Prisma.LichSuHangVipUncheckedCreateNestedManyWithoutNguoiDung_LichSuHangVip_ma_nguoi_dungToNguoiDungInput
+  Phong?: Prisma.PhongUncheckedCreateNestedManyWithoutNguoiDungInput
+  ThanhToan?: Prisma.ThanhToanUncheckedCreateNestedManyWithoutNguoiDungInput
+  ThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDung?: Prisma.ThanhVienVipUncheckedCreateNestedOneWithoutNguoiDung_ThanhVienVip_ma_nguoi_dungToNguoiDungInput
+  ThongBao?: Prisma.ThongBaoUncheckedCreateNestedManyWithoutNguoiDungInput
+  Voucher?: Prisma.VoucherUncheckedCreateNestedManyWithoutNguoiDungInput
+  VoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDung?: Prisma.VoucherKhachHangUncheckedCreateNestedManyWithoutNguoiDung_VoucherKhachHang_nguoi_cap_idToNguoiDungInput
+  VoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDung?: Prisma.VoucherKhachHangUncheckedCreateNestedManyWithoutNguoiDung_VoucherKhachHang_ma_nguoi_dungToNguoiDungInput
+  YeuThich?: Prisma.YeuThichUncheckedCreateNestedManyWithoutNguoiDungInput
+}
+
+export type NguoiDungCreateOrConnectWithoutThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungInput = {
+  where: Prisma.NguoiDungWhereUniqueInput
+  create: Prisma.XOR<Prisma.NguoiDungCreateWithoutThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungInput, Prisma.NguoiDungUncheckedCreateWithoutThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungInput>
+}
+
+export type NguoiDungCreateWithoutThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDungInput = {
+  name: string
+  email: string
+  pass_word: string
+  phone?: string | null
+  birth_day?: Date | string | null
+  gender?: boolean | null
+  deletedBy?: number
+  isDeleted?: boolean
+  deletedAt?: Date | string | null
+  createdAt?: Date | string
+  updatedAt?: Date | string
+  avatar?: string | null
+  BinhLuan?: Prisma.BinhLuanCreateNestedManyWithoutNguoiDungInput
+  DangKyChuPhong?: Prisma.DangKyChuPhongCreateNestedManyWithoutNguoiDungInput
+  DatPhong?: Prisma.DatPhongCreateNestedManyWithoutNguoiDungInput
+  DatPhong_DatPhong_nguoi_huy_idToNguoiDung?: Prisma.DatPhongCreateNestedManyWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungInput
+  HoanTien_HoanTien_nguoi_xu_ly_idToNguoiDung?: Prisma.HoanTienCreateNestedManyWithoutNguoiDung_HoanTien_nguoi_xu_ly_idToNguoiDungInput
+  HoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDung?: Prisma.HoanTienCreateNestedManyWithoutNguoiDung_HoanTien_ma_nguoi_yeu_cauToNguoiDungInput
+  LichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDung?: Prisma.LichSuHangVipCreateNestedManyWithoutNguoiDung_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungInput
+  LichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDung?: Prisma.LichSuHangVipCreateNestedManyWithoutNguoiDung_LichSuHangVip_ma_nguoi_dungToNguoiDungInput
+  Roles?: Prisma.RolesCreateNestedOneWithoutNguoiDungInput
+  Phong?: Prisma.PhongCreateNestedManyWithoutNguoiDungInput
+  ThanhToan?: Prisma.ThanhToanCreateNestedManyWithoutNguoiDungInput
+  ThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDung?: Prisma.ThanhVienVipCreateNestedManyWithoutNguoiDung_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungInput
+  ThongBao?: Prisma.ThongBaoCreateNestedManyWithoutNguoiDungInput
+  Voucher?: Prisma.VoucherCreateNestedManyWithoutNguoiDungInput
+  VoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDung?: Prisma.VoucherKhachHangCreateNestedManyWithoutNguoiDung_VoucherKhachHang_nguoi_cap_idToNguoiDungInput
+  VoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDung?: Prisma.VoucherKhachHangCreateNestedManyWithoutNguoiDung_VoucherKhachHang_ma_nguoi_dungToNguoiDungInput
+  YeuThich?: Prisma.YeuThichCreateNestedManyWithoutNguoiDungInput
+}
+
+export type NguoiDungUncheckedCreateWithoutThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDungInput = {
+  id?: number
+  name: string
+  email: string
+  pass_word: string
+  phone?: string | null
+  birth_day?: Date | string | null
+  gender?: boolean | null
+  roleId?: number
+  deletedBy?: number
+  isDeleted?: boolean
+  deletedAt?: Date | string | null
+  createdAt?: Date | string
+  updatedAt?: Date | string
+  avatar?: string | null
+  BinhLuan?: Prisma.BinhLuanUncheckedCreateNestedManyWithoutNguoiDungInput
+  DangKyChuPhong?: Prisma.DangKyChuPhongUncheckedCreateNestedManyWithoutNguoiDungInput
+  DatPhong?: Prisma.DatPhongUncheckedCreateNestedManyWithoutNguoiDungInput
+  DatPhong_DatPhong_nguoi_huy_idToNguoiDung?: Prisma.DatPhongUncheckedCreateNestedManyWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungInput
+  HoanTien_HoanTien_nguoi_xu_ly_idToNguoiDung?: Prisma.HoanTienUncheckedCreateNestedManyWithoutNguoiDung_HoanTien_nguoi_xu_ly_idToNguoiDungInput
+  HoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDung?: Prisma.HoanTienUncheckedCreateNestedManyWithoutNguoiDung_HoanTien_ma_nguoi_yeu_cauToNguoiDungInput
+  LichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDung?: Prisma.LichSuHangVipUncheckedCreateNestedManyWithoutNguoiDung_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungInput
+  LichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDung?: Prisma.LichSuHangVipUncheckedCreateNestedManyWithoutNguoiDung_LichSuHangVip_ma_nguoi_dungToNguoiDungInput
+  Phong?: Prisma.PhongUncheckedCreateNestedManyWithoutNguoiDungInput
+  ThanhToan?: Prisma.ThanhToanUncheckedCreateNestedManyWithoutNguoiDungInput
+  ThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDung?: Prisma.ThanhVienVipUncheckedCreateNestedManyWithoutNguoiDung_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungInput
+  ThongBao?: Prisma.ThongBaoUncheckedCreateNestedManyWithoutNguoiDungInput
+  Voucher?: Prisma.VoucherUncheckedCreateNestedManyWithoutNguoiDungInput
+  VoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDung?: Prisma.VoucherKhachHangUncheckedCreateNestedManyWithoutNguoiDung_VoucherKhachHang_nguoi_cap_idToNguoiDungInput
+  VoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDung?: Prisma.VoucherKhachHangUncheckedCreateNestedManyWithoutNguoiDung_VoucherKhachHang_ma_nguoi_dungToNguoiDungInput
+  YeuThich?: Prisma.YeuThichUncheckedCreateNestedManyWithoutNguoiDungInput
+}
+
+export type NguoiDungCreateOrConnectWithoutThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDungInput = {
+  where: Prisma.NguoiDungWhereUniqueInput
+  create: Prisma.XOR<Prisma.NguoiDungCreateWithoutThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDungInput, Prisma.NguoiDungUncheckedCreateWithoutThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDungInput>
+}
+
+export type NguoiDungUpsertWithoutThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungInput = {
+  update: Prisma.XOR<Prisma.NguoiDungUpdateWithoutThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungInput, Prisma.NguoiDungUncheckedUpdateWithoutThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungInput>
+  create: Prisma.XOR<Prisma.NguoiDungCreateWithoutThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungInput, Prisma.NguoiDungUncheckedCreateWithoutThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungInput>
+  where?: Prisma.NguoiDungWhereInput
+}
+
+export type NguoiDungUpdateToOneWithWhereWithoutThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungInput = {
+  where?: Prisma.NguoiDungWhereInput
+  data: Prisma.XOR<Prisma.NguoiDungUpdateWithoutThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungInput, Prisma.NguoiDungUncheckedUpdateWithoutThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungInput>
+}
+
+export type NguoiDungUpdateWithoutThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungInput = {
+  name?: Prisma.StringFieldUpdateOperationsInput | string
+  email?: Prisma.StringFieldUpdateOperationsInput | string
+  pass_word?: Prisma.StringFieldUpdateOperationsInput | string
+  phone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  birth_day?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  gender?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  deletedBy?: Prisma.IntFieldUpdateOperationsInput | number
+  isDeleted?: Prisma.BoolFieldUpdateOperationsInput | boolean
+  deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  avatar?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  BinhLuan?: Prisma.BinhLuanUpdateManyWithoutNguoiDungNestedInput
+  DangKyChuPhong?: Prisma.DangKyChuPhongUpdateManyWithoutNguoiDungNestedInput
+  DatPhong?: Prisma.DatPhongUpdateManyWithoutNguoiDungNestedInput
+  DatPhong_DatPhong_nguoi_huy_idToNguoiDung?: Prisma.DatPhongUpdateManyWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungNestedInput
+  HoanTien_HoanTien_nguoi_xu_ly_idToNguoiDung?: Prisma.HoanTienUpdateManyWithoutNguoiDung_HoanTien_nguoi_xu_ly_idToNguoiDungNestedInput
+  HoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDung?: Prisma.HoanTienUpdateManyWithoutNguoiDung_HoanTien_ma_nguoi_yeu_cauToNguoiDungNestedInput
+  LichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDung?: Prisma.LichSuHangVipUpdateManyWithoutNguoiDung_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungNestedInput
+  LichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDung?: Prisma.LichSuHangVipUpdateManyWithoutNguoiDung_LichSuHangVip_ma_nguoi_dungToNguoiDungNestedInput
+  Roles?: Prisma.RolesUpdateOneRequiredWithoutNguoiDungNestedInput
+  Phong?: Prisma.PhongUpdateManyWithoutNguoiDungNestedInput
+  ThanhToan?: Prisma.ThanhToanUpdateManyWithoutNguoiDungNestedInput
+  ThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDung?: Prisma.ThanhVienVipUpdateOneWithoutNguoiDung_ThanhVienVip_ma_nguoi_dungToNguoiDungNestedInput
+  ThongBao?: Prisma.ThongBaoUpdateManyWithoutNguoiDungNestedInput
+  Voucher?: Prisma.VoucherUpdateManyWithoutNguoiDungNestedInput
+  VoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDung?: Prisma.VoucherKhachHangUpdateManyWithoutNguoiDung_VoucherKhachHang_nguoi_cap_idToNguoiDungNestedInput
+  VoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDung?: Prisma.VoucherKhachHangUpdateManyWithoutNguoiDung_VoucherKhachHang_ma_nguoi_dungToNguoiDungNestedInput
+  YeuThich?: Prisma.YeuThichUpdateManyWithoutNguoiDungNestedInput
+}
+
+export type NguoiDungUncheckedUpdateWithoutThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungInput = {
+  id?: Prisma.IntFieldUpdateOperationsInput | number
+  name?: Prisma.StringFieldUpdateOperationsInput | string
+  email?: Prisma.StringFieldUpdateOperationsInput | string
+  pass_word?: Prisma.StringFieldUpdateOperationsInput | string
+  phone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  birth_day?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  gender?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  roleId?: Prisma.IntFieldUpdateOperationsInput | number
+  deletedBy?: Prisma.IntFieldUpdateOperationsInput | number
+  isDeleted?: Prisma.BoolFieldUpdateOperationsInput | boolean
+  deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  avatar?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  BinhLuan?: Prisma.BinhLuanUncheckedUpdateManyWithoutNguoiDungNestedInput
+  DangKyChuPhong?: Prisma.DangKyChuPhongUncheckedUpdateManyWithoutNguoiDungNestedInput
+  DatPhong?: Prisma.DatPhongUncheckedUpdateManyWithoutNguoiDungNestedInput
+  DatPhong_DatPhong_nguoi_huy_idToNguoiDung?: Prisma.DatPhongUncheckedUpdateManyWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungNestedInput
+  HoanTien_HoanTien_nguoi_xu_ly_idToNguoiDung?: Prisma.HoanTienUncheckedUpdateManyWithoutNguoiDung_HoanTien_nguoi_xu_ly_idToNguoiDungNestedInput
+  HoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDung?: Prisma.HoanTienUncheckedUpdateManyWithoutNguoiDung_HoanTien_ma_nguoi_yeu_cauToNguoiDungNestedInput
+  LichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDung?: Prisma.LichSuHangVipUncheckedUpdateManyWithoutNguoiDung_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungNestedInput
+  LichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDung?: Prisma.LichSuHangVipUncheckedUpdateManyWithoutNguoiDung_LichSuHangVip_ma_nguoi_dungToNguoiDungNestedInput
+  Phong?: Prisma.PhongUncheckedUpdateManyWithoutNguoiDungNestedInput
+  ThanhToan?: Prisma.ThanhToanUncheckedUpdateManyWithoutNguoiDungNestedInput
+  ThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDung?: Prisma.ThanhVienVipUncheckedUpdateOneWithoutNguoiDung_ThanhVienVip_ma_nguoi_dungToNguoiDungNestedInput
+  ThongBao?: Prisma.ThongBaoUncheckedUpdateManyWithoutNguoiDungNestedInput
+  Voucher?: Prisma.VoucherUncheckedUpdateManyWithoutNguoiDungNestedInput
+  VoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDung?: Prisma.VoucherKhachHangUncheckedUpdateManyWithoutNguoiDung_VoucherKhachHang_nguoi_cap_idToNguoiDungNestedInput
+  VoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDung?: Prisma.VoucherKhachHangUncheckedUpdateManyWithoutNguoiDung_VoucherKhachHang_ma_nguoi_dungToNguoiDungNestedInput
+  YeuThich?: Prisma.YeuThichUncheckedUpdateManyWithoutNguoiDungNestedInput
+}
+
+export type NguoiDungUpsertWithoutThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDungInput = {
+  update: Prisma.XOR<Prisma.NguoiDungUpdateWithoutThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDungInput, Prisma.NguoiDungUncheckedUpdateWithoutThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDungInput>
+  create: Prisma.XOR<Prisma.NguoiDungCreateWithoutThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDungInput, Prisma.NguoiDungUncheckedCreateWithoutThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDungInput>
+  where?: Prisma.NguoiDungWhereInput
+}
+
+export type NguoiDungUpdateToOneWithWhereWithoutThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDungInput = {
+  where?: Prisma.NguoiDungWhereInput
+  data: Prisma.XOR<Prisma.NguoiDungUpdateWithoutThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDungInput, Prisma.NguoiDungUncheckedUpdateWithoutThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDungInput>
+}
+
+export type NguoiDungUpdateWithoutThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDungInput = {
+  name?: Prisma.StringFieldUpdateOperationsInput | string
+  email?: Prisma.StringFieldUpdateOperationsInput | string
+  pass_word?: Prisma.StringFieldUpdateOperationsInput | string
+  phone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  birth_day?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  gender?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  deletedBy?: Prisma.IntFieldUpdateOperationsInput | number
+  isDeleted?: Prisma.BoolFieldUpdateOperationsInput | boolean
+  deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  avatar?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  BinhLuan?: Prisma.BinhLuanUpdateManyWithoutNguoiDungNestedInput
+  DangKyChuPhong?: Prisma.DangKyChuPhongUpdateManyWithoutNguoiDungNestedInput
+  DatPhong?: Prisma.DatPhongUpdateManyWithoutNguoiDungNestedInput
+  DatPhong_DatPhong_nguoi_huy_idToNguoiDung?: Prisma.DatPhongUpdateManyWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungNestedInput
+  HoanTien_HoanTien_nguoi_xu_ly_idToNguoiDung?: Prisma.HoanTienUpdateManyWithoutNguoiDung_HoanTien_nguoi_xu_ly_idToNguoiDungNestedInput
+  HoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDung?: Prisma.HoanTienUpdateManyWithoutNguoiDung_HoanTien_ma_nguoi_yeu_cauToNguoiDungNestedInput
+  LichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDung?: Prisma.LichSuHangVipUpdateManyWithoutNguoiDung_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungNestedInput
+  LichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDung?: Prisma.LichSuHangVipUpdateManyWithoutNguoiDung_LichSuHangVip_ma_nguoi_dungToNguoiDungNestedInput
+  Roles?: Prisma.RolesUpdateOneRequiredWithoutNguoiDungNestedInput
+  Phong?: Prisma.PhongUpdateManyWithoutNguoiDungNestedInput
+  ThanhToan?: Prisma.ThanhToanUpdateManyWithoutNguoiDungNestedInput
+  ThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDung?: Prisma.ThanhVienVipUpdateManyWithoutNguoiDung_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungNestedInput
+  ThongBao?: Prisma.ThongBaoUpdateManyWithoutNguoiDungNestedInput
+  Voucher?: Prisma.VoucherUpdateManyWithoutNguoiDungNestedInput
+  VoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDung?: Prisma.VoucherKhachHangUpdateManyWithoutNguoiDung_VoucherKhachHang_nguoi_cap_idToNguoiDungNestedInput
+  VoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDung?: Prisma.VoucherKhachHangUpdateManyWithoutNguoiDung_VoucherKhachHang_ma_nguoi_dungToNguoiDungNestedInput
+  YeuThich?: Prisma.YeuThichUpdateManyWithoutNguoiDungNestedInput
+}
+
+export type NguoiDungUncheckedUpdateWithoutThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDungInput = {
+  id?: Prisma.IntFieldUpdateOperationsInput | number
+  name?: Prisma.StringFieldUpdateOperationsInput | string
+  email?: Prisma.StringFieldUpdateOperationsInput | string
+  pass_word?: Prisma.StringFieldUpdateOperationsInput | string
+  phone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  birth_day?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  gender?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  roleId?: Prisma.IntFieldUpdateOperationsInput | number
+  deletedBy?: Prisma.IntFieldUpdateOperationsInput | number
+  isDeleted?: Prisma.BoolFieldUpdateOperationsInput | boolean
+  deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  avatar?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  BinhLuan?: Prisma.BinhLuanUncheckedUpdateManyWithoutNguoiDungNestedInput
+  DangKyChuPhong?: Prisma.DangKyChuPhongUncheckedUpdateManyWithoutNguoiDungNestedInput
+  DatPhong?: Prisma.DatPhongUncheckedUpdateManyWithoutNguoiDungNestedInput
+  DatPhong_DatPhong_nguoi_huy_idToNguoiDung?: Prisma.DatPhongUncheckedUpdateManyWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungNestedInput
+  HoanTien_HoanTien_nguoi_xu_ly_idToNguoiDung?: Prisma.HoanTienUncheckedUpdateManyWithoutNguoiDung_HoanTien_nguoi_xu_ly_idToNguoiDungNestedInput
+  HoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDung?: Prisma.HoanTienUncheckedUpdateManyWithoutNguoiDung_HoanTien_ma_nguoi_yeu_cauToNguoiDungNestedInput
+  LichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDung?: Prisma.LichSuHangVipUncheckedUpdateManyWithoutNguoiDung_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungNestedInput
+  LichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDung?: Prisma.LichSuHangVipUncheckedUpdateManyWithoutNguoiDung_LichSuHangVip_ma_nguoi_dungToNguoiDungNestedInput
+  Phong?: Prisma.PhongUncheckedUpdateManyWithoutNguoiDungNestedInput
+  ThanhToan?: Prisma.ThanhToanUncheckedUpdateManyWithoutNguoiDungNestedInput
+  ThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDung?: Prisma.ThanhVienVipUncheckedUpdateManyWithoutNguoiDung_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungNestedInput
+  ThongBao?: Prisma.ThongBaoUncheckedUpdateManyWithoutNguoiDungNestedInput
+  Voucher?: Prisma.VoucherUncheckedUpdateManyWithoutNguoiDungNestedInput
+  VoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDung?: Prisma.VoucherKhachHangUncheckedUpdateManyWithoutNguoiDung_VoucherKhachHang_nguoi_cap_idToNguoiDungNestedInput
+  VoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDung?: Prisma.VoucherKhachHangUncheckedUpdateManyWithoutNguoiDung_VoucherKhachHang_ma_nguoi_dungToNguoiDungNestedInput
+  YeuThich?: Prisma.YeuThichUncheckedUpdateManyWithoutNguoiDungNestedInput
+}
+
+export type NguoiDungCreateWithoutVoucherInput = {
+  name: string
+  email: string
+  pass_word: string
+  phone?: string | null
+  birth_day?: Date | string | null
+  gender?: boolean | null
+  deletedBy?: number
+  isDeleted?: boolean
+  deletedAt?: Date | string | null
+  createdAt?: Date | string
+  updatedAt?: Date | string
+  avatar?: string | null
+  BinhLuan?: Prisma.BinhLuanCreateNestedManyWithoutNguoiDungInput
+  DangKyChuPhong?: Prisma.DangKyChuPhongCreateNestedManyWithoutNguoiDungInput
+  DatPhong?: Prisma.DatPhongCreateNestedManyWithoutNguoiDungInput
+  DatPhong_DatPhong_nguoi_huy_idToNguoiDung?: Prisma.DatPhongCreateNestedManyWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungInput
+  HoanTien_HoanTien_nguoi_xu_ly_idToNguoiDung?: Prisma.HoanTienCreateNestedManyWithoutNguoiDung_HoanTien_nguoi_xu_ly_idToNguoiDungInput
+  HoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDung?: Prisma.HoanTienCreateNestedManyWithoutNguoiDung_HoanTien_ma_nguoi_yeu_cauToNguoiDungInput
+  LichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDung?: Prisma.LichSuHangVipCreateNestedManyWithoutNguoiDung_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungInput
+  LichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDung?: Prisma.LichSuHangVipCreateNestedManyWithoutNguoiDung_LichSuHangVip_ma_nguoi_dungToNguoiDungInput
+  Roles?: Prisma.RolesCreateNestedOneWithoutNguoiDungInput
+  Phong?: Prisma.PhongCreateNestedManyWithoutNguoiDungInput
+  ThanhToan?: Prisma.ThanhToanCreateNestedManyWithoutNguoiDungInput
+  ThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDung?: Prisma.ThanhVienVipCreateNestedManyWithoutNguoiDung_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungInput
+  ThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDung?: Prisma.ThanhVienVipCreateNestedOneWithoutNguoiDung_ThanhVienVip_ma_nguoi_dungToNguoiDungInput
+  ThongBao?: Prisma.ThongBaoCreateNestedManyWithoutNguoiDungInput
+  VoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDung?: Prisma.VoucherKhachHangCreateNestedManyWithoutNguoiDung_VoucherKhachHang_nguoi_cap_idToNguoiDungInput
+  VoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDung?: Prisma.VoucherKhachHangCreateNestedManyWithoutNguoiDung_VoucherKhachHang_ma_nguoi_dungToNguoiDungInput
+  YeuThich?: Prisma.YeuThichCreateNestedManyWithoutNguoiDungInput
+}
+
+export type NguoiDungUncheckedCreateWithoutVoucherInput = {
+  id?: number
+  name: string
+  email: string
+  pass_word: string
+  phone?: string | null
+  birth_day?: Date | string | null
+  gender?: boolean | null
+  roleId?: number
+  deletedBy?: number
+  isDeleted?: boolean
+  deletedAt?: Date | string | null
+  createdAt?: Date | string
+  updatedAt?: Date | string
+  avatar?: string | null
+  BinhLuan?: Prisma.BinhLuanUncheckedCreateNestedManyWithoutNguoiDungInput
+  DangKyChuPhong?: Prisma.DangKyChuPhongUncheckedCreateNestedManyWithoutNguoiDungInput
+  DatPhong?: Prisma.DatPhongUncheckedCreateNestedManyWithoutNguoiDungInput
+  DatPhong_DatPhong_nguoi_huy_idToNguoiDung?: Prisma.DatPhongUncheckedCreateNestedManyWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungInput
+  HoanTien_HoanTien_nguoi_xu_ly_idToNguoiDung?: Prisma.HoanTienUncheckedCreateNestedManyWithoutNguoiDung_HoanTien_nguoi_xu_ly_idToNguoiDungInput
+  HoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDung?: Prisma.HoanTienUncheckedCreateNestedManyWithoutNguoiDung_HoanTien_ma_nguoi_yeu_cauToNguoiDungInput
+  LichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDung?: Prisma.LichSuHangVipUncheckedCreateNestedManyWithoutNguoiDung_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungInput
+  LichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDung?: Prisma.LichSuHangVipUncheckedCreateNestedManyWithoutNguoiDung_LichSuHangVip_ma_nguoi_dungToNguoiDungInput
+  Phong?: Prisma.PhongUncheckedCreateNestedManyWithoutNguoiDungInput
+  ThanhToan?: Prisma.ThanhToanUncheckedCreateNestedManyWithoutNguoiDungInput
+  ThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDung?: Prisma.ThanhVienVipUncheckedCreateNestedManyWithoutNguoiDung_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungInput
+  ThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDung?: Prisma.ThanhVienVipUncheckedCreateNestedOneWithoutNguoiDung_ThanhVienVip_ma_nguoi_dungToNguoiDungInput
+  ThongBao?: Prisma.ThongBaoUncheckedCreateNestedManyWithoutNguoiDungInput
+  VoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDung?: Prisma.VoucherKhachHangUncheckedCreateNestedManyWithoutNguoiDung_VoucherKhachHang_nguoi_cap_idToNguoiDungInput
+  VoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDung?: Prisma.VoucherKhachHangUncheckedCreateNestedManyWithoutNguoiDung_VoucherKhachHang_ma_nguoi_dungToNguoiDungInput
+  YeuThich?: Prisma.YeuThichUncheckedCreateNestedManyWithoutNguoiDungInput
+}
+
+export type NguoiDungCreateOrConnectWithoutVoucherInput = {
+  where: Prisma.NguoiDungWhereUniqueInput
+  create: Prisma.XOR<Prisma.NguoiDungCreateWithoutVoucherInput, Prisma.NguoiDungUncheckedCreateWithoutVoucherInput>
+}
+
+export type NguoiDungUpsertWithoutVoucherInput = {
+  update: Prisma.XOR<Prisma.NguoiDungUpdateWithoutVoucherInput, Prisma.NguoiDungUncheckedUpdateWithoutVoucherInput>
+  create: Prisma.XOR<Prisma.NguoiDungCreateWithoutVoucherInput, Prisma.NguoiDungUncheckedCreateWithoutVoucherInput>
+  where?: Prisma.NguoiDungWhereInput
+}
+
+export type NguoiDungUpdateToOneWithWhereWithoutVoucherInput = {
+  where?: Prisma.NguoiDungWhereInput
+  data: Prisma.XOR<Prisma.NguoiDungUpdateWithoutVoucherInput, Prisma.NguoiDungUncheckedUpdateWithoutVoucherInput>
+}
+
+export type NguoiDungUpdateWithoutVoucherInput = {
+  name?: Prisma.StringFieldUpdateOperationsInput | string
+  email?: Prisma.StringFieldUpdateOperationsInput | string
+  pass_word?: Prisma.StringFieldUpdateOperationsInput | string
+  phone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  birth_day?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  gender?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  deletedBy?: Prisma.IntFieldUpdateOperationsInput | number
+  isDeleted?: Prisma.BoolFieldUpdateOperationsInput | boolean
+  deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  avatar?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  BinhLuan?: Prisma.BinhLuanUpdateManyWithoutNguoiDungNestedInput
+  DangKyChuPhong?: Prisma.DangKyChuPhongUpdateManyWithoutNguoiDungNestedInput
+  DatPhong?: Prisma.DatPhongUpdateManyWithoutNguoiDungNestedInput
+  DatPhong_DatPhong_nguoi_huy_idToNguoiDung?: Prisma.DatPhongUpdateManyWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungNestedInput
+  HoanTien_HoanTien_nguoi_xu_ly_idToNguoiDung?: Prisma.HoanTienUpdateManyWithoutNguoiDung_HoanTien_nguoi_xu_ly_idToNguoiDungNestedInput
+  HoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDung?: Prisma.HoanTienUpdateManyWithoutNguoiDung_HoanTien_ma_nguoi_yeu_cauToNguoiDungNestedInput
+  LichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDung?: Prisma.LichSuHangVipUpdateManyWithoutNguoiDung_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungNestedInput
+  LichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDung?: Prisma.LichSuHangVipUpdateManyWithoutNguoiDung_LichSuHangVip_ma_nguoi_dungToNguoiDungNestedInput
+  Roles?: Prisma.RolesUpdateOneRequiredWithoutNguoiDungNestedInput
+  Phong?: Prisma.PhongUpdateManyWithoutNguoiDungNestedInput
+  ThanhToan?: Prisma.ThanhToanUpdateManyWithoutNguoiDungNestedInput
+  ThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDung?: Prisma.ThanhVienVipUpdateManyWithoutNguoiDung_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungNestedInput
+  ThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDung?: Prisma.ThanhVienVipUpdateOneWithoutNguoiDung_ThanhVienVip_ma_nguoi_dungToNguoiDungNestedInput
+  ThongBao?: Prisma.ThongBaoUpdateManyWithoutNguoiDungNestedInput
+  VoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDung?: Prisma.VoucherKhachHangUpdateManyWithoutNguoiDung_VoucherKhachHang_nguoi_cap_idToNguoiDungNestedInput
+  VoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDung?: Prisma.VoucherKhachHangUpdateManyWithoutNguoiDung_VoucherKhachHang_ma_nguoi_dungToNguoiDungNestedInput
+  YeuThich?: Prisma.YeuThichUpdateManyWithoutNguoiDungNestedInput
+}
+
+export type NguoiDungUncheckedUpdateWithoutVoucherInput = {
+  id?: Prisma.IntFieldUpdateOperationsInput | number
+  name?: Prisma.StringFieldUpdateOperationsInput | string
+  email?: Prisma.StringFieldUpdateOperationsInput | string
+  pass_word?: Prisma.StringFieldUpdateOperationsInput | string
+  phone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  birth_day?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  gender?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  roleId?: Prisma.IntFieldUpdateOperationsInput | number
+  deletedBy?: Prisma.IntFieldUpdateOperationsInput | number
+  isDeleted?: Prisma.BoolFieldUpdateOperationsInput | boolean
+  deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  avatar?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  BinhLuan?: Prisma.BinhLuanUncheckedUpdateManyWithoutNguoiDungNestedInput
+  DangKyChuPhong?: Prisma.DangKyChuPhongUncheckedUpdateManyWithoutNguoiDungNestedInput
+  DatPhong?: Prisma.DatPhongUncheckedUpdateManyWithoutNguoiDungNestedInput
+  DatPhong_DatPhong_nguoi_huy_idToNguoiDung?: Prisma.DatPhongUncheckedUpdateManyWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungNestedInput
+  HoanTien_HoanTien_nguoi_xu_ly_idToNguoiDung?: Prisma.HoanTienUncheckedUpdateManyWithoutNguoiDung_HoanTien_nguoi_xu_ly_idToNguoiDungNestedInput
+  HoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDung?: Prisma.HoanTienUncheckedUpdateManyWithoutNguoiDung_HoanTien_ma_nguoi_yeu_cauToNguoiDungNestedInput
+  LichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDung?: Prisma.LichSuHangVipUncheckedUpdateManyWithoutNguoiDung_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungNestedInput
+  LichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDung?: Prisma.LichSuHangVipUncheckedUpdateManyWithoutNguoiDung_LichSuHangVip_ma_nguoi_dungToNguoiDungNestedInput
+  Phong?: Prisma.PhongUncheckedUpdateManyWithoutNguoiDungNestedInput
+  ThanhToan?: Prisma.ThanhToanUncheckedUpdateManyWithoutNguoiDungNestedInput
+  ThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDung?: Prisma.ThanhVienVipUncheckedUpdateManyWithoutNguoiDung_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungNestedInput
+  ThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDung?: Prisma.ThanhVienVipUncheckedUpdateOneWithoutNguoiDung_ThanhVienVip_ma_nguoi_dungToNguoiDungNestedInput
+  ThongBao?: Prisma.ThongBaoUncheckedUpdateManyWithoutNguoiDungNestedInput
+  VoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDung?: Prisma.VoucherKhachHangUncheckedUpdateManyWithoutNguoiDung_VoucherKhachHang_nguoi_cap_idToNguoiDungNestedInput
+  VoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDung?: Prisma.VoucherKhachHangUncheckedUpdateManyWithoutNguoiDung_VoucherKhachHang_ma_nguoi_dungToNguoiDungNestedInput
+  YeuThich?: Prisma.YeuThichUncheckedUpdateManyWithoutNguoiDungNestedInput
+}
+
+export type NguoiDungCreateWithoutVoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDungInput = {
+  name: string
+  email: string
+  pass_word: string
+  phone?: string | null
+  birth_day?: Date | string | null
+  gender?: boolean | null
+  deletedBy?: number
+  isDeleted?: boolean
+  deletedAt?: Date | string | null
+  createdAt?: Date | string
+  updatedAt?: Date | string
+  avatar?: string | null
+  BinhLuan?: Prisma.BinhLuanCreateNestedManyWithoutNguoiDungInput
+  DangKyChuPhong?: Prisma.DangKyChuPhongCreateNestedManyWithoutNguoiDungInput
+  DatPhong?: Prisma.DatPhongCreateNestedManyWithoutNguoiDungInput
+  DatPhong_DatPhong_nguoi_huy_idToNguoiDung?: Prisma.DatPhongCreateNestedManyWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungInput
+  HoanTien_HoanTien_nguoi_xu_ly_idToNguoiDung?: Prisma.HoanTienCreateNestedManyWithoutNguoiDung_HoanTien_nguoi_xu_ly_idToNguoiDungInput
+  HoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDung?: Prisma.HoanTienCreateNestedManyWithoutNguoiDung_HoanTien_ma_nguoi_yeu_cauToNguoiDungInput
+  LichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDung?: Prisma.LichSuHangVipCreateNestedManyWithoutNguoiDung_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungInput
+  LichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDung?: Prisma.LichSuHangVipCreateNestedManyWithoutNguoiDung_LichSuHangVip_ma_nguoi_dungToNguoiDungInput
+  Roles?: Prisma.RolesCreateNestedOneWithoutNguoiDungInput
+  Phong?: Prisma.PhongCreateNestedManyWithoutNguoiDungInput
+  ThanhToan?: Prisma.ThanhToanCreateNestedManyWithoutNguoiDungInput
+  ThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDung?: Prisma.ThanhVienVipCreateNestedManyWithoutNguoiDung_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungInput
+  ThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDung?: Prisma.ThanhVienVipCreateNestedOneWithoutNguoiDung_ThanhVienVip_ma_nguoi_dungToNguoiDungInput
+  ThongBao?: Prisma.ThongBaoCreateNestedManyWithoutNguoiDungInput
+  Voucher?: Prisma.VoucherCreateNestedManyWithoutNguoiDungInput
+  VoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDung?: Prisma.VoucherKhachHangCreateNestedManyWithoutNguoiDung_VoucherKhachHang_ma_nguoi_dungToNguoiDungInput
+  YeuThich?: Prisma.YeuThichCreateNestedManyWithoutNguoiDungInput
+}
+
+export type NguoiDungUncheckedCreateWithoutVoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDungInput = {
+  id?: number
+  name: string
+  email: string
+  pass_word: string
+  phone?: string | null
+  birth_day?: Date | string | null
+  gender?: boolean | null
+  roleId?: number
+  deletedBy?: number
+  isDeleted?: boolean
+  deletedAt?: Date | string | null
+  createdAt?: Date | string
+  updatedAt?: Date | string
+  avatar?: string | null
+  BinhLuan?: Prisma.BinhLuanUncheckedCreateNestedManyWithoutNguoiDungInput
+  DangKyChuPhong?: Prisma.DangKyChuPhongUncheckedCreateNestedManyWithoutNguoiDungInput
+  DatPhong?: Prisma.DatPhongUncheckedCreateNestedManyWithoutNguoiDungInput
+  DatPhong_DatPhong_nguoi_huy_idToNguoiDung?: Prisma.DatPhongUncheckedCreateNestedManyWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungInput
+  HoanTien_HoanTien_nguoi_xu_ly_idToNguoiDung?: Prisma.HoanTienUncheckedCreateNestedManyWithoutNguoiDung_HoanTien_nguoi_xu_ly_idToNguoiDungInput
+  HoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDung?: Prisma.HoanTienUncheckedCreateNestedManyWithoutNguoiDung_HoanTien_ma_nguoi_yeu_cauToNguoiDungInput
+  LichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDung?: Prisma.LichSuHangVipUncheckedCreateNestedManyWithoutNguoiDung_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungInput
+  LichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDung?: Prisma.LichSuHangVipUncheckedCreateNestedManyWithoutNguoiDung_LichSuHangVip_ma_nguoi_dungToNguoiDungInput
+  Phong?: Prisma.PhongUncheckedCreateNestedManyWithoutNguoiDungInput
+  ThanhToan?: Prisma.ThanhToanUncheckedCreateNestedManyWithoutNguoiDungInput
+  ThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDung?: Prisma.ThanhVienVipUncheckedCreateNestedManyWithoutNguoiDung_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungInput
+  ThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDung?: Prisma.ThanhVienVipUncheckedCreateNestedOneWithoutNguoiDung_ThanhVienVip_ma_nguoi_dungToNguoiDungInput
+  ThongBao?: Prisma.ThongBaoUncheckedCreateNestedManyWithoutNguoiDungInput
+  Voucher?: Prisma.VoucherUncheckedCreateNestedManyWithoutNguoiDungInput
+  VoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDung?: Prisma.VoucherKhachHangUncheckedCreateNestedManyWithoutNguoiDung_VoucherKhachHang_ma_nguoi_dungToNguoiDungInput
+  YeuThich?: Prisma.YeuThichUncheckedCreateNestedManyWithoutNguoiDungInput
+}
+
+export type NguoiDungCreateOrConnectWithoutVoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDungInput = {
+  where: Prisma.NguoiDungWhereUniqueInput
+  create: Prisma.XOR<Prisma.NguoiDungCreateWithoutVoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDungInput, Prisma.NguoiDungUncheckedCreateWithoutVoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDungInput>
+}
+
+export type NguoiDungCreateWithoutVoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDungInput = {
+  name: string
+  email: string
+  pass_word: string
+  phone?: string | null
+  birth_day?: Date | string | null
+  gender?: boolean | null
+  deletedBy?: number
+  isDeleted?: boolean
+  deletedAt?: Date | string | null
+  createdAt?: Date | string
+  updatedAt?: Date | string
+  avatar?: string | null
+  BinhLuan?: Prisma.BinhLuanCreateNestedManyWithoutNguoiDungInput
+  DangKyChuPhong?: Prisma.DangKyChuPhongCreateNestedManyWithoutNguoiDungInput
+  DatPhong?: Prisma.DatPhongCreateNestedManyWithoutNguoiDungInput
+  DatPhong_DatPhong_nguoi_huy_idToNguoiDung?: Prisma.DatPhongCreateNestedManyWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungInput
+  HoanTien_HoanTien_nguoi_xu_ly_idToNguoiDung?: Prisma.HoanTienCreateNestedManyWithoutNguoiDung_HoanTien_nguoi_xu_ly_idToNguoiDungInput
+  HoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDung?: Prisma.HoanTienCreateNestedManyWithoutNguoiDung_HoanTien_ma_nguoi_yeu_cauToNguoiDungInput
+  LichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDung?: Prisma.LichSuHangVipCreateNestedManyWithoutNguoiDung_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungInput
+  LichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDung?: Prisma.LichSuHangVipCreateNestedManyWithoutNguoiDung_LichSuHangVip_ma_nguoi_dungToNguoiDungInput
+  Roles?: Prisma.RolesCreateNestedOneWithoutNguoiDungInput
+  Phong?: Prisma.PhongCreateNestedManyWithoutNguoiDungInput
+  ThanhToan?: Prisma.ThanhToanCreateNestedManyWithoutNguoiDungInput
+  ThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDung?: Prisma.ThanhVienVipCreateNestedManyWithoutNguoiDung_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungInput
+  ThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDung?: Prisma.ThanhVienVipCreateNestedOneWithoutNguoiDung_ThanhVienVip_ma_nguoi_dungToNguoiDungInput
+  ThongBao?: Prisma.ThongBaoCreateNestedManyWithoutNguoiDungInput
+  Voucher?: Prisma.VoucherCreateNestedManyWithoutNguoiDungInput
+  VoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDung?: Prisma.VoucherKhachHangCreateNestedManyWithoutNguoiDung_VoucherKhachHang_nguoi_cap_idToNguoiDungInput
+  YeuThich?: Prisma.YeuThichCreateNestedManyWithoutNguoiDungInput
+}
+
+export type NguoiDungUncheckedCreateWithoutVoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDungInput = {
+  id?: number
+  name: string
+  email: string
+  pass_word: string
+  phone?: string | null
+  birth_day?: Date | string | null
+  gender?: boolean | null
+  roleId?: number
+  deletedBy?: number
+  isDeleted?: boolean
+  deletedAt?: Date | string | null
+  createdAt?: Date | string
+  updatedAt?: Date | string
+  avatar?: string | null
+  BinhLuan?: Prisma.BinhLuanUncheckedCreateNestedManyWithoutNguoiDungInput
+  DangKyChuPhong?: Prisma.DangKyChuPhongUncheckedCreateNestedManyWithoutNguoiDungInput
+  DatPhong?: Prisma.DatPhongUncheckedCreateNestedManyWithoutNguoiDungInput
+  DatPhong_DatPhong_nguoi_huy_idToNguoiDung?: Prisma.DatPhongUncheckedCreateNestedManyWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungInput
+  HoanTien_HoanTien_nguoi_xu_ly_idToNguoiDung?: Prisma.HoanTienUncheckedCreateNestedManyWithoutNguoiDung_HoanTien_nguoi_xu_ly_idToNguoiDungInput
+  HoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDung?: Prisma.HoanTienUncheckedCreateNestedManyWithoutNguoiDung_HoanTien_ma_nguoi_yeu_cauToNguoiDungInput
+  LichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDung?: Prisma.LichSuHangVipUncheckedCreateNestedManyWithoutNguoiDung_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungInput
+  LichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDung?: Prisma.LichSuHangVipUncheckedCreateNestedManyWithoutNguoiDung_LichSuHangVip_ma_nguoi_dungToNguoiDungInput
+  Phong?: Prisma.PhongUncheckedCreateNestedManyWithoutNguoiDungInput
+  ThanhToan?: Prisma.ThanhToanUncheckedCreateNestedManyWithoutNguoiDungInput
+  ThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDung?: Prisma.ThanhVienVipUncheckedCreateNestedManyWithoutNguoiDung_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungInput
+  ThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDung?: Prisma.ThanhVienVipUncheckedCreateNestedOneWithoutNguoiDung_ThanhVienVip_ma_nguoi_dungToNguoiDungInput
+  ThongBao?: Prisma.ThongBaoUncheckedCreateNestedManyWithoutNguoiDungInput
+  Voucher?: Prisma.VoucherUncheckedCreateNestedManyWithoutNguoiDungInput
+  VoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDung?: Prisma.VoucherKhachHangUncheckedCreateNestedManyWithoutNguoiDung_VoucherKhachHang_nguoi_cap_idToNguoiDungInput
+  YeuThich?: Prisma.YeuThichUncheckedCreateNestedManyWithoutNguoiDungInput
+}
+
+export type NguoiDungCreateOrConnectWithoutVoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDungInput = {
+  where: Prisma.NguoiDungWhereUniqueInput
+  create: Prisma.XOR<Prisma.NguoiDungCreateWithoutVoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDungInput, Prisma.NguoiDungUncheckedCreateWithoutVoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDungInput>
+}
+
+export type NguoiDungUpsertWithoutVoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDungInput = {
+  update: Prisma.XOR<Prisma.NguoiDungUpdateWithoutVoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDungInput, Prisma.NguoiDungUncheckedUpdateWithoutVoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDungInput>
+  create: Prisma.XOR<Prisma.NguoiDungCreateWithoutVoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDungInput, Prisma.NguoiDungUncheckedCreateWithoutVoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDungInput>
+  where?: Prisma.NguoiDungWhereInput
+}
+
+export type NguoiDungUpdateToOneWithWhereWithoutVoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDungInput = {
+  where?: Prisma.NguoiDungWhereInput
+  data: Prisma.XOR<Prisma.NguoiDungUpdateWithoutVoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDungInput, Prisma.NguoiDungUncheckedUpdateWithoutVoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDungInput>
+}
+
+export type NguoiDungUpdateWithoutVoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDungInput = {
+  name?: Prisma.StringFieldUpdateOperationsInput | string
+  email?: Prisma.StringFieldUpdateOperationsInput | string
+  pass_word?: Prisma.StringFieldUpdateOperationsInput | string
+  phone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  birth_day?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  gender?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  deletedBy?: Prisma.IntFieldUpdateOperationsInput | number
+  isDeleted?: Prisma.BoolFieldUpdateOperationsInput | boolean
+  deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  avatar?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  BinhLuan?: Prisma.BinhLuanUpdateManyWithoutNguoiDungNestedInput
+  DangKyChuPhong?: Prisma.DangKyChuPhongUpdateManyWithoutNguoiDungNestedInput
+  DatPhong?: Prisma.DatPhongUpdateManyWithoutNguoiDungNestedInput
+  DatPhong_DatPhong_nguoi_huy_idToNguoiDung?: Prisma.DatPhongUpdateManyWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungNestedInput
+  HoanTien_HoanTien_nguoi_xu_ly_idToNguoiDung?: Prisma.HoanTienUpdateManyWithoutNguoiDung_HoanTien_nguoi_xu_ly_idToNguoiDungNestedInput
+  HoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDung?: Prisma.HoanTienUpdateManyWithoutNguoiDung_HoanTien_ma_nguoi_yeu_cauToNguoiDungNestedInput
+  LichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDung?: Prisma.LichSuHangVipUpdateManyWithoutNguoiDung_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungNestedInput
+  LichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDung?: Prisma.LichSuHangVipUpdateManyWithoutNguoiDung_LichSuHangVip_ma_nguoi_dungToNguoiDungNestedInput
+  Roles?: Prisma.RolesUpdateOneRequiredWithoutNguoiDungNestedInput
+  Phong?: Prisma.PhongUpdateManyWithoutNguoiDungNestedInput
+  ThanhToan?: Prisma.ThanhToanUpdateManyWithoutNguoiDungNestedInput
+  ThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDung?: Prisma.ThanhVienVipUpdateManyWithoutNguoiDung_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungNestedInput
+  ThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDung?: Prisma.ThanhVienVipUpdateOneWithoutNguoiDung_ThanhVienVip_ma_nguoi_dungToNguoiDungNestedInput
+  ThongBao?: Prisma.ThongBaoUpdateManyWithoutNguoiDungNestedInput
+  Voucher?: Prisma.VoucherUpdateManyWithoutNguoiDungNestedInput
+  VoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDung?: Prisma.VoucherKhachHangUpdateManyWithoutNguoiDung_VoucherKhachHang_ma_nguoi_dungToNguoiDungNestedInput
+  YeuThich?: Prisma.YeuThichUpdateManyWithoutNguoiDungNestedInput
+}
+
+export type NguoiDungUncheckedUpdateWithoutVoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDungInput = {
+  id?: Prisma.IntFieldUpdateOperationsInput | number
+  name?: Prisma.StringFieldUpdateOperationsInput | string
+  email?: Prisma.StringFieldUpdateOperationsInput | string
+  pass_word?: Prisma.StringFieldUpdateOperationsInput | string
+  phone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  birth_day?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  gender?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  roleId?: Prisma.IntFieldUpdateOperationsInput | number
+  deletedBy?: Prisma.IntFieldUpdateOperationsInput | number
+  isDeleted?: Prisma.BoolFieldUpdateOperationsInput | boolean
+  deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  avatar?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  BinhLuan?: Prisma.BinhLuanUncheckedUpdateManyWithoutNguoiDungNestedInput
+  DangKyChuPhong?: Prisma.DangKyChuPhongUncheckedUpdateManyWithoutNguoiDungNestedInput
+  DatPhong?: Prisma.DatPhongUncheckedUpdateManyWithoutNguoiDungNestedInput
+  DatPhong_DatPhong_nguoi_huy_idToNguoiDung?: Prisma.DatPhongUncheckedUpdateManyWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungNestedInput
+  HoanTien_HoanTien_nguoi_xu_ly_idToNguoiDung?: Prisma.HoanTienUncheckedUpdateManyWithoutNguoiDung_HoanTien_nguoi_xu_ly_idToNguoiDungNestedInput
+  HoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDung?: Prisma.HoanTienUncheckedUpdateManyWithoutNguoiDung_HoanTien_ma_nguoi_yeu_cauToNguoiDungNestedInput
+  LichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDung?: Prisma.LichSuHangVipUncheckedUpdateManyWithoutNguoiDung_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungNestedInput
+  LichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDung?: Prisma.LichSuHangVipUncheckedUpdateManyWithoutNguoiDung_LichSuHangVip_ma_nguoi_dungToNguoiDungNestedInput
+  Phong?: Prisma.PhongUncheckedUpdateManyWithoutNguoiDungNestedInput
+  ThanhToan?: Prisma.ThanhToanUncheckedUpdateManyWithoutNguoiDungNestedInput
+  ThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDung?: Prisma.ThanhVienVipUncheckedUpdateManyWithoutNguoiDung_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungNestedInput
+  ThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDung?: Prisma.ThanhVienVipUncheckedUpdateOneWithoutNguoiDung_ThanhVienVip_ma_nguoi_dungToNguoiDungNestedInput
+  ThongBao?: Prisma.ThongBaoUncheckedUpdateManyWithoutNguoiDungNestedInput
+  Voucher?: Prisma.VoucherUncheckedUpdateManyWithoutNguoiDungNestedInput
+  VoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDung?: Prisma.VoucherKhachHangUncheckedUpdateManyWithoutNguoiDung_VoucherKhachHang_ma_nguoi_dungToNguoiDungNestedInput
+  YeuThich?: Prisma.YeuThichUncheckedUpdateManyWithoutNguoiDungNestedInput
+}
+
+export type NguoiDungUpsertWithoutVoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDungInput = {
+  update: Prisma.XOR<Prisma.NguoiDungUpdateWithoutVoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDungInput, Prisma.NguoiDungUncheckedUpdateWithoutVoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDungInput>
+  create: Prisma.XOR<Prisma.NguoiDungCreateWithoutVoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDungInput, Prisma.NguoiDungUncheckedCreateWithoutVoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDungInput>
+  where?: Prisma.NguoiDungWhereInput
+}
+
+export type NguoiDungUpdateToOneWithWhereWithoutVoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDungInput = {
+  where?: Prisma.NguoiDungWhereInput
+  data: Prisma.XOR<Prisma.NguoiDungUpdateWithoutVoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDungInput, Prisma.NguoiDungUncheckedUpdateWithoutVoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDungInput>
+}
+
+export type NguoiDungUpdateWithoutVoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDungInput = {
+  name?: Prisma.StringFieldUpdateOperationsInput | string
+  email?: Prisma.StringFieldUpdateOperationsInput | string
+  pass_word?: Prisma.StringFieldUpdateOperationsInput | string
+  phone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  birth_day?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  gender?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  deletedBy?: Prisma.IntFieldUpdateOperationsInput | number
+  isDeleted?: Prisma.BoolFieldUpdateOperationsInput | boolean
+  deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  avatar?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  BinhLuan?: Prisma.BinhLuanUpdateManyWithoutNguoiDungNestedInput
+  DangKyChuPhong?: Prisma.DangKyChuPhongUpdateManyWithoutNguoiDungNestedInput
+  DatPhong?: Prisma.DatPhongUpdateManyWithoutNguoiDungNestedInput
+  DatPhong_DatPhong_nguoi_huy_idToNguoiDung?: Prisma.DatPhongUpdateManyWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungNestedInput
+  HoanTien_HoanTien_nguoi_xu_ly_idToNguoiDung?: Prisma.HoanTienUpdateManyWithoutNguoiDung_HoanTien_nguoi_xu_ly_idToNguoiDungNestedInput
+  HoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDung?: Prisma.HoanTienUpdateManyWithoutNguoiDung_HoanTien_ma_nguoi_yeu_cauToNguoiDungNestedInput
+  LichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDung?: Prisma.LichSuHangVipUpdateManyWithoutNguoiDung_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungNestedInput
+  LichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDung?: Prisma.LichSuHangVipUpdateManyWithoutNguoiDung_LichSuHangVip_ma_nguoi_dungToNguoiDungNestedInput
+  Roles?: Prisma.RolesUpdateOneRequiredWithoutNguoiDungNestedInput
+  Phong?: Prisma.PhongUpdateManyWithoutNguoiDungNestedInput
+  ThanhToan?: Prisma.ThanhToanUpdateManyWithoutNguoiDungNestedInput
+  ThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDung?: Prisma.ThanhVienVipUpdateManyWithoutNguoiDung_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungNestedInput
+  ThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDung?: Prisma.ThanhVienVipUpdateOneWithoutNguoiDung_ThanhVienVip_ma_nguoi_dungToNguoiDungNestedInput
+  ThongBao?: Prisma.ThongBaoUpdateManyWithoutNguoiDungNestedInput
+  Voucher?: Prisma.VoucherUpdateManyWithoutNguoiDungNestedInput
+  VoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDung?: Prisma.VoucherKhachHangUpdateManyWithoutNguoiDung_VoucherKhachHang_nguoi_cap_idToNguoiDungNestedInput
+  YeuThich?: Prisma.YeuThichUpdateManyWithoutNguoiDungNestedInput
+}
+
+export type NguoiDungUncheckedUpdateWithoutVoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDungInput = {
+  id?: Prisma.IntFieldUpdateOperationsInput | number
+  name?: Prisma.StringFieldUpdateOperationsInput | string
+  email?: Prisma.StringFieldUpdateOperationsInput | string
+  pass_word?: Prisma.StringFieldUpdateOperationsInput | string
+  phone?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  birth_day?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  gender?: Prisma.NullableBoolFieldUpdateOperationsInput | boolean | null
+  roleId?: Prisma.IntFieldUpdateOperationsInput | number
+  deletedBy?: Prisma.IntFieldUpdateOperationsInput | number
+  isDeleted?: Prisma.BoolFieldUpdateOperationsInput | boolean
+  deletedAt?: Prisma.NullableDateTimeFieldUpdateOperationsInput | Date | string | null
+  createdAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
+  avatar?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
+  BinhLuan?: Prisma.BinhLuanUncheckedUpdateManyWithoutNguoiDungNestedInput
+  DangKyChuPhong?: Prisma.DangKyChuPhongUncheckedUpdateManyWithoutNguoiDungNestedInput
+  DatPhong?: Prisma.DatPhongUncheckedUpdateManyWithoutNguoiDungNestedInput
+  DatPhong_DatPhong_nguoi_huy_idToNguoiDung?: Prisma.DatPhongUncheckedUpdateManyWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungNestedInput
+  HoanTien_HoanTien_nguoi_xu_ly_idToNguoiDung?: Prisma.HoanTienUncheckedUpdateManyWithoutNguoiDung_HoanTien_nguoi_xu_ly_idToNguoiDungNestedInput
+  HoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDung?: Prisma.HoanTienUncheckedUpdateManyWithoutNguoiDung_HoanTien_ma_nguoi_yeu_cauToNguoiDungNestedInput
+  LichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDung?: Prisma.LichSuHangVipUncheckedUpdateManyWithoutNguoiDung_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungNestedInput
+  LichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDung?: Prisma.LichSuHangVipUncheckedUpdateManyWithoutNguoiDung_LichSuHangVip_ma_nguoi_dungToNguoiDungNestedInput
+  Phong?: Prisma.PhongUncheckedUpdateManyWithoutNguoiDungNestedInput
+  ThanhToan?: Prisma.ThanhToanUncheckedUpdateManyWithoutNguoiDungNestedInput
+  ThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDung?: Prisma.ThanhVienVipUncheckedUpdateManyWithoutNguoiDung_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungNestedInput
+  ThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDung?: Prisma.ThanhVienVipUncheckedUpdateOneWithoutNguoiDung_ThanhVienVip_ma_nguoi_dungToNguoiDungNestedInput
+  ThongBao?: Prisma.ThongBaoUncheckedUpdateManyWithoutNguoiDungNestedInput
+  Voucher?: Prisma.VoucherUncheckedUpdateManyWithoutNguoiDungNestedInput
+  VoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDung?: Prisma.VoucherKhachHangUncheckedUpdateManyWithoutNguoiDung_VoucherKhachHang_nguoi_cap_idToNguoiDungNestedInput
+  YeuThich?: Prisma.YeuThichUncheckedUpdateManyWithoutNguoiDungNestedInput
+}
+
 export type NguoiDungCreateManyRolesInput = {
   id?: number
   name: string
@@ -955,7 +3627,22 @@ export type NguoiDungUpdateWithoutRolesInput = {
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   avatar?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   BinhLuan?: Prisma.BinhLuanUpdateManyWithoutNguoiDungNestedInput
+  DangKyChuPhong?: Prisma.DangKyChuPhongUpdateManyWithoutNguoiDungNestedInput
   DatPhong?: Prisma.DatPhongUpdateManyWithoutNguoiDungNestedInput
+  DatPhong_DatPhong_nguoi_huy_idToNguoiDung?: Prisma.DatPhongUpdateManyWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungNestedInput
+  HoanTien_HoanTien_nguoi_xu_ly_idToNguoiDung?: Prisma.HoanTienUpdateManyWithoutNguoiDung_HoanTien_nguoi_xu_ly_idToNguoiDungNestedInput
+  HoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDung?: Prisma.HoanTienUpdateManyWithoutNguoiDung_HoanTien_ma_nguoi_yeu_cauToNguoiDungNestedInput
+  LichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDung?: Prisma.LichSuHangVipUpdateManyWithoutNguoiDung_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungNestedInput
+  LichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDung?: Prisma.LichSuHangVipUpdateManyWithoutNguoiDung_LichSuHangVip_ma_nguoi_dungToNguoiDungNestedInput
+  Phong?: Prisma.PhongUpdateManyWithoutNguoiDungNestedInput
+  ThanhToan?: Prisma.ThanhToanUpdateManyWithoutNguoiDungNestedInput
+  ThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDung?: Prisma.ThanhVienVipUpdateManyWithoutNguoiDung_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungNestedInput
+  ThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDung?: Prisma.ThanhVienVipUpdateOneWithoutNguoiDung_ThanhVienVip_ma_nguoi_dungToNguoiDungNestedInput
+  ThongBao?: Prisma.ThongBaoUpdateManyWithoutNguoiDungNestedInput
+  Voucher?: Prisma.VoucherUpdateManyWithoutNguoiDungNestedInput
+  VoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDung?: Prisma.VoucherKhachHangUpdateManyWithoutNguoiDung_VoucherKhachHang_nguoi_cap_idToNguoiDungNestedInput
+  VoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDung?: Prisma.VoucherKhachHangUpdateManyWithoutNguoiDung_VoucherKhachHang_ma_nguoi_dungToNguoiDungNestedInput
+  YeuThich?: Prisma.YeuThichUpdateManyWithoutNguoiDungNestedInput
 }
 
 export type NguoiDungUncheckedUpdateWithoutRolesInput = {
@@ -973,7 +3660,22 @@ export type NguoiDungUncheckedUpdateWithoutRolesInput = {
   updatedAt?: Prisma.DateTimeFieldUpdateOperationsInput | Date | string
   avatar?: Prisma.NullableStringFieldUpdateOperationsInput | string | null
   BinhLuan?: Prisma.BinhLuanUncheckedUpdateManyWithoutNguoiDungNestedInput
+  DangKyChuPhong?: Prisma.DangKyChuPhongUncheckedUpdateManyWithoutNguoiDungNestedInput
   DatPhong?: Prisma.DatPhongUncheckedUpdateManyWithoutNguoiDungNestedInput
+  DatPhong_DatPhong_nguoi_huy_idToNguoiDung?: Prisma.DatPhongUncheckedUpdateManyWithoutNguoiDung_DatPhong_nguoi_huy_idToNguoiDungNestedInput
+  HoanTien_HoanTien_nguoi_xu_ly_idToNguoiDung?: Prisma.HoanTienUncheckedUpdateManyWithoutNguoiDung_HoanTien_nguoi_xu_ly_idToNguoiDungNestedInput
+  HoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDung?: Prisma.HoanTienUncheckedUpdateManyWithoutNguoiDung_HoanTien_ma_nguoi_yeu_cauToNguoiDungNestedInput
+  LichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDung?: Prisma.LichSuHangVipUncheckedUpdateManyWithoutNguoiDung_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungNestedInput
+  LichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDung?: Prisma.LichSuHangVipUncheckedUpdateManyWithoutNguoiDung_LichSuHangVip_ma_nguoi_dungToNguoiDungNestedInput
+  Phong?: Prisma.PhongUncheckedUpdateManyWithoutNguoiDungNestedInput
+  ThanhToan?: Prisma.ThanhToanUncheckedUpdateManyWithoutNguoiDungNestedInput
+  ThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDung?: Prisma.ThanhVienVipUncheckedUpdateManyWithoutNguoiDung_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungNestedInput
+  ThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDung?: Prisma.ThanhVienVipUncheckedUpdateOneWithoutNguoiDung_ThanhVienVip_ma_nguoi_dungToNguoiDungNestedInput
+  ThongBao?: Prisma.ThongBaoUncheckedUpdateManyWithoutNguoiDungNestedInput
+  Voucher?: Prisma.VoucherUncheckedUpdateManyWithoutNguoiDungNestedInput
+  VoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDung?: Prisma.VoucherKhachHangUncheckedUpdateManyWithoutNguoiDung_VoucherKhachHang_nguoi_cap_idToNguoiDungNestedInput
+  VoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDung?: Prisma.VoucherKhachHangUncheckedUpdateManyWithoutNguoiDung_VoucherKhachHang_ma_nguoi_dungToNguoiDungNestedInput
+  YeuThich?: Prisma.YeuThichUncheckedUpdateManyWithoutNguoiDungNestedInput
 }
 
 export type NguoiDungUncheckedUpdateManyWithoutRolesInput = {
@@ -999,12 +3701,40 @@ export type NguoiDungUncheckedUpdateManyWithoutRolesInput = {
 
 export type NguoiDungCountOutputType = {
   BinhLuan: number
+  DangKyChuPhong: number
   DatPhong: number
+  DatPhong_DatPhong_nguoi_huy_idToNguoiDung: number
+  HoanTien_HoanTien_nguoi_xu_ly_idToNguoiDung: number
+  HoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDung: number
+  LichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDung: number
+  LichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDung: number
+  Phong: number
+  ThanhToan: number
+  ThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDung: number
+  ThongBao: number
+  Voucher: number
+  VoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDung: number
+  VoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDung: number
+  YeuThich: number
 }
 
 export type NguoiDungCountOutputTypeSelect<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
   BinhLuan?: boolean | NguoiDungCountOutputTypeCountBinhLuanArgs
+  DangKyChuPhong?: boolean | NguoiDungCountOutputTypeCountDangKyChuPhongArgs
   DatPhong?: boolean | NguoiDungCountOutputTypeCountDatPhongArgs
+  DatPhong_DatPhong_nguoi_huy_idToNguoiDung?: boolean | NguoiDungCountOutputTypeCountDatPhong_DatPhong_nguoi_huy_idToNguoiDungArgs
+  HoanTien_HoanTien_nguoi_xu_ly_idToNguoiDung?: boolean | NguoiDungCountOutputTypeCountHoanTien_HoanTien_nguoi_xu_ly_idToNguoiDungArgs
+  HoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDung?: boolean | NguoiDungCountOutputTypeCountHoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDungArgs
+  LichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDung?: boolean | NguoiDungCountOutputTypeCountLichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungArgs
+  LichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDung?: boolean | NguoiDungCountOutputTypeCountLichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDungArgs
+  Phong?: boolean | NguoiDungCountOutputTypeCountPhongArgs
+  ThanhToan?: boolean | NguoiDungCountOutputTypeCountThanhToanArgs
+  ThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDung?: boolean | NguoiDungCountOutputTypeCountThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungArgs
+  ThongBao?: boolean | NguoiDungCountOutputTypeCountThongBaoArgs
+  Voucher?: boolean | NguoiDungCountOutputTypeCountVoucherArgs
+  VoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDung?: boolean | NguoiDungCountOutputTypeCountVoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDungArgs
+  VoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDung?: boolean | NguoiDungCountOutputTypeCountVoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDungArgs
+  YeuThich?: boolean | NguoiDungCountOutputTypeCountYeuThichArgs
 }
 
 /**
@@ -1027,8 +3757,106 @@ export type NguoiDungCountOutputTypeCountBinhLuanArgs<ExtArgs extends runtime.Ty
 /**
  * NguoiDungCountOutputType without action
  */
+export type NguoiDungCountOutputTypeCountDangKyChuPhongArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
+  where?: Prisma.DangKyChuPhongWhereInput
+}
+
+/**
+ * NguoiDungCountOutputType without action
+ */
 export type NguoiDungCountOutputTypeCountDatPhongArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
   where?: Prisma.DatPhongWhereInput
+}
+
+/**
+ * NguoiDungCountOutputType without action
+ */
+export type NguoiDungCountOutputTypeCountDatPhong_DatPhong_nguoi_huy_idToNguoiDungArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
+  where?: Prisma.DatPhongWhereInput
+}
+
+/**
+ * NguoiDungCountOutputType without action
+ */
+export type NguoiDungCountOutputTypeCountHoanTien_HoanTien_nguoi_xu_ly_idToNguoiDungArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
+  where?: Prisma.HoanTienWhereInput
+}
+
+/**
+ * NguoiDungCountOutputType without action
+ */
+export type NguoiDungCountOutputTypeCountHoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDungArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
+  where?: Prisma.HoanTienWhereInput
+}
+
+/**
+ * NguoiDungCountOutputType without action
+ */
+export type NguoiDungCountOutputTypeCountLichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
+  where?: Prisma.LichSuHangVipWhereInput
+}
+
+/**
+ * NguoiDungCountOutputType without action
+ */
+export type NguoiDungCountOutputTypeCountLichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDungArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
+  where?: Prisma.LichSuHangVipWhereInput
+}
+
+/**
+ * NguoiDungCountOutputType without action
+ */
+export type NguoiDungCountOutputTypeCountPhongArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
+  where?: Prisma.PhongWhereInput
+}
+
+/**
+ * NguoiDungCountOutputType without action
+ */
+export type NguoiDungCountOutputTypeCountThanhToanArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
+  where?: Prisma.ThanhToanWhereInput
+}
+
+/**
+ * NguoiDungCountOutputType without action
+ */
+export type NguoiDungCountOutputTypeCountThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
+  where?: Prisma.ThanhVienVipWhereInput
+}
+
+/**
+ * NguoiDungCountOutputType without action
+ */
+export type NguoiDungCountOutputTypeCountThongBaoArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
+  where?: Prisma.ThongBaoWhereInput
+}
+
+/**
+ * NguoiDungCountOutputType without action
+ */
+export type NguoiDungCountOutputTypeCountVoucherArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
+  where?: Prisma.VoucherWhereInput
+}
+
+/**
+ * NguoiDungCountOutputType without action
+ */
+export type NguoiDungCountOutputTypeCountVoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDungArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
+  where?: Prisma.VoucherKhachHangWhereInput
+}
+
+/**
+ * NguoiDungCountOutputType without action
+ */
+export type NguoiDungCountOutputTypeCountVoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDungArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
+  where?: Prisma.VoucherKhachHangWhereInput
+}
+
+/**
+ * NguoiDungCountOutputType without action
+ */
+export type NguoiDungCountOutputTypeCountYeuThichArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
+  where?: Prisma.YeuThichWhereInput
 }
 
 
@@ -1048,8 +3876,23 @@ export type NguoiDungSelect<ExtArgs extends runtime.Types.Extensions.InternalArg
   updatedAt?: boolean
   avatar?: boolean
   BinhLuan?: boolean | Prisma.NguoiDung$BinhLuanArgs<ExtArgs>
+  DangKyChuPhong?: boolean | Prisma.NguoiDung$DangKyChuPhongArgs<ExtArgs>
   DatPhong?: boolean | Prisma.NguoiDung$DatPhongArgs<ExtArgs>
+  DatPhong_DatPhong_nguoi_huy_idToNguoiDung?: boolean | Prisma.NguoiDung$DatPhong_DatPhong_nguoi_huy_idToNguoiDungArgs<ExtArgs>
+  HoanTien_HoanTien_nguoi_xu_ly_idToNguoiDung?: boolean | Prisma.NguoiDung$HoanTien_HoanTien_nguoi_xu_ly_idToNguoiDungArgs<ExtArgs>
+  HoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDung?: boolean | Prisma.NguoiDung$HoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDungArgs<ExtArgs>
+  LichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDung?: boolean | Prisma.NguoiDung$LichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungArgs<ExtArgs>
+  LichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDung?: boolean | Prisma.NguoiDung$LichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDungArgs<ExtArgs>
   Roles?: boolean | Prisma.RolesDefaultArgs<ExtArgs>
+  Phong?: boolean | Prisma.NguoiDung$PhongArgs<ExtArgs>
+  ThanhToan?: boolean | Prisma.NguoiDung$ThanhToanArgs<ExtArgs>
+  ThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDung?: boolean | Prisma.NguoiDung$ThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungArgs<ExtArgs>
+  ThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDung?: boolean | Prisma.NguoiDung$ThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDungArgs<ExtArgs>
+  ThongBao?: boolean | Prisma.NguoiDung$ThongBaoArgs<ExtArgs>
+  Voucher?: boolean | Prisma.NguoiDung$VoucherArgs<ExtArgs>
+  VoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDung?: boolean | Prisma.NguoiDung$VoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDungArgs<ExtArgs>
+  VoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDung?: boolean | Prisma.NguoiDung$VoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDungArgs<ExtArgs>
+  YeuThich?: boolean | Prisma.NguoiDung$YeuThichArgs<ExtArgs>
   _count?: boolean | Prisma.NguoiDungCountOutputTypeDefaultArgs<ExtArgs>
 }, ExtArgs["result"]["nguoiDung"]>
 
@@ -1075,8 +3918,23 @@ export type NguoiDungSelectScalar = {
 export type NguoiDungOmit<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = runtime.Types.Extensions.GetOmit<"id" | "name" | "email" | "pass_word" | "phone" | "birth_day" | "gender" | "roleId" | "deletedBy" | "isDeleted" | "deletedAt" | "createdAt" | "updatedAt" | "avatar", ExtArgs["result"]["nguoiDung"]>
 export type NguoiDungInclude<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
   BinhLuan?: boolean | Prisma.NguoiDung$BinhLuanArgs<ExtArgs>
+  DangKyChuPhong?: boolean | Prisma.NguoiDung$DangKyChuPhongArgs<ExtArgs>
   DatPhong?: boolean | Prisma.NguoiDung$DatPhongArgs<ExtArgs>
+  DatPhong_DatPhong_nguoi_huy_idToNguoiDung?: boolean | Prisma.NguoiDung$DatPhong_DatPhong_nguoi_huy_idToNguoiDungArgs<ExtArgs>
+  HoanTien_HoanTien_nguoi_xu_ly_idToNguoiDung?: boolean | Prisma.NguoiDung$HoanTien_HoanTien_nguoi_xu_ly_idToNguoiDungArgs<ExtArgs>
+  HoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDung?: boolean | Prisma.NguoiDung$HoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDungArgs<ExtArgs>
+  LichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDung?: boolean | Prisma.NguoiDung$LichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungArgs<ExtArgs>
+  LichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDung?: boolean | Prisma.NguoiDung$LichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDungArgs<ExtArgs>
   Roles?: boolean | Prisma.RolesDefaultArgs<ExtArgs>
+  Phong?: boolean | Prisma.NguoiDung$PhongArgs<ExtArgs>
+  ThanhToan?: boolean | Prisma.NguoiDung$ThanhToanArgs<ExtArgs>
+  ThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDung?: boolean | Prisma.NguoiDung$ThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungArgs<ExtArgs>
+  ThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDung?: boolean | Prisma.NguoiDung$ThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDungArgs<ExtArgs>
+  ThongBao?: boolean | Prisma.NguoiDung$ThongBaoArgs<ExtArgs>
+  Voucher?: boolean | Prisma.NguoiDung$VoucherArgs<ExtArgs>
+  VoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDung?: boolean | Prisma.NguoiDung$VoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDungArgs<ExtArgs>
+  VoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDung?: boolean | Prisma.NguoiDung$VoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDungArgs<ExtArgs>
+  YeuThich?: boolean | Prisma.NguoiDung$YeuThichArgs<ExtArgs>
   _count?: boolean | Prisma.NguoiDungCountOutputTypeDefaultArgs<ExtArgs>
 }
 
@@ -1084,8 +3942,23 @@ export type $NguoiDungPayload<ExtArgs extends runtime.Types.Extensions.InternalA
   name: "NguoiDung"
   objects: {
     BinhLuan: Prisma.$BinhLuanPayload<ExtArgs>[]
+    DangKyChuPhong: Prisma.$DangKyChuPhongPayload<ExtArgs>[]
     DatPhong: Prisma.$DatPhongPayload<ExtArgs>[]
+    DatPhong_DatPhong_nguoi_huy_idToNguoiDung: Prisma.$DatPhongPayload<ExtArgs>[]
+    HoanTien_HoanTien_nguoi_xu_ly_idToNguoiDung: Prisma.$HoanTienPayload<ExtArgs>[]
+    HoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDung: Prisma.$HoanTienPayload<ExtArgs>[]
+    LichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDung: Prisma.$LichSuHangVipPayload<ExtArgs>[]
+    LichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDung: Prisma.$LichSuHangVipPayload<ExtArgs>[]
     Roles: Prisma.$RolesPayload<ExtArgs>
+    Phong: Prisma.$PhongPayload<ExtArgs>[]
+    ThanhToan: Prisma.$ThanhToanPayload<ExtArgs>[]
+    ThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDung: Prisma.$ThanhVienVipPayload<ExtArgs>[]
+    ThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDung: Prisma.$ThanhVienVipPayload<ExtArgs> | null
+    ThongBao: Prisma.$ThongBaoPayload<ExtArgs>[]
+    Voucher: Prisma.$VoucherPayload<ExtArgs>[]
+    VoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDung: Prisma.$VoucherKhachHangPayload<ExtArgs>[]
+    VoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDung: Prisma.$VoucherKhachHangPayload<ExtArgs>[]
+    YeuThich: Prisma.$YeuThichPayload<ExtArgs>[]
   }
   scalars: runtime.Types.Extensions.GetPayloadResult<{
     id: number
@@ -1443,8 +4316,23 @@ readonly fields: NguoiDungFieldRefs;
 export interface Prisma__NguoiDungClient<T, Null = never, ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs, GlobalOmitOptions = {}> extends Prisma.PrismaPromise<T> {
   readonly [Symbol.toStringTag]: "PrismaPromise"
   BinhLuan<T extends Prisma.NguoiDung$BinhLuanArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.NguoiDung$BinhLuanArgs<ExtArgs>>): Prisma.PrismaPromise<runtime.Types.Result.GetResult<Prisma.$BinhLuanPayload<ExtArgs>, T, "findMany", GlobalOmitOptions> | Null>
+  DangKyChuPhong<T extends Prisma.NguoiDung$DangKyChuPhongArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.NguoiDung$DangKyChuPhongArgs<ExtArgs>>): Prisma.PrismaPromise<runtime.Types.Result.GetResult<Prisma.$DangKyChuPhongPayload<ExtArgs>, T, "findMany", GlobalOmitOptions> | Null>
   DatPhong<T extends Prisma.NguoiDung$DatPhongArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.NguoiDung$DatPhongArgs<ExtArgs>>): Prisma.PrismaPromise<runtime.Types.Result.GetResult<Prisma.$DatPhongPayload<ExtArgs>, T, "findMany", GlobalOmitOptions> | Null>
+  DatPhong_DatPhong_nguoi_huy_idToNguoiDung<T extends Prisma.NguoiDung$DatPhong_DatPhong_nguoi_huy_idToNguoiDungArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.NguoiDung$DatPhong_DatPhong_nguoi_huy_idToNguoiDungArgs<ExtArgs>>): Prisma.PrismaPromise<runtime.Types.Result.GetResult<Prisma.$DatPhongPayload<ExtArgs>, T, "findMany", GlobalOmitOptions> | Null>
+  HoanTien_HoanTien_nguoi_xu_ly_idToNguoiDung<T extends Prisma.NguoiDung$HoanTien_HoanTien_nguoi_xu_ly_idToNguoiDungArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.NguoiDung$HoanTien_HoanTien_nguoi_xu_ly_idToNguoiDungArgs<ExtArgs>>): Prisma.PrismaPromise<runtime.Types.Result.GetResult<Prisma.$HoanTienPayload<ExtArgs>, T, "findMany", GlobalOmitOptions> | Null>
+  HoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDung<T extends Prisma.NguoiDung$HoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDungArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.NguoiDung$HoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDungArgs<ExtArgs>>): Prisma.PrismaPromise<runtime.Types.Result.GetResult<Prisma.$HoanTienPayload<ExtArgs>, T, "findMany", GlobalOmitOptions> | Null>
+  LichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDung<T extends Prisma.NguoiDung$LichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.NguoiDung$LichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungArgs<ExtArgs>>): Prisma.PrismaPromise<runtime.Types.Result.GetResult<Prisma.$LichSuHangVipPayload<ExtArgs>, T, "findMany", GlobalOmitOptions> | Null>
+  LichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDung<T extends Prisma.NguoiDung$LichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDungArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.NguoiDung$LichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDungArgs<ExtArgs>>): Prisma.PrismaPromise<runtime.Types.Result.GetResult<Prisma.$LichSuHangVipPayload<ExtArgs>, T, "findMany", GlobalOmitOptions> | Null>
   Roles<T extends Prisma.RolesDefaultArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.RolesDefaultArgs<ExtArgs>>): Prisma.Prisma__RolesClient<runtime.Types.Result.GetResult<Prisma.$RolesPayload<ExtArgs>, T, "findUniqueOrThrow", GlobalOmitOptions> | Null, Null, ExtArgs, GlobalOmitOptions>
+  Phong<T extends Prisma.NguoiDung$PhongArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.NguoiDung$PhongArgs<ExtArgs>>): Prisma.PrismaPromise<runtime.Types.Result.GetResult<Prisma.$PhongPayload<ExtArgs>, T, "findMany", GlobalOmitOptions> | Null>
+  ThanhToan<T extends Prisma.NguoiDung$ThanhToanArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.NguoiDung$ThanhToanArgs<ExtArgs>>): Prisma.PrismaPromise<runtime.Types.Result.GetResult<Prisma.$ThanhToanPayload<ExtArgs>, T, "findMany", GlobalOmitOptions> | Null>
+  ThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDung<T extends Prisma.NguoiDung$ThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.NguoiDung$ThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungArgs<ExtArgs>>): Prisma.PrismaPromise<runtime.Types.Result.GetResult<Prisma.$ThanhVienVipPayload<ExtArgs>, T, "findMany", GlobalOmitOptions> | Null>
+  ThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDung<T extends Prisma.NguoiDung$ThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDungArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.NguoiDung$ThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDungArgs<ExtArgs>>): Prisma.Prisma__ThanhVienVipClient<runtime.Types.Result.GetResult<Prisma.$ThanhVienVipPayload<ExtArgs>, T, "findUniqueOrThrow", GlobalOmitOptions> | null, null, ExtArgs, GlobalOmitOptions>
+  ThongBao<T extends Prisma.NguoiDung$ThongBaoArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.NguoiDung$ThongBaoArgs<ExtArgs>>): Prisma.PrismaPromise<runtime.Types.Result.GetResult<Prisma.$ThongBaoPayload<ExtArgs>, T, "findMany", GlobalOmitOptions> | Null>
+  Voucher<T extends Prisma.NguoiDung$VoucherArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.NguoiDung$VoucherArgs<ExtArgs>>): Prisma.PrismaPromise<runtime.Types.Result.GetResult<Prisma.$VoucherPayload<ExtArgs>, T, "findMany", GlobalOmitOptions> | Null>
+  VoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDung<T extends Prisma.NguoiDung$VoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDungArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.NguoiDung$VoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDungArgs<ExtArgs>>): Prisma.PrismaPromise<runtime.Types.Result.GetResult<Prisma.$VoucherKhachHangPayload<ExtArgs>, T, "findMany", GlobalOmitOptions> | Null>
+  VoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDung<T extends Prisma.NguoiDung$VoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDungArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.NguoiDung$VoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDungArgs<ExtArgs>>): Prisma.PrismaPromise<runtime.Types.Result.GetResult<Prisma.$VoucherKhachHangPayload<ExtArgs>, T, "findMany", GlobalOmitOptions> | Null>
+  YeuThich<T extends Prisma.NguoiDung$YeuThichArgs<ExtArgs> = {}>(args?: Prisma.Subset<T, Prisma.NguoiDung$YeuThichArgs<ExtArgs>>): Prisma.PrismaPromise<runtime.Types.Result.GetResult<Prisma.$YeuThichPayload<ExtArgs>, T, "findMany", GlobalOmitOptions> | Null>
   /**
    * Attaches callbacks for the resolution and/or rejection of the Promise.
    * @param onfulfilled The callback to execute when the Promise is resolved.
@@ -1860,6 +4748,30 @@ export type NguoiDung$BinhLuanArgs<ExtArgs extends runtime.Types.Extensions.Inte
 }
 
 /**
+ * NguoiDung.DangKyChuPhong
+ */
+export type NguoiDung$DangKyChuPhongArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
+  /**
+   * Select specific fields to fetch from the DangKyChuPhong
+   */
+  select?: Prisma.DangKyChuPhongSelect<ExtArgs> | null
+  /**
+   * Omit specific fields from the DangKyChuPhong
+   */
+  omit?: Prisma.DangKyChuPhongOmit<ExtArgs> | null
+  /**
+   * Choose, which related nodes to fetch as well
+   */
+  include?: Prisma.DangKyChuPhongInclude<ExtArgs> | null
+  where?: Prisma.DangKyChuPhongWhereInput
+  orderBy?: Prisma.DangKyChuPhongOrderByWithRelationInput | Prisma.DangKyChuPhongOrderByWithRelationInput[]
+  cursor?: Prisma.DangKyChuPhongWhereUniqueInput
+  take?: number
+  skip?: number
+  distinct?: Prisma.DangKyChuPhongScalarFieldEnum | Prisma.DangKyChuPhongScalarFieldEnum[]
+}
+
+/**
  * NguoiDung.DatPhong
  */
 export type NguoiDung$DatPhongArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
@@ -1881,6 +4793,337 @@ export type NguoiDung$DatPhongArgs<ExtArgs extends runtime.Types.Extensions.Inte
   take?: number
   skip?: number
   distinct?: Prisma.DatPhongScalarFieldEnum | Prisma.DatPhongScalarFieldEnum[]
+}
+
+/**
+ * NguoiDung.DatPhong_DatPhong_nguoi_huy_idToNguoiDung
+ */
+export type NguoiDung$DatPhong_DatPhong_nguoi_huy_idToNguoiDungArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
+  /**
+   * Select specific fields to fetch from the DatPhong
+   */
+  select?: Prisma.DatPhongSelect<ExtArgs> | null
+  /**
+   * Omit specific fields from the DatPhong
+   */
+  omit?: Prisma.DatPhongOmit<ExtArgs> | null
+  /**
+   * Choose, which related nodes to fetch as well
+   */
+  include?: Prisma.DatPhongInclude<ExtArgs> | null
+  where?: Prisma.DatPhongWhereInput
+  orderBy?: Prisma.DatPhongOrderByWithRelationInput | Prisma.DatPhongOrderByWithRelationInput[]
+  cursor?: Prisma.DatPhongWhereUniqueInput
+  take?: number
+  skip?: number
+  distinct?: Prisma.DatPhongScalarFieldEnum | Prisma.DatPhongScalarFieldEnum[]
+}
+
+/**
+ * NguoiDung.HoanTien_HoanTien_nguoi_xu_ly_idToNguoiDung
+ */
+export type NguoiDung$HoanTien_HoanTien_nguoi_xu_ly_idToNguoiDungArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
+  /**
+   * Select specific fields to fetch from the HoanTien
+   */
+  select?: Prisma.HoanTienSelect<ExtArgs> | null
+  /**
+   * Omit specific fields from the HoanTien
+   */
+  omit?: Prisma.HoanTienOmit<ExtArgs> | null
+  /**
+   * Choose, which related nodes to fetch as well
+   */
+  include?: Prisma.HoanTienInclude<ExtArgs> | null
+  where?: Prisma.HoanTienWhereInput
+  orderBy?: Prisma.HoanTienOrderByWithRelationInput | Prisma.HoanTienOrderByWithRelationInput[]
+  cursor?: Prisma.HoanTienWhereUniqueInput
+  take?: number
+  skip?: number
+  distinct?: Prisma.HoanTienScalarFieldEnum | Prisma.HoanTienScalarFieldEnum[]
+}
+
+/**
+ * NguoiDung.HoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDung
+ */
+export type NguoiDung$HoanTien_HoanTien_ma_nguoi_yeu_cauToNguoiDungArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
+  /**
+   * Select specific fields to fetch from the HoanTien
+   */
+  select?: Prisma.HoanTienSelect<ExtArgs> | null
+  /**
+   * Omit specific fields from the HoanTien
+   */
+  omit?: Prisma.HoanTienOmit<ExtArgs> | null
+  /**
+   * Choose, which related nodes to fetch as well
+   */
+  include?: Prisma.HoanTienInclude<ExtArgs> | null
+  where?: Prisma.HoanTienWhereInput
+  orderBy?: Prisma.HoanTienOrderByWithRelationInput | Prisma.HoanTienOrderByWithRelationInput[]
+  cursor?: Prisma.HoanTienWhereUniqueInput
+  take?: number
+  skip?: number
+  distinct?: Prisma.HoanTienScalarFieldEnum | Prisma.HoanTienScalarFieldEnum[]
+}
+
+/**
+ * NguoiDung.LichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDung
+ */
+export type NguoiDung$LichSuHangVip_LichSuHangVip_nguoi_thuc_hien_idToNguoiDungArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
+  /**
+   * Select specific fields to fetch from the LichSuHangVip
+   */
+  select?: Prisma.LichSuHangVipSelect<ExtArgs> | null
+  /**
+   * Omit specific fields from the LichSuHangVip
+   */
+  omit?: Prisma.LichSuHangVipOmit<ExtArgs> | null
+  /**
+   * Choose, which related nodes to fetch as well
+   */
+  include?: Prisma.LichSuHangVipInclude<ExtArgs> | null
+  where?: Prisma.LichSuHangVipWhereInput
+  orderBy?: Prisma.LichSuHangVipOrderByWithRelationInput | Prisma.LichSuHangVipOrderByWithRelationInput[]
+  cursor?: Prisma.LichSuHangVipWhereUniqueInput
+  take?: number
+  skip?: number
+  distinct?: Prisma.LichSuHangVipScalarFieldEnum | Prisma.LichSuHangVipScalarFieldEnum[]
+}
+
+/**
+ * NguoiDung.LichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDung
+ */
+export type NguoiDung$LichSuHangVip_LichSuHangVip_ma_nguoi_dungToNguoiDungArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
+  /**
+   * Select specific fields to fetch from the LichSuHangVip
+   */
+  select?: Prisma.LichSuHangVipSelect<ExtArgs> | null
+  /**
+   * Omit specific fields from the LichSuHangVip
+   */
+  omit?: Prisma.LichSuHangVipOmit<ExtArgs> | null
+  /**
+   * Choose, which related nodes to fetch as well
+   */
+  include?: Prisma.LichSuHangVipInclude<ExtArgs> | null
+  where?: Prisma.LichSuHangVipWhereInput
+  orderBy?: Prisma.LichSuHangVipOrderByWithRelationInput | Prisma.LichSuHangVipOrderByWithRelationInput[]
+  cursor?: Prisma.LichSuHangVipWhereUniqueInput
+  take?: number
+  skip?: number
+  distinct?: Prisma.LichSuHangVipScalarFieldEnum | Prisma.LichSuHangVipScalarFieldEnum[]
+}
+
+/**
+ * NguoiDung.Phong
+ */
+export type NguoiDung$PhongArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
+  /**
+   * Select specific fields to fetch from the Phong
+   */
+  select?: Prisma.PhongSelect<ExtArgs> | null
+  /**
+   * Omit specific fields from the Phong
+   */
+  omit?: Prisma.PhongOmit<ExtArgs> | null
+  /**
+   * Choose, which related nodes to fetch as well
+   */
+  include?: Prisma.PhongInclude<ExtArgs> | null
+  where?: Prisma.PhongWhereInput
+  orderBy?: Prisma.PhongOrderByWithRelationInput | Prisma.PhongOrderByWithRelationInput[]
+  cursor?: Prisma.PhongWhereUniqueInput
+  take?: number
+  skip?: number
+  distinct?: Prisma.PhongScalarFieldEnum | Prisma.PhongScalarFieldEnum[]
+}
+
+/**
+ * NguoiDung.ThanhToan
+ */
+export type NguoiDung$ThanhToanArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
+  /**
+   * Select specific fields to fetch from the ThanhToan
+   */
+  select?: Prisma.ThanhToanSelect<ExtArgs> | null
+  /**
+   * Omit specific fields from the ThanhToan
+   */
+  omit?: Prisma.ThanhToanOmit<ExtArgs> | null
+  /**
+   * Choose, which related nodes to fetch as well
+   */
+  include?: Prisma.ThanhToanInclude<ExtArgs> | null
+  where?: Prisma.ThanhToanWhereInput
+  orderBy?: Prisma.ThanhToanOrderByWithRelationInput | Prisma.ThanhToanOrderByWithRelationInput[]
+  cursor?: Prisma.ThanhToanWhereUniqueInput
+  take?: number
+  skip?: number
+  distinct?: Prisma.ThanhToanScalarFieldEnum | Prisma.ThanhToanScalarFieldEnum[]
+}
+
+/**
+ * NguoiDung.ThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDung
+ */
+export type NguoiDung$ThanhVienVip_ThanhVienVip_nguoi_cap_nhat_idToNguoiDungArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
+  /**
+   * Select specific fields to fetch from the ThanhVienVip
+   */
+  select?: Prisma.ThanhVienVipSelect<ExtArgs> | null
+  /**
+   * Omit specific fields from the ThanhVienVip
+   */
+  omit?: Prisma.ThanhVienVipOmit<ExtArgs> | null
+  /**
+   * Choose, which related nodes to fetch as well
+   */
+  include?: Prisma.ThanhVienVipInclude<ExtArgs> | null
+  where?: Prisma.ThanhVienVipWhereInput
+  orderBy?: Prisma.ThanhVienVipOrderByWithRelationInput | Prisma.ThanhVienVipOrderByWithRelationInput[]
+  cursor?: Prisma.ThanhVienVipWhereUniqueInput
+  take?: number
+  skip?: number
+  distinct?: Prisma.ThanhVienVipScalarFieldEnum | Prisma.ThanhVienVipScalarFieldEnum[]
+}
+
+/**
+ * NguoiDung.ThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDung
+ */
+export type NguoiDung$ThanhVienVip_ThanhVienVip_ma_nguoi_dungToNguoiDungArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
+  /**
+   * Select specific fields to fetch from the ThanhVienVip
+   */
+  select?: Prisma.ThanhVienVipSelect<ExtArgs> | null
+  /**
+   * Omit specific fields from the ThanhVienVip
+   */
+  omit?: Prisma.ThanhVienVipOmit<ExtArgs> | null
+  /**
+   * Choose, which related nodes to fetch as well
+   */
+  include?: Prisma.ThanhVienVipInclude<ExtArgs> | null
+  where?: Prisma.ThanhVienVipWhereInput
+}
+
+/**
+ * NguoiDung.ThongBao
+ */
+export type NguoiDung$ThongBaoArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
+  /**
+   * Select specific fields to fetch from the ThongBao
+   */
+  select?: Prisma.ThongBaoSelect<ExtArgs> | null
+  /**
+   * Omit specific fields from the ThongBao
+   */
+  omit?: Prisma.ThongBaoOmit<ExtArgs> | null
+  /**
+   * Choose, which related nodes to fetch as well
+   */
+  include?: Prisma.ThongBaoInclude<ExtArgs> | null
+  where?: Prisma.ThongBaoWhereInput
+  orderBy?: Prisma.ThongBaoOrderByWithRelationInput | Prisma.ThongBaoOrderByWithRelationInput[]
+  cursor?: Prisma.ThongBaoWhereUniqueInput
+  take?: number
+  skip?: number
+  distinct?: Prisma.ThongBaoScalarFieldEnum | Prisma.ThongBaoScalarFieldEnum[]
+}
+
+/**
+ * NguoiDung.Voucher
+ */
+export type NguoiDung$VoucherArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
+  /**
+   * Select specific fields to fetch from the Voucher
+   */
+  select?: Prisma.VoucherSelect<ExtArgs> | null
+  /**
+   * Omit specific fields from the Voucher
+   */
+  omit?: Prisma.VoucherOmit<ExtArgs> | null
+  /**
+   * Choose, which related nodes to fetch as well
+   */
+  include?: Prisma.VoucherInclude<ExtArgs> | null
+  where?: Prisma.VoucherWhereInput
+  orderBy?: Prisma.VoucherOrderByWithRelationInput | Prisma.VoucherOrderByWithRelationInput[]
+  cursor?: Prisma.VoucherWhereUniqueInput
+  take?: number
+  skip?: number
+  distinct?: Prisma.VoucherScalarFieldEnum | Prisma.VoucherScalarFieldEnum[]
+}
+
+/**
+ * NguoiDung.VoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDung
+ */
+export type NguoiDung$VoucherKhachHang_VoucherKhachHang_nguoi_cap_idToNguoiDungArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
+  /**
+   * Select specific fields to fetch from the VoucherKhachHang
+   */
+  select?: Prisma.VoucherKhachHangSelect<ExtArgs> | null
+  /**
+   * Omit specific fields from the VoucherKhachHang
+   */
+  omit?: Prisma.VoucherKhachHangOmit<ExtArgs> | null
+  /**
+   * Choose, which related nodes to fetch as well
+   */
+  include?: Prisma.VoucherKhachHangInclude<ExtArgs> | null
+  where?: Prisma.VoucherKhachHangWhereInput
+  orderBy?: Prisma.VoucherKhachHangOrderByWithRelationInput | Prisma.VoucherKhachHangOrderByWithRelationInput[]
+  cursor?: Prisma.VoucherKhachHangWhereUniqueInput
+  take?: number
+  skip?: number
+  distinct?: Prisma.VoucherKhachHangScalarFieldEnum | Prisma.VoucherKhachHangScalarFieldEnum[]
+}
+
+/**
+ * NguoiDung.VoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDung
+ */
+export type NguoiDung$VoucherKhachHang_VoucherKhachHang_ma_nguoi_dungToNguoiDungArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
+  /**
+   * Select specific fields to fetch from the VoucherKhachHang
+   */
+  select?: Prisma.VoucherKhachHangSelect<ExtArgs> | null
+  /**
+   * Omit specific fields from the VoucherKhachHang
+   */
+  omit?: Prisma.VoucherKhachHangOmit<ExtArgs> | null
+  /**
+   * Choose, which related nodes to fetch as well
+   */
+  include?: Prisma.VoucherKhachHangInclude<ExtArgs> | null
+  where?: Prisma.VoucherKhachHangWhereInput
+  orderBy?: Prisma.VoucherKhachHangOrderByWithRelationInput | Prisma.VoucherKhachHangOrderByWithRelationInput[]
+  cursor?: Prisma.VoucherKhachHangWhereUniqueInput
+  take?: number
+  skip?: number
+  distinct?: Prisma.VoucherKhachHangScalarFieldEnum | Prisma.VoucherKhachHangScalarFieldEnum[]
+}
+
+/**
+ * NguoiDung.YeuThich
+ */
+export type NguoiDung$YeuThichArgs<ExtArgs extends runtime.Types.Extensions.InternalArgs = runtime.Types.Extensions.DefaultArgs> = {
+  /**
+   * Select specific fields to fetch from the YeuThich
+   */
+  select?: Prisma.YeuThichSelect<ExtArgs> | null
+  /**
+   * Omit specific fields from the YeuThich
+   */
+  omit?: Prisma.YeuThichOmit<ExtArgs> | null
+  /**
+   * Choose, which related nodes to fetch as well
+   */
+  include?: Prisma.YeuThichInclude<ExtArgs> | null
+  where?: Prisma.YeuThichWhereInput
+  orderBy?: Prisma.YeuThichOrderByWithRelationInput | Prisma.YeuThichOrderByWithRelationInput[]
+  cursor?: Prisma.YeuThichWhereUniqueInput
+  take?: number
+  skip?: number
+  distinct?: Prisma.YeuThichScalarFieldEnum | Prisma.YeuThichScalarFieldEnum[]
 }
 
 /**

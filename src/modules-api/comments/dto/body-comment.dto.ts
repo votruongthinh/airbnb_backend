@@ -14,6 +14,11 @@ export class BodyCommentDto {
     @IsInt()
     ma_phong!: number;
 
+    @Type(() => Number)
+    @IsInt()
+    @Min(1)
+    dat_phong_id!: number;
+
     @IsDateString()
     ngay_binh_luan!: string;
 
